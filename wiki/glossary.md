@@ -57,3 +57,21 @@ updated: 2026-11-30
 | 全距限制 | range restriction | 樣本範圍太窄，使相關被低估 | procrastination-prevalence |
 | 發表偏誤 | publication bias | 已發表研究的結果系統性地偏高 | steel-2007 |
 | 再測相關 | test–retest correlation | 同一批人隔一段時間再測的相關 | procrastination-as-trait |
+| 情緒調節 | emotion regulation | 調整自己情緒的歷程 | mood-regulation-perspective |
+| 情緒調節觀點 | mood regulation perspective | 認為拖延是短期情緒修復優先的觀點 | mood-regulation-perspective |
+| 負面情緒誘發 | negative mood induction | 在實驗中讓受試者產生負面情緒的操弄 | mood-regulation-perspective |
+| 羞愧 | shame | | mood-regulation-perspective |
+| 罪惡感 | guilt | | procrastination-outcomes |
+| 自我慈悲 | self-compassion | 以善待和接納的態度對待自己 | mood-regulation-perspective |
+| 不作為慣性 | inaction inertia | 錯過時機後，更不容易採取行動 | mood-regulation-perspective |
+| 反事實思考 | counterfactual thinking | 想像「如果當初……」的另一種結果 | mood-regulation-perspective |
+| 向上反事實思考 | upward counterfactual | 想像更好的結果，例如「早知道就早點開始」 | mood-regulation-perspective |
+| 向下反事實思考 | downward counterfactual | 想像更糟的結果，例如「至少沒有不及格」 | mood-regulation-perspective |
+| 誘惑易感性 | temptation susceptibility | 容易被其他活動吸引的程度 | mood-regulation-perspective |
+| 未來自我 | future self | 未來的自己 | present-and-future-self |
+| 時間觀 | time perspective | 對過去、現在、未來的關注傾向 | present-and-future-self |
+| 正念 | mindfulness | 對當下不加評判的覺察 | present-and-future-self |
+| 拖延—健康模型 | procrastination-health model | 拖延透過壓力和健康行為兩條路徑和健康有關 | procrastination-health-model |
+| 中介 | mediation | 一個變項解釋另外兩個變項之間的關聯 | procrastination-health-model |
+| 拖延認知 | procrastinatory cognitions | 反覆想著過去拖延的負面念頭 | procrastination-health-model |
+| 結構化拖延 | structured procrastination | John Perry 的通俗說法：逃避一件事時改做其他事 | other-strategies |

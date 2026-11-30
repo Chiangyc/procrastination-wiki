@@ -3,7 +3,7 @@ title: 迷思：容易焦慮的人才會拖延
 aliases: [迷思：容易焦慮的人才會拖延, 迷思：拖延是焦慮造成的, 神經質, 焦慮, 害怕失敗, 非理性信念, neuroticism, irrational beliefs, fear of failure]
 type: myth
 tags: [為什麼拖延]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
@@ -34,6 +34,11 @@ updated: 2026-11-30
 - 越討厭一件事、越覺得它費力或令人焦慮，就越會拖延 🟢[統合分析] (相關) (Steel, 2007, PDF p. 11) "Consistently and strongly, the more people dislike a task, the more they consider it effortful or anxiety producing, the more they procrastinate (r̄ = .40, K = 8)."
 - 這也是相關，不能說「任務讓人焦慮導致拖延」。詳見 [[task-aversiveness|任務厭惡]]。
 
+### 另一種觀點：任務引起的焦慮是拖延的機制
+
+- Sirois & Pychyl (2013) 主張，厭惡的任務引起焦慮和擔心，逃避任務是為了躲開這種負面情緒 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 8) "In terms of procrastination, the argument is that aversive tasks lead to anxiety and worry, and that task avoidance is a strategy to avoid this negative mood."
+- 這裡談的是面對任務時的焦慮，不是焦慮性格。兩種說法的比較見 [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]。
+
 ### 害怕失敗
 
 - 害怕失敗（fear of failure）這一類指標和拖延的平均相關 🟢[統合分析] (相關) (Steel, 2007, PDF p. 12, Table 3) "Summary of Procrastination’s Correlational Findings: Neuroticism and Related Traits" 列：Fear of failure；r̄ = .18, K = 57
@@ -58,11 +63,13 @@ updated: 2026-11-30
 
 ## 小結
 
-依 Steel (2007)，焦慮性格（神經質）和拖延只有弱相關，而且這個相關主要來自衝動性。但這**不代表焦慮和拖延無關**：覺得任務令人焦慮、討厭或費力，和拖延有強而一致的相關；害怕失敗（包括評價焦慮）和拖延也有弱相關。比較貼近研究的說法是：和拖延關係較強的是人對任務的感受，而不是焦慮的性格。以上都是相關研究的結果。作者也提醒，相關低的特質不該馬上被排除。
+依 Steel (2007)，焦慮性格（神經質）和拖延只有弱相關，而且這個相關主要來自衝動性。但這**不代表焦慮和拖延無關**：覺得任務令人焦慮、討厭或費力，和拖延有強而一致的相關；害怕失敗（包括評價焦慮）和拖延也有弱相關。比較貼近研究的說法是：和拖延關係較強的是人對任務的感受，而不是焦慮的性格。以上都是相關研究的結果。作者也提醒，相關低的特質不該馬上被排除。另外，Sirois 和 Pychyl (2013) 主張面對任務時的焦慮是拖延的機制，見爭議頁。
 
 ## 相關頁面
 
 - [[why-we-procrastinate|為什麼會拖延]]
 - [[task-aversiveness|任務厭惡]]
 - [[conscientiousness-and-self-control|盡責性與自我控制]]
+- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

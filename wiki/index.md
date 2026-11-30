@@ -18,6 +18,7 @@ updated: 2026-11-30
 ## 來源
 
 - [[steel-2007|Steel (2007)：拖延的本質]]：統合分析加理論回顧
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)：拖延與短期情緒調節的優先性]]：理論文章
 
 ## 概念
 
@@ -30,6 +31,9 @@ updated: 2026-11-30
 - [[conscientiousness-and-self-control|盡責性與自我控制]]
 - [[intention-action-gap|意圖—行動落差]]
 - [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]
+- [[mood-regulation-perspective|情緒調節觀點]]
+- [[present-and-future-self|現在的自己與未來的自己]]
+- [[procrastination-health-model|拖延—健康模型]]
 
 ## 策略
 
@@ -39,7 +43,7 @@ updated: 2026-11-30
 
 ## 爭議
 
-（尚無頁面）
+- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
 
 ## 迷思
 

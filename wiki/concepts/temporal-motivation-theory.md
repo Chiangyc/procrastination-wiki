@@ -67,4 +67,5 @@ updated: 2026-11-30
 
 - [[why-we-procrastinate|為什麼會拖延]]
 - [[improving-procrastination|可以怎麼改善]]
+- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
 - [[steel-2007|Steel (2007)]]

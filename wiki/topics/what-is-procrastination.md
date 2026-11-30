@@ -3,7 +3,7 @@ title: 拖延是什麼
 aliases: [拖延是什麼, what is procrastination]
 type: topic
 tags: [是什麼]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
@@ -35,3 +35,4 @@ updated: 2026-11-30
 ## 主要來源
 
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

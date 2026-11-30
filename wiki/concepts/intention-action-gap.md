@@ -3,13 +3,13 @@ title: 意圖—行動落差
 aliases: [意圖—行動落差, 意圖行動落差, intention–action gap, intention-action gap]
 type: concept
 tags: [為什麼拖延, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
 # 意圖—行動落差
 
-> **白話摘要**：拖延的人並不是「本來就不打算做」。他們打算付出的努力和別人差不多，甚至更多，問題在於沒有照原本的計畫行動。有研究發現，計畫訂得越遠，落差越大；也有研究發現，到了截止日前，拖延者反而會做得比原本打算的還多。
+> **白話摘要**：拖延的人並不是「本來就不打算做」。他們打算付出的努力和別人差不多，甚至更多，問題在於沒有照原本的計畫行動。有研究發現，計畫訂得越遠，落差越大；也有研究發現，到了截止日前，拖延者反而會做得比原本打算的還多。另一項研究發現，學業拖延者並沒有打算少讀書，卻還是少讀了，主要原因是容易受誘惑，尤其是社交方面的誘惑。
 
 ## 定義與主張
 
@@ -25,6 +25,8 @@ updated: 2026-11-30
 - 一項研究發現，計畫訂得越遠，落差越大 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 15) ［原始研究：Steel 2002a］ "It increases the further ahead that procrastinators plan their actions (i.e., 1 week versus 2; Steel, 2002a)."
 - 有研究發現，截止日逼近時落差會縮小甚至反轉：最後關頭，拖延者做得比原本打算的還多 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 15) ［原始研究：Steel et al. 2001; Van Hooft et al. 2005］ "In the final hour, it is the procrastinator who is doing more work than intended."
 - 一項研究發現，拖延和「不管我怎麼努力，還是會拖」這句話的認同程度有相關 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 15) ［原始研究：Stainton 1993］ "Procrastination does appear to often be involuntary, with procrastinators typically agreeing with the statement, “No matter how much I try, I still put things off ” (r = .64; Stainton, 1993)."
+- 一項研究發現，學業拖延者並沒有打算少讀書或拖到考前才讀，卻還是這樣做了 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) ［原始研究：Dewitte & Schouwenburg 2002］ "For example, Dewitte and Schouwenburg (2002) found that although academic procrastinators did not intend to study less or postpone studying until just before exams, they nonetheless did."
+  - 主要原因是容易受誘惑，尤其是社交方面的誘惑 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) ［原始研究：Dewitte & Schouwenburg 2002］ "The primary reason was a susceptibility to temptations, especially those of a social nature."
 
 ## 限制
 
@@ -42,3 +44,4 @@ updated: 2026-11-30
 - [[temporal-motivation-theory|時間動機理論]]
 - [[goal-setting-and-deadlines|設定目標與截止日]]
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

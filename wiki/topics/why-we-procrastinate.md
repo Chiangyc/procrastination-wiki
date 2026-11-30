@@ -3,13 +3,13 @@ title: 為什麼會拖延
 aliases: [為什麼會拖延, 拖延的原因, why we procrastinate]
 type: topic
 tags: [為什麼拖延]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
 # 為什麼會拖延
 
-> **白話摘要**：和拖延關係最強的，是任務本身讓人討厭、人比較衝動或容易分心、對自己沒信心，以及盡責性比較低。常被提到的焦慮性格（神經質）和完美主義，和拖延的關係反而很弱；不過覺得任務令人焦慮，和拖延有強而一致的相關。時間動機理論試著把這些因素整合起來。目前的證據大多是相關研究。
+> **白話摘要**：和拖延關係最強的，是任務本身讓人討厭、人比較衝動或容易分心、對自己沒信心，以及盡責性比較低。常被提到的焦慮性格（神經質）和完美主義，和拖延的關係反而很弱；不過覺得任務令人焦慮，和拖延有強而一致的相關。時間動機理論試著把這些因素整合起來；情緒調節觀點則認為，拖延常常是為了躲開任務帶來的不舒服，讓自己當下好過一點。兩種解釋的差異見爭議頁。目前的證據大多是相關研究。
 
 ## 概覽
 
@@ -21,6 +21,8 @@ updated: 2026-11-30
 
 [[temporal-motivation-theory|時間動機理論]] 把這些因素整合成一個公式，從理論上解釋遙遠的任務為什麼會輸給眼前的誘惑。
 
+另一種解釋是 [[mood-regulation-perspective|情緒調節觀點]]：拖延常常是為了躲開任務帶來的不舒服，讓自己當下好過一點；從時間的角度看，這是讓 [[present-and-future-self|現在的自己]] 優先於未來的自己。兩種解釋的差異見 [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]。
+
 注意：這些研究大多只能證明相關，不能證明這些因素「導致」拖延。
 
 ## 相關概念
@@ -30,12 +32,16 @@ updated: 2026-11-30
 - [[impulsiveness-and-distractibility|衝動性與分心]]：對延遲的敏感度
 - [[conscientiousness-and-self-control|盡責性與自我控制]]：自律、規劃和自信
 - [[intention-action-gap|意圖—行動落差]]：計畫為什麼落空
+- [[mood-regulation-perspective|情緒調節觀點]]：拖延和短期情緒修復
+- [[present-and-future-self|現在的自己與未來的自己]]：拖延的時間面向
 
 ## 相關爭議和迷思
 
+- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
 - [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]
 - [[myth-perfectionism|迷思：完美主義是拖延的元兇]]
 
 ## 主要來源
 
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

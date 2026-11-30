@@ -3,13 +3,13 @@ title: 其他改善策略
 aliases: [其他改善策略, 自動化, 提升自我效能, 提高任務價值, automaticity]
 type: strategy
 tags: [怎麼改善, 介入, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
 # 其他改善策略
 
-> **白話摘要**：Steel 根據時間動機理論，還提出了幾種可能減少拖延的方向：把事情變成習慣、累積成功經驗來提升信心、讓任務本身變得比較有吸引力。這些都是理論推論，Steel (2007) 沒有提供直接的研究證據或效果量。
+> **白話摘要**：Steel 根據時間動機理論，還提出了幾種可能減少拖延的方向：把事情變成習慣、累積成功經驗來提升信心、讓任務本身變得比較有吸引力。這些都是理論推論，Steel (2007) 沒有提供直接的研究證據或效果量。另外收錄兩個來自 Sirois 和 Pychyl (2013) 的方向：減少對過去拖延的負面情緒（理論推論），以及結構化拖延（通俗說法，沒有研究證據）。
 
 本頁合併了資料較少的策略。每個策略各自標出證據強度。
 
@@ -42,9 +42,24 @@ updated: 2026-11-30
 
 - 作者認為改變對誘惑的注意力是很有潛力的方法，但相關研究主要來自兒童延宕滿足的研究 ⚪[理論推論] (Steel, 2007, PDF p. 20) "Particularly promising as a method of motivational control is altering one’s attention toward a temptation."
 
+## 減少對過去拖延的負面情緒
+
+證據強度：⚪ 理論推論（來源是理論文章，只有一句轉述）
+
+- 對過去拖延的負面情緒可能助長拖延，而減少這種負面情緒可以減少拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) ［原始研究：Wohl et al. 2010］ "whereas reducing negative affect about past procrastinating can reduce procrastination (Wohl et al., 2010)."
+- 相關說明見 [[mood-regulation-perspective|情緒調節觀點]]。
+- 目前只有這一句轉述，沒有做法細節、研究設計或效果量。之後若有更多證據，再考慮獨立成一頁。
+
+## 結構化拖延
+
+證據強度：🔴 通俗說法（沒有研究證據）
+
+- 結構化拖延（structured procrastination）是 John Perry 的說法：想逃避某件重要但令人厭惡的任務時，改做待辦清單上的其他事。Sirois 和 Pychyl 稱它為「流行的例子」 🔴[通俗說法] (Sirois & Pychyl, 2013, PDF p. 22) "A popular example of this approach is John Perry’s notion of “structured procrastination.”"
+- 作者是把它當作**未來研究的方向**提出，不是建議的做法；本文沒有提供支持它的研究證據。
+
 ## 限制
 
-- 以上都是 Steel 依時間動機理論推論的方向，Steel (2007) 沒有提供直接檢驗這些策略的研究或效果量。
+- 前四項是 Steel 依時間動機理論推論的方向，Steel (2007) 沒有提供直接檢驗這些策略的研究或效果量。
 - 作者也指出，拖延的原因因人而異，在能評估每個人的拖延成因之前，協助的方法難免缺乏系統 ⚪[理論推論] (Steel, 2007, PDF p. 19) "Each of these possibilities demands a very different response, and until researchers can fully assess people’s procrastination etiology, efforts to help must necessarily be haphazard."
 - 不能保證有效。
 
@@ -57,4 +72,6 @@ updated: 2026-11-30
 
 - [[improving-procrastination|可以怎麼改善]]
 - [[temporal-motivation-theory|時間動機理論]]
+- [[mood-regulation-perspective|情緒調節觀點]]
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

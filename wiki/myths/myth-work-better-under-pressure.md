@@ -3,7 +3,7 @@ title: 迷思：我在壓力下表現比較好
 aliases: [迷思：我在壓力下表現比較好, 壓力下表現比較好, 尋求刺激, sensation seeking]
 type: myth
 tags: [影響, 學業]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
@@ -33,6 +33,10 @@ updated: 2026-11-30
 
 - 一項研究發現，拖延的學生學期初壓力較小，後期壓力較大，整體壓力也較大 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 15) ［原始研究：Tice & Baumeister 1997］ "tend to experience less stress early on, but more stress later on and more stress overall (Tice & Baumeister, 1997)."
 
+### 「壓力讓我表現更好」可能是事後的藉口
+
+- Sirois & Pychyl (2013) 認為，「壓力能提升表現」這種喚起觀點沒有根據，而且這種說法常常只是拖延後保住面子的藉口 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 19) ［原始研究：Simpson & Pychyl 2009; Steel 2010］ "Although some may argue that this type of stress may actually fuel their motivation to perform well on such tasks by enhancing their performance, recent research evidence suggests that this arousal-based perspective on procrastination is unfounded (Simpson & Pychyl, 2009; Steel, 2010), and that this type of reasoning is more often than not an ad hoc excuse to save face after procrastinating."
+
 ### 理論上的另一種可能
 
 - 作者也提到，理論上這種策略可能增加樂趣和表現 ⚪[理論推論] (Steel, 2007, PDF p. 6) "Feasibly, this tactic could actually add significant pleasure and increase performance (Revelle, 1997; Sommer, 1990); without it, work could become tedious and slogging."
@@ -40,10 +44,11 @@ updated: 2026-11-30
 
 ## 小結
 
-依 Steel (2007)，拖延和學業表現呈弱但一致的負相關，作者認為拖延從來沒有幫助；真正為了刺激而拖延的人也很少。一項追蹤整個學期的研究發現，拖延的學生整體壓力反而比較大。
+依 Steel (2007)，拖延和學業表現呈弱但一致的負相關，作者認為拖延從來沒有幫助；真正為了刺激而拖延的人也很少。一項追蹤整個學期的研究發現，拖延的學生整體壓力反而比較大。Sirois 和 Pychyl (2013) 也認為「壓力讓我表現更好」的說法沒有根據，常常是事後的藉口。
 
 ## 相關頁面
 
 - [[consequences-of-procrastination|拖延有什麼影響]]
 - [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

@@ -8,6 +8,28 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 ingest | Sirois & Pychyl (2013)
+
+- 來源：`2013-sirois-pychyl-mood-regulation.pdf`
+- 模式：互動（第 2 篇）
+- 新增：
+  - 來源：[[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+  - 概念：[[mood-regulation-perspective|情緒調節觀點]]、[[present-and-future-self|現在的自己與未來的自己]]、[[procrastination-health-model|拖延—健康模型]]
+  - 爭議：[[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
+- 修改：
+  - [[procrastination-definition|拖延的定義]]：加入 Sirois & Pychyl 沿用 Steel 定義（支持）
+  - [[task-aversiveness|任務厭惡]]：加入情緒調節觀點的解釋、任務厭惡隨目標階段變化（補充）
+  - [[intention-action-gap|意圖—行動落差]]：加入 Dewitte & Schouwenburg 的研究（支持）
+  - [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]：加入健康行為、心理健康、情緒調節觀點的說法；情緒一節分成兩篇來源並列（補充、衝突）
+  - [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]：加入「任務引起的焦慮」另一種觀點，連到爭議頁（衝突）
+  - [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]：加入「喚起觀點沒有根據」（支持）
+  - [[other-strategies|其他改善策略]]：新增「減少對過去拖延的負面情緒」（⚪）、「結構化拖延」（🔴）兩節
+  - [[temporal-motivation-theory|時間動機理論]]：相關頁面連到爭議頁
+  - 四個主題頁：白話摘要、概覽和主要來源
+  - `index.md`（加入 5 頁）、`glossary.md`（加入 18 個術語）
+- 衝突：Steel (2007) 和 Sirois & Pychyl (2013) 在「用什麼解釋拖延」「焦慮的角色」「情緒證據有多明確」三點說法不同，兩邊並列於 [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]，不選邊。
+- 原因：第 2 篇互動式 ingest。重點報告和白話摘要草稿經使用者兩輪修正後寫入。來源是理論文章（`empirical: false`），所有說法標 ⚪ 或 🔴；未發表研究的數字標「簡報不使用」。
+
 ## 2026-11-30 edit | 依 AI 審查修正 Steel (2007) 相關頁面，並更新規則
 
 - 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」（25 個內容問題），由使用者決定處理方式
