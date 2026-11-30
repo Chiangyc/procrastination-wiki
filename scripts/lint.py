@@ -104,6 +104,7 @@ def signed_text(text: str) -> str:
 def normalize(text: str, strip_hyphens: bool = True) -> str:
     text = unicodedata.normalize("NFC", text)                    # 第 0 步
     text = "".join(CHAR_MAP.get(c, c) for c in text)              # 第 1–4 步
+    text = re.sub(r"-[ \t]*\n\s*", "-", text)                    # 行尾的連字號或破折號：接回下一行，不留空白
     if strip_hyphens:
         text = text.replace("-", "")                              # 第 5 步
     text = re.sub(r"\s+", " ", text).strip()                      # 第 6 步
