@@ -504,3 +504,4 @@ N2 計畫：沿用 Run 3 第 2 輪的 98 張卡（依 wiki 原文重新定位行
 ### 本 run 補的卡片沒有經過 G2 AI 審查
 
 what-selfreport-all、imp-small、term-11～term-15（只經過 G2 腳本檢查）。
+- 交件後由人工調整 CSS 樣式，文字未改動；已在另一環境以 Playwright 逐頁截圖確認無溢出
