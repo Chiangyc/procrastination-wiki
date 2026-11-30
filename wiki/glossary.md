@@ -53,7 +53,7 @@ updated: 2026-11-30
 | 刺激控制 | stimulus control | 透過環境線索引導行為 | stimulus-control |
 | 自動化 | automaticity | 不太需要意識注意的習慣化行動 | other-strategies |
 | 習得勤奮 | learned industriousness | 透過制約，讓努力本身變得有回饋 | other-strategies |
-| 統合分析 | meta-analysis | 量化彙整多個研究結果的方法 | steel-2007 |
+| 統合分析 | meta-analysis | 把很多個研究的結果合在一起計算，得到一個整體的估計 | steel-2007 |
 | 全距限制 | range restriction | 樣本範圍太窄，使相關被低估 | procrastination-prevalence |
 | 發表偏誤 | publication bias | 已發表研究的結果系統性地偏高 | steel-2007 |
 | 再測相關 | test–retest correlation | 同一批人隔一段時間再測的相關 | procrastination-as-trait |
@@ -117,3 +117,8 @@ updated: 2026-11-30
 | 融合 | fusing | 把要做的事和比較愉快的活動結合在一起 | other-strategies |
 | 暴露 | exposure | 逐步接觸原本逃避的事物 | other-strategies |
 | 子目標 | subgoals | 把長期目標拆成的小目標 | goal-setting-and-deadlines |
+| 相關 | correlation | 兩件事常常一起出現或一起變化，例如一個比較高時，另一個也比較高（或比較低）；相關不代表其中一件造成另一件 | steel-2007 |
+| 縱貫相關 | longitudinal correlation | 先測一件事，過一段時間再測另一件事，看兩者有沒有關聯；雖然有時間先後，仍然不能證明其中一件造成另一件 | procrastination-as-trait |
+| 實驗 | experiment | 研究者主動安排條件（例如把參與者隨機分組），再比較不同條件的結果；設計得好時，比較能用來推論因果 | task-aversiveness |
+| 效果量 | effect size | 用一個數字表示關聯或差異有多大，例如相關係數 r 或 Hedges' g；數字的絕對值越大，關聯或差異越大 | psychological-treatments |
+| 相關係數 | correlation coefficient (r) | 表示兩件事一起變化程度的數字，介於 −1 到 1；越接近 0 關聯越弱，正負號表示方向（正：一起變高；負：一個高時另一個低） | steel-2007 |

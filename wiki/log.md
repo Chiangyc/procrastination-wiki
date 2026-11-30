@@ -8,6 +8,13 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 為教學簡報補 glossary、改寫爭議頁的「性質」
+
+- [[glossary|術語對照表]]：新增相關、縱貫相關、實驗、效果量、相關係數，改寫統合分析的說明；都用初學者看得懂的話解釋
+- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]、[[procrastination-performance-link|拖延和表現的關係]]、[[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]：「性質」那一行統一改成「這是比較兩篇文章整理出的差異，兩篇作者之間沒有直接爭論。」，其他說明移到下一段
+- `docs/page-templates.md`：「性質」的寫法改成固定句子，不寫「本 wiki」這類內部用語
+- 原因：topic-slides workflow 的測試發現，簡報的名詞解釋缺少這些術語，而爭議頁的「性質」行會直接出現在簡報上；使用者要求在正式 run 前修正（之後打 tag wiki-v1.1）
+
 ## 2026-11-30 edit | 依 AI 審查修正 Rozental & Carlbring (2014) 相關頁面、主題頁和爭議頁，並新增 lint #17
 
 - 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Rozental & Carlbring (2014) 段落（14 個內容問題），由使用者決定處理方式

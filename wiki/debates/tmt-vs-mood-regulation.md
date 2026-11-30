@@ -13,7 +13,9 @@ updated: 2026-11-30
 
 ## 爭議是什麼
 
-**性質：這是本 wiki 比較兩篇文章整理出的差異。Sirois & Pychyl (2013) 全文沒有提到時間動機理論，兩篇作者之間沒有直接爭論。**
+**性質**：這是比較兩篇文章整理出的差異，兩篇作者之間沒有直接爭論。
+
+Sirois & Pychyl (2013) 全文沒有提到時間動機理論。
 
 - Sirois & Pychyl 把 Steel (2007) 的統合分析當作背景引用 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 6) "As reviewed in meta-analyses conducted by VanEerde (2003) and Steel (2007), measures of procrastination share variance with some core personality traits, particularly Conscientiousness of the Big Five"
 
