@@ -22,7 +22,7 @@ updated: 2026-11-30
 
 ## 只有一種拖延？
 
-- Rozental et al. (2018) 轉述 Steel (2010)：拖延曾被分成喚起型、逃避型、決策型等類型，但實證研究的結論是，拖延只有一個共同的因素，也就是「功能不良的延後」 🟡[單一研究] (設計未載明) (Rozental et al., 2018, PDF p. 2) ［轉述：Steel 2010］ "Although having been conceptualized as involving different types of delay, i.e., arousal, avoidant, and decisional procrastination, empirical evidence has concluded that it consists of only one single underlying factor defined as dysfunctional delay (Steel, 2010)."
+- 拖延曾被分成喚起型、逃避型、決策型等類型；Rozental et al. (2018) 轉述一項研究（Steel 2010）發現，拖延只有一個共同的因素，也就是「功能不良的延後」 🟡[單一研究] (設計未載明) (Rozental et al., 2018, PDF p. 2) ［原始研究：Steel 2010］ "Although having been conceptualized as involving different types of delay, i.e., arousal, avoidant, and decisional procrastination, empirical evidence has concluded that it consists of only one single underlying factor defined as dysfunctional delay (Steel, 2010)."
   - Steel (2010) 不在 raw/ 裡，和 [[steel-2007|Steel (2007)]] 是不同篇；本 wiki 只能透過 Rozental et al. (2018) 的轉述引用它。
 
 ## 正向的「拖延」

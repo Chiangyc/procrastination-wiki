@@ -13,7 +13,7 @@ updated: 2026-11-30
 
 ## 做法
 
-- 心理治療在這篇統合分析裡定義得很寬：任何專門針對拖延、事先規劃好內容的心理介入都算，例如 CBT、自我控制訓練、自我監控、目標設定、治療性隱喻等。
+- 心理治療在這篇統合分析裡定義得很寬：任何專門針對拖延、事先規劃好內容的心理介入都算，例如 CBT、自我控制訓練、自我監控、目標設定、治療性隱喻等 ⚪[理論推論] (Rozental et al., 2018, PDF p. 3) "using a very broad definition of psychological treatments to identify studies where some form of intervention has been delivered in a pre-specified and coherent fashion."
 - 認知行為治療（cognitive behavior therapy, CBT）可以個別進行、團體進行或透過網路進行。
 
 ## 證據
@@ -26,7 +26,12 @@ updated: 2026-11-30
   - 白話：小的效果（作者原文用語），而且各研究的結果差異很大 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) "Conclusions: Psychological treatments seem to have small benefits on procrastination, but the studies displayed significant between-study variation."
   - 作者形容這個效果「相當有限」 ⚪[理論推論] (Rozental et al., 2018, PDF p. 12) "Lastly, and most important, although revealing a significant between-group effect size g of 0.34 when compared to control, the benefits of psychological treatments for procrastination must be seen as quite modest."
 - 有五組比較的結果反而是對照組比較好 🟢[統合分析] (描述) (Rozental et al., 2018, PDF p. 9) "In addition, five comparisons were found to have negative effect sizes, thus favoring control over treatment."
-- 發表偏誤的檢定不顯著 🟢[統合分析] (描述) (Rozental et al., 2018, PDF p. 5) "However, the Egger’s test was not significant, z = −1.05, p = 0.30, indicating that the observation of asymmetry was not supported and that there may not be a risk of publication bias."
+- 發表偏誤：原文報告的檢驗和相關說明如下
+  - 用肉眼看漏斗圖，有些不對稱 🟢[統合分析] (描述) (Rozental et al., 2018, PDF p. 5) "Performing a visual inspection suggested some funnel plot asymmetry."
+  - Egger 檢定不顯著 🟢[統合分析] (描述) (Rozental et al., 2018, PDF p. 5) "However, the Egger’s test was not significant, z = −1.05, p = 0.30, indicating that the observation of asymmetry was not supported and that there may not be a risk of publication bias."
+  - 安全失效數（fail-safe N）：要再有 370 個沒有效果的研究，整體效果才會變得不顯著 🟢[統合分析] (描述) (Rozental et al., 2018, PDF p. 5) "In addition, the fail-safe N indicated that an additional 370 studies with a null result is required in order to make the overall effect size non-significant."
+  - 納入的研究中只有一個事先註冊 🟡[單一研究] (描述) (Rozental et al., 2018, PDF p. 12) "This is particularly relevant given that only one of the included studies was pre-registered as a clinical trial (Rozental et al., 2015a)."
+  - 作者的整體判斷：未發表研究造成偏誤的風險相當低 ⚪[理論推論] (Rozental et al., 2018, PDF p. 12) "Overall, this suggest that the risk of a file-drawer effect was quite low."
 
 ### 認知行為治療（CBT）
 
@@ -35,18 +40,29 @@ updated: 2026-11-30
   - 作者的形容：CBT 有中等的好處，但只來自三個研究 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) "Meanwhile, CBT was associated with a moderate benefit, but consisted of only three studies."
   - 作者說這個結果頂多是暫定的 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "Moreover, when including the study by Larson (1992), the effect sized dropped markedly to just g of 0.35, making these results tentative at best and warranting further research when more randomized controlled trials become available."
 - 作者主張，CBT 是不是最有效的治療還不清楚，因為其他取向的研究太少 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "Whether CBT should be regarded as the most efficacious type of psychological treatment for procrastination is unclear given the few cases of other theoretical modalities included in the systematic review and meta-analysis."
-- 作者主張，CBT 常見的技巧可以對應到時間動機理論的四個變項 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) ［轉述：Rozental & Carlbring 2014］ "Targeting these aspects could therefore be perceived as important, and CBT usually provides corresponding interventions, e.g., value-directed behavior and goal-setting (value), modeling and behavioral experiments (expectancy), sub-goals and behavioral activation (timing), as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)."
+- Rozental et al. (2018) 引用 Rozental & Carlbring (2014) 的論點：CBT 常見的技巧可以對應到時間動機理論的四個變項（待 ingest Rozental & Carlbring (2014) 後改成直接引用） ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) ［轉述：Rozental & Carlbring 2014］ "Targeting these aspects could therefore be perceived as important, and CBT usually provides corresponding interventions, e.g., value-directed behavior and goal-setting (value), modeling and behavioral experiments (expectancy), sub-goals and behavioral activation (timing), as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)."
 
 ### 單一研究的例子
 
 - 一項隨機對照試驗以網路提供 10 週的 CBT，比較有治療師指導、只有自助、等候名單三組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 3) ［原始研究：Rozental et al. 2015a］ "For example, Rozental et al. (2015a) provided CBT via the Internet over 10 weeks, randomizing self-referred participants from the general population to receive either guidance from a therapist, only self-help, or wait-list control."
   - 兩個治療組和對照組相比，都有中到大的效果 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 3) ［原始研究：Rozental et al. 2015a］ "The results indicated moderate to large between-group effect sizes d of 0.50–0.81 on procrastination for both of the conditions when compared to control at post-treatment."
+  - 這是本文第一作者團隊的研究，作者也建議由獨立團隊重複驗證 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "The only study that has explicitly developed its treatment in accordance with these variables is performed by Rozental et al. (2015a), warranting further exploration and replication by an independent group of researchers."
 
 ### 對其他問題的效果
 
-- 個別研究顯示，治療對情緒調節、考試焦慮、憂鬱、焦慮和生活品質有小到中等的效果 🟢[統合分析] (描述) (Rozental et al., 2018, PDF p. 9) "Still, there were small to moderate effects for emotion regulation, test anxiety, depression, anxiety, and quality of life, favoring treatment."
-  - 這些結果因為各研究用的量表不同，沒有合併計算；作者也說需要更多研究確認 ⚪[理論推論] (Rozental et al., 2018, PDF p. 9) "However, more research is needed to confirm these findings, especially since the number of studies reporting these estimates were quite small and not always significant."
-- 也有一項研究在自尊上的結果偏向對照組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Wang et al. 2017］ "Furthermore, the study by Wang et al. (2017) determined the effects on self-esteem using the Rosenberg Self-Esteem Scale (Rosenberg, 1965), with all results in favor of control, g of −0.76, 95% CI [−1.38, −0.12] for group ACT, and −1.14, 95% CI [−1.78, −0.45] for group CBT, both being signficant."
+- 次要結果**沒有合併計算**，因為各研究用的量表差異太大 ⚪[理論推論] (Rozental et al., 2018, PDF p. 5) "a synthesis of the results was not feasible."
+- 有研究發現，治療對情緒調節、考試焦慮、憂鬱、焦慮和生活品質有小到中等的效果，偏向治療組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 9) "Still, there were small to moderate effects for emotion regulation, test anxiety, depression, anxiety, and quality of life, favoring treatment."
+  - 作者也說需要更多研究確認，因為報告這些結果的研究很少，也不一定顯著 ⚪[理論推論] (Rozental et al., 2018, PDF p. 9) "However, more research is needed to confirm these findings, especially since the number of studies reporting these estimates were quite small and not always significant."
+- 各項次要結果的細節（原文報告的全部項目）：
+  - 情緒調節：一項研究中，只有覺察、感受和清晰三個分量表顯著偏向治療組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 5) ［原始研究：Eckert et al. 2016］ "however, only the subscales awareness, sensation, and clarity were significant and favoring treatment."
+  - 考試焦慮：一項研究中，結果偏向治療組，但都不顯著 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Larson 1992］ "although, none of these comparisons were significant."
+  - 憂鬱、焦慮、生活品質**只來自一項研究**，也就是本文第一作者團隊的 Rozental et al. (2015a) 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Rozental et al. 2015a］ "This is presently the only study that has assessed the effects of a psychological"
+    - 憂鬱：只有治療師指導組顯著 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Rozental et al. 2015a］ "For depression: g of 0.41, 95% CI [0.01, 0.81], for guided ICBT, and 0.10, 95% CI [-0.29, 0.49], for unguided ICBT, however, only the former was significant."
+    - 焦慮：兩組都不顯著 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Rozental et al. 2015a］ "For anxiety: g of 0.23, 95% CI [−0.16, 0.62], for guided ICBT, and 0.05, 95% CI [−0.34, 0.44], for unguided ICBT, none being significant."
+    - 生活品質：只有治療師指導組顯著 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Rozental et al. 2015a］ "For quality of life: g of 0.40, 95% CI [0.00, 0.80], for guided ICBT, and 0.22, 95% CI [−0.17, 0.61], for unguided ICBT, with only the former being significant."
+- 原文報告兩項研究的結果偏向對照組：完美主義和自尊 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 9) ［原始研究：Larson 1992; Wang et al. 2017］ "In addition, the results seemed to go in an opposite direction in two studies exploring the effects for perfectionism and self-esteem, i.e., favoring control"
+  - 作者的回應：這可能只是量表或樣本隨機變異造成的 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "might just represent an artifact of the self-report measures being used or the random variation in the samples included."
+  - 自尊的細節 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 8) ［原始研究：Wang et al. 2017］ "Furthermore, the study by Wang et al. (2017) determined the effects on self-esteem using the Rosenberg Self-Esteem Scale (Rosenberg, 1965), with all results in favor of control, g of −0.76, 95% CI [−1.38, −0.12] for group ACT, and −1.14, 95% CI [−1.78, −0.45] for group CBT, both being signficant."
 
 ### 執行上的困難
 

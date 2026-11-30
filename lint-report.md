@@ -1,4 +1,4 @@
-# Lint 報告：2026-11-30 19:38
+# Lint 報告：2026-11-30 19:48
 
 ## 摘要
 - 🧮 腳本檢查：1 個問題（格式類 0、內容類 1）
@@ -10,7 +10,42 @@
 
 ## 🧑‍⚖️ AI 審查
 
+### Rozental et al. (2018)
+
+審查日期：2026-11-30
+範圍：`wiki/` 中所有以 `(Rozental et al., 2018` 引用的頁面（8 頁，共 49 行引用），加上連到這些頁面的 4 個主題頁。對照 `raw/2018-rozental-et-al-treatment-meta-analysis.pdf`（`pdftotext` 逐頁抽取）。另外特別檢查兩件事：轉述的研究有沒有被當成 raw/ 裡的來源，以及策略頁有沒有誇大效果。
+結果：12 個問題，全部屬於「內容」類，**怎麼修由使用者決定**。依嚴重程度排序：A 說話者或標註錯誤 → B 過度推論或誇大 → F 可追溯性與小問題。
+
+| # | 檢查項目 | 類別 | 位置 | 問題 | 原文依據 | 建議修法 |
+|---|---|---|---|---|---|---|
+| 1 | A 說話者 | 內容 | wiki/strategies/psychological-treatments.md:38；wiki/concepts/temporal-motivation-theory.md:51 | 寫「作者主張」，卻又標 `［轉述：Rozental & Carlbring 2014］`，兩者互相矛盾（§1.2c：「作者主張」只能用在作者自己的論點）。CBT 技巧和四個變項的對應，原文是引用 Rozental & Carlbring (2014)。另外，Rozental & Carlbring (2014) **就在 raw/ 裡**（尚未 ingest），不是只能轉述的外部研究 | PDF p. 11 "Targeting these aspects could therefore be perceived as important, and CBT usually provides corresponding interventions, e.g., value-directed behavior and goal-setting (value), modeling and behavioral experiments (expectancy), sub-goals and behavioral activation (timing), as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)." | 改成「作者轉述 Rozental & Carlbring (2014) 的論點：…」，保留標註；ingest 第 5 篇時改成直接引用那篇 |
+| 2 | A 標註類型 | 內容 | wiki/concepts/procrastination-definition.md:25；wiki/myths/myth-work-better-under-pressure.md:32 | Steel (2010) 是**研究發現**（empirical evidence has concluded），卻標成論點用的 `［轉述：Steel 2010］`。中文也寫成「實證研究的結論是」，把一項研究寫成通則。迷思頁「喚起型（為了刺激而拖延）」的括號說明是 wiki 自己加的，原文沒有解釋。（好的一面：兩頁都寫明 Steel (2010) 不在 raw/ 裡，沒有被當成 raw/ 的來源） | PDF p. 2 "Although having been conceptualized as involving different types of delay, i.e., arousal, avoidant, and decisional procrastination, empirical evidence has concluded that it consists of only one single underlying factor defined as dysfunctional delay (Steel, 2010)." | 改成 `［原始研究：Steel 2010］`，中文改成「Rozental et al. (2018) 轉述一項研究（Steel 2010）發現…」。注意中文**不要寫成 `(Steel, 2010`**（有逗號），否則 lint #15 會把它當成引用鍵；拿掉括號說明，或另附出處 |
+| 3 | B 過度推論 | 內容 | wiki/strategies/goal-setting-and-deadlines.md:12、33、40 | 效果量 −0.40 到 1.42 的範圍，涵蓋的是**自我控制、自我監控和目標設定**三種隨機對照試驗，wiki 卻寫成目標設定本身的結果（摘要和限制都寫「直接針對拖延做目標設定的隨機對照試驗…結果差異很大」）。另外「5 項研究」是 wiki 自己數引用得到的，原文沒有寫這個數字（違反 AGENTS.md §2 第 3 條） | PDF p. 2 "The only randomized controlled trials that have implemented a motivational or volitional standpoint more directly include self-control (Lopez and Wambach, 1982; Davis, 1984), self-monitoring (Pfister, 2002), and goal-setting (Mühlberger and Traut-Mattausch, 2015; Muñoz-Olano and Hurtado-Parrado, 2017)." | 改成「從動機或意志角度直接針對拖延的隨機對照試驗（自我控制、自我監控、目標設定），效果從 −0.40 到 1.42…」，刪掉「5 項」；摘要和限制也一併改 |
+| 4 | B 誇大＋E 標記 | 內容 | wiki/strategies/psychological-treatments.md:47 | 「治療對情緒調節、考試焦慮、憂鬱、焦慮和生活品質有小到中等的效果」標 🟢[統合分析] (描述)，但作者明確說次要結果**沒有合併計算**，所以不是統合分析的結果；(描述) 也不是效果的研究設計。而且憂鬱、焦慮、生活品質只來自**一項研究**（第一作者團隊的 Rozental et al., 2015a），多數比較不顯著（焦慮和考試焦慮全部不顯著） | PDF p. 5 "a synthesis of the results was not feasible." ；PDF p. 8 "This is presently the only study that has assessed the effects of a psychological" | 改標 ⚪[理論推論]（作者對個別研究的整理），寫成「作者整理個別研究的結果…；其中憂鬱、焦慮、生活品質只來自一項研究，多數比較不顯著」 |
+| 5 | B 只寫一面 | 內容 | wiki/strategies/psychological-treatments.md:49 | 只寫自尊的結果偏向對照組，漏了完美主義也偏向對照組（Larson, 1992）。另外依新的範本規則，作者對這個結果的回應（可能只是量表或樣本的隨機變異）也要寫出 | PDF p. 9 "In addition, the results seemed to go in an opposite direction in two studies exploring the effects for perfectionism and self-esteem, i.e., favoring control" | 改成「兩項研究在完美主義和自尊上的結果偏向對照組」，附這句；另加一行作者的回應（p. 11 "might just represent an artifact of the self-report measures being used or the random variation in the samples included."） |
+| 6 | B 只寫一面 | 內容 | wiki/strategies/psychological-treatments.md:29 | 發表偏誤只寫了讓人放心的一面（Egger 檢定不顯著），漏了作者也提到的：漏斗圖看起來有些不對稱，而且只有一個納入研究事先註冊 | PDF p. 5 "Performing a visual inspection suggested some funnel plot asymmetry." ；PDF p. 12 "This is particularly relevant given that only one of the included studies was pre-registered as a clinical trial (Rozental et al., 2015a)." | 補兩行；保留作者的整體判斷（風險相當低），讓兩面並列 |
+| 7 | B 過度推論 | 內容 | wiki/topics/improving-procrastination.md:12、31；wiki/strategies/goal-setting-and-deadlines.md:21 | 主題頁寫「其他策略都沒有統合分析支持」，目標設定頁也寫「沒有統合分析支持」。但自我控制、自我監控、目標設定的隨機對照試驗**有被納入**這篇統合分析的整體效果（見 Table 1），只是沒有單獨的合併結果。另外主題頁第 31 行「CBT 常用的技巧可以對應到…四個變項」寫成事實，原文是作者引用 Rozental & Carlbring (2014) 的論點 | PDF p. 11 "In addition, it should be noted that several of the other studies that were explored used specific interventions that are often employed as part of CBT, such as self-monitoring, and goal setting techniques." | 改成「這些策略沒有單獨的統合結果；部分目標設定、自我控制和自我監控的研究被納入心理治療的整體統合分析」；第 31 行改成「Rozental 等人引用的論點認為…」 |
+| 8 | B 講錯 | 內容 | wiki/sources/rozental-et-al-2018.md:44 | 「作者把心理治療的**效果**和時間動機理論的四個變項對應起來」不對：原文對應的是 CBT 的**技巧**，不是效果，也沒有檢驗各變項的效果 | PDF p. 11（同 #1 的原句） | 改成「作者轉述 Rozental & Carlbring (2014) 的論點：CBT 常用的技巧可以對應到 Steel (2007) 提出的四個變項」 |
+| 9 | F 名稱衝突（預防） | 內容 | wiki/sources/rozental-et-al-2018.md:55 附近 | 原文在 p. 11–12 引用了**另一篇** Rozental et al. (2018)（網路 CBT 和團體 CBT 的隨機試驗），和本 wiki 的引用鍵 `Rozental et al., 2018` 同名同年。目前 wiki 沒有使用那篇的結果，但之後很容易混淆 | PDF p. 12 "Some evidence of this was provided by Rozental et al. (2018), in which participants in group treatment fared better in the long-run than those only receiving an unguided intervention format" | 在來源頁限制段加一行說明；之後若要引用，寫成 `［原始研究：Rozental et al. 2018 團體治療試驗］`，並在中文寫明「另一篇同名研究」 |
+| 10 | F 可追溯性 | 內容 | wiki/strategies/psychological-treatments.md:16 | 「做法」對心理治療的寬鬆定義沒有出處 | PDF p. 3 "using a very broad definition of psychological treatments to identify studies where some form of intervention has been delivered in a pre-specified and coherent fashion." | 附 ⚪[理論推論] 和這句原文 |
+| 11 | F 利益關係 | 內容 | wiki/strategies/psychological-treatments.md:42–43 | 策略頁唯一舉的單一研究例子（Rozental et al., 2015a，中到大的效果）是第一作者團隊自己的研究，來源頁寫了，策略頁沒有寫 | PDF p. 11 "The only study that has explicitly developed its treatment in accordance with these variables is performed by Rozental et al. (2015a), warranting further exploration and replication by an independent group of researchers." | 在第 42 行下補一句「這是本文第一作者團隊的研究，作者也建議由獨立團隊重複驗證」 |
+| 12 | F 限制段漏列 | 內容 | wiki/sources/rozental-et-al-2018.md:46–56 | 作者自己列的限制漏了三項，而且依新的範本規則，作者的回應也要寫：(a) 只有一人做文獻搜尋，灰色文獻沒找（作者回應：無法取得的博士論文樣本小、偏誤高，影響不大）；(b) 只納入和無治療組比較的研究，排除了 14 個研究（作者回應：不同對照組不建議放在同一個統合分析）；(c) 納入標準很寬，造成異質性。第 53 行「各研究用的量表差異很大」也沒有出處 | PDF p. 12 "However, given that only AR conducted the search, some studies might have been missed out." ；PDF p. 12 "However, as a consequence, a total of 14 studies were excluded from the quantitative synthesis, some of which might have been informative with regard to their benefits for treating procrastination." | 補三行 ⚪，每行下附作者的回應；第 53 行附 p. 12 "Lastly, the use of self-report measures varied greatly between the included studies" |
+
+**特別檢查的結果**
+
+- **轉述的研究被當成 raw/ 來源**：沒有發現。Steel (2010) 在來源頁、定義頁和迷思頁都寫明不在 raw/ 裡、和 Steel (2007) 是不同篇。問題只在標註類型（#2）。但要注意兩件反方向的事：Rozental & Carlbring (2014) 其實在 raw/ 裡（#1）；原文另外引用了一篇同名同年的 Rozental et al. (2018)（#9）。
+- **策略頁誇大效果**：psychological-treatments.md 的整體寫法很保守（摘要和限制都寫了「不能保證有效」、CBT 合併時不顯著、中等效果頂多是暫定的）。誇大的地方集中在次要結果（#4）和只寫一面的地方（#5、#6）。goal-setting 頁的問題是把三種介入的結果算到目標設定上（#3）。
+
+**沒有發現問題的項目**
+
+- 統合分析的主要數字（g = 0.34、CBT 0.35 和 0.55、異質性、Egger 檢定、92% 的盲化偏誤風險）都標 🟢，研究設計 (實驗) 或 (描述) 正確；作者的形容（small、quite modest、tentative at best）都標 ⚪ 並附原句。
+- 盛行率頁的「最多約 20%」標 🟡 (描述) 並附原始研究，也註明了和 Steel (2007) 引用的研究都有 Ferrari 參與。
+- outcomes 頁的兩行都標 ⚪，正確呈現作者的轉述和「幾乎都來自自評量表的相關」。
+- 抽查的原句和頁碼都和 PDF 一致。
+
 ### Johansson et al. (2023)
+
+已依本段報告修正，見 `wiki/log.md` 和 commit 6547fe2。
 
 審查日期：2026-11-30
 範圍：`wiki/` 中所有以 `(Johansson et al., 2023` 引用的頁面（5 頁，共 36 行引用），加上連到這些頁面的 2 個主題頁（consequences-of-procrastination、what-is-procrastination）。對照 `raw/2023-johansson-et-al-procrastination-health.pdf`（`pdftotext` 逐頁抽取）。審查的是尚未 commit 的 ingest 版本。

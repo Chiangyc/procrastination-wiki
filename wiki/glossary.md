@@ -98,3 +98,6 @@ updated: 2026-11-30
 | 實施意圖 | implementation intentions | 事先寫好「在什麼情況下，我就做什麼」 | goal-setting-and-deadlines |
 | 自我監控 | self-monitoring | 記錄、追蹤自己的行為 | goal-setting-and-deadlines |
 | 功能不良的延後 | dysfunctional delay | 拖延的共同因素 | procrastination-definition |
+| 漏斗圖 | funnel plot | 用來檢查發表偏誤的圖 | psychological-treatments |
+| 安全失效數 | fail-safe N | 還要多少個沒有效果的研究，整體效果才會變得不顯著 | psychological-treatments |
+| 灰色文獻 | gray literature | 未正式發表的稿件、研討會摘要等 | rozental-et-al-2018 |

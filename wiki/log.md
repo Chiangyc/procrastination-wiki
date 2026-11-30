@@ -8,6 +8,29 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 依 AI 審查修正 Rozental et al. (2018) 相關頁面，並更新規則
+
+- 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Rozental et al. (2018) 段落（12 個內容問題），由使用者決定處理方式
+- 說話者和標註：
+  - CBT 技巧對應 TMT 四個變項：[[psychological-treatments|心理治療]]、[[temporal-motivation-theory|時間動機理論]]、來源頁改成「Rozental et al. (2018) 引用 Rozental & Carlbring (2014) 的論點」；來源頁也改正為「對應的是技巧，不是效果」
+  - Steel (2010)：[[procrastination-definition|拖延的定義]]、[[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]] 改標 `［原始研究：Steel 2010］`，寫成「一項研究發現」，拿掉 wiki 自己加的括號說明
+- [[goal-setting-and-deadlines|設定目標與截止日]]：−0.40 到 1.42 的範圍改寫成自我控制、自我監控和目標設定三種試驗合起來的結果；刪掉自己數的「5 項」；「沒有統合分析支持」改成「沒有單獨的統合結果，部分研究被納入整體統合分析」；文獻背景那行由 🟢 改標 ⚪
+- [[improving-procrastination|可以怎麼改善]]：同樣改寫「沒有統合分析支持」；CBT 對應四個變項改成引用的論點
+- [[psychological-treatments|心理治療]]：
+  - 次要結果改標 🟡，寫明沒有合併計算；逐項列出原文報告的全部次要結果，註明憂鬱、焦慮、生活品質只來自一項研究（第一作者團隊的 Rozental et al., 2015a），多數比較不顯著
+  - 偏向對照組的結果列出完美主義和自尊兩項，並寫出作者的回應
+  - 發表偏誤列出漏斗圖不對稱、Egger 檢定、安全失效數、只有一個研究事先註冊，以及作者的整體判斷
+  - 「做法」補上出處；單一研究例子註明是第一作者團隊的研究
+- [[rozental-et-al-2018|Rozental et al. (2018)]]：補上三項漏列的限制和作者的回應；量表差異補上出處；註明原文還引用另一篇同作者同年份的試驗，提到時標 `［原始研究：Rozental et al. 2018 團體與網路 CBT 比較試驗］`
+- `glossary.md`：新增漏斗圖、安全失效數、灰色文獻
+- 規則更新（`docs/citation-and-tags.md`）：
+  - 🟢 只能用在原文明確報告為合併結果的數字；統合分析文章裡的個別研究結果和沒有合併的次要結果，一律標 🟡
+  - 列出某類結果時，要列出原文的全部項目和原文的整體判斷
+  - 不可以自己計數；原文沒寫的數量不能寫
+- 判斷後的決定：統合分析描述自身納入樣本、研究程序和整體分析（例如偏誤風險評估、發表偏誤檢驗）的 17 行維持 🟢 (描述)；規則 1 補上這條說明和 ✓/✗ 範例。goal-setting-and-deadlines.md 的文獻背景那行（從動機或意志角度的隨機對照試驗很少）由 🟢 改標 ⚪，經使用者同意
+- **待辦**：ingest Rozental & Carlbring (2014) 時，把目前透過 Rozental et al. (2018) 引用它的地方改成直接引用 raw/ 原文：[[psychological-treatments|心理治療]]、[[temporal-motivation-theory|時間動機理論]]、[[rozental-et-al-2018|Rozental et al. (2018)]] 的「主要發現」，以及 [[improving-procrastination|可以怎麼改善]] 的證據強度提醒
+- 原因：AI 審查發現沒有合併的結果被標 🟢、只列出部分結果、wiki 自己計數，所以把這些判斷寫進規則
+
 ## 2026-11-30 edit | Rozental et al. (2018) ingest 後的修正
 
 - [[procrastination-outcomes|拖延的影響]]：Rozental 的「中等範圍」和 Johansson 的結果並列，差異的理由只引用 Johansson 原文的兩句說明；log 中 wiki 自己的「不算衝突」判斷改為中性描述

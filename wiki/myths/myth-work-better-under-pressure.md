@@ -29,7 +29,7 @@ updated: 2026-11-30
 - 作者形容：也許有一些拖延是為了刺激，但不多 ⚪[理論推論] (Steel, 2007, PDF p. 14) "Evidence has suggested that perhaps some procrastination is motivated by sensation seeking, but not very much."
 - 有研究發現，「期待在最後一刻做這件事的刺激感」這個理由，只有 6.4% 的學生認同 🟡[單一研究] (描述) (Steel, 2007, PDF p. 14) ［原始研究：Kachgal et al. 2001; Solomon & Rothblum 1984］ "It was not well endorsed, with only 6.4% of students responding positively to its most popular item, “Looked forward to the excitement of doing this task at the last minute.”"
 - 另一項研究中，「我喜歡在最後一刻做事的刺激和挑戰」是評分最低的拖延理由之一 🟡[單一研究] (描述) (Steel, 2007, PDF p. 14) ［原始研究：Froehlich 1987］ "Likewise, Froehlich (1987) found that one of the lowest rated reasons for procrastinating was “I like the excitement and challenge of doing things at the last minute.”"
-- Rozental et al. (2018) 轉述 Steel (2010)：拖延曾被分出「喚起型」（為了刺激而拖延），但實證研究的結論是，拖延只有一個共同的因素 🟡[單一研究] (設計未載明) (Rozental et al., 2018, PDF p. 2) ［轉述：Steel 2010］ "Although having been conceptualized as involving different types of delay, i.e., arousal, avoidant, and decisional procrastination, empirical evidence has concluded that it consists of only one single underlying factor defined as dysfunctional delay (Steel, 2010)."
+- 拖延曾被分出「喚起型」（arousal）等類型；Rozental et al. (2018) 轉述一項研究（Steel 2010）發現，拖延只有一個共同的因素 🟡[單一研究] (設計未載明) (Rozental et al., 2018, PDF p. 2) ［原始研究：Steel 2010］ "Although having been conceptualized as involving different types of delay, i.e., arousal, avoidant, and decisional procrastination, empirical evidence has concluded that it consists of only one single underlying factor defined as dysfunctional delay (Steel, 2010)."
   - Steel (2010) 不在 raw/ 裡，和 [[steel-2007|Steel (2007)]] 是不同篇。
 
 ### 壓力只是延後了
