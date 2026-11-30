@@ -3,7 +3,7 @@ title: 拖延的定義
 aliases: [拖延的定義, 拖延, procrastination, definition of procrastination]
 type: concept
 tags: [是什麼, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
@@ -19,6 +19,11 @@ updated: 2026-11-30
 - Steel 綜合以上要素提出的定義：自願延後原本打算做的事，即使預期延後會讓自己更糟 ⚪[理論推論] (Steel, 2007, PDF p. 2) "Combining these elements suggests that to procrastinate is to voluntarily delay an intended course of action despite expecting to be worse off for the delay."
 - Sirois 和 Pychyl (2013) 也沿用這個定義 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 5) "The voluntary delay of an intended action despite knowing that one will probably be worse off for the delay illustrated in the above scenarios is how research psychologists have defined procrastination (e.g., Steel, 2007)."
 - Johansson et al. (2023) 也轉述了 Steel (2007) 的定義 ⚪[理論推論] (Johansson et al., 2023, PDF p. 2) ［轉述：Steel 2007］ "Procrastination is defined as voluntarily delaying an intended course of action despite expecting to be worse off because of the delay"
+
+## 只有一種拖延？
+
+- Rozental et al. (2018) 轉述 Steel (2010)：拖延曾被分成喚起型、逃避型、決策型等類型，但實證研究的結論是，拖延只有一個共同的因素，也就是「功能不良的延後」 🟡[單一研究] (設計未載明) (Rozental et al., 2018, PDF p. 2) ［轉述：Steel 2010］ "Although having been conceptualized as involving different types of delay, i.e., arousal, avoidant, and decisional procrastination, empirical evidence has concluded that it consists of only one single underlying factor defined as dysfunctional delay (Steel, 2010)."
+  - Steel (2010) 不在 raw/ 裡，和 [[steel-2007|Steel (2007)]] 是不同篇；本 wiki 只能透過 Rozental et al. (2018) 的轉述引用它。
 
 ## 正向的「拖延」
 
@@ -47,3 +52,4 @@ updated: 2026-11-30
 - [[steel-2007|Steel (2007)]]
 - [[johansson-et-al-2023|Johansson et al. (2023)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+- [[rozental-et-al-2018|Rozental et al. (2018)]]

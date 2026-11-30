@@ -20,6 +20,7 @@ updated: 2026-11-30
 - [[steel-2007|Steel (2007)：拖延的本質]]：統合分析加理論回顧
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)：拖延與短期情緒調節的優先性]]：理論文章
 - [[johansson-et-al-2023|Johansson et al. (2023)：拖延與之後健康結果的關聯]]：世代研究（追蹤研究）
+- [[rozental-et-al-2018|Rozental et al. (2018)：以心理治療改善拖延的系統性回顧與統合分析]]：統合分析（隨機對照試驗）
 
 ## 概念
 
@@ -38,6 +39,7 @@ updated: 2026-11-30
 
 ## 策略
 
+- [[psychological-treatments|心理治療（含認知行為治療）]]
 - [[goal-setting-and-deadlines|設定目標與截止日]]
 - [[stimulus-control|刺激控制]]
 - [[other-strategies|其他改善策略]]

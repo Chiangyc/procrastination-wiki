@@ -85,3 +85,16 @@ updated: 2026-11-30
 | E 值 | E-value | 未測量的干擾因子要多強，才能解釋掉觀察到的關聯 | johansson-et-al-2023 |
 | 純粹拖延量表 | Pure Procrastination Scale (PPS) | 測量拖延傾向的自評量表 | johansson-et-al-2023 |
 | 失能性疼痛 | disabling pain | 影響日常活動的疼痛 | procrastination-outcomes |
+| 系統性回顧 | systematic review | 依事先定好的規則，完整搜尋並整理某個問題的研究 | rozental-et-al-2018 |
+| 隨機對照試驗 | randomized controlled trial (RCT) | 把參與者隨機分到治療組或對照組的實驗 | rozental-et-al-2018 |
+| 等候名單對照組 | wait-list control | 先不接受治療、等研究結束後才接受治療的對照組 | rozental-et-al-2018 |
+| 心理治療 | psychological treatment | 以心理學方法進行的介入 | psychological-treatments |
+| 認知行為治療 | cognitive behavior therapy (CBT) | 透過調整想法和行為來改善問題的心理治療 | psychological-treatments |
+| Hedges' g | Hedges' g | 兩組平均數差異的標準化效果量 | rozental-et-al-2018 |
+| 異質性 | heterogeneity | 各研究結果之間的差異程度 | psychological-treatments |
+| 子群組分析 | subgroup analysis | 只分析符合某個條件的研究 | psychological-treatments |
+| 偏誤風險 | risk of bias | 研究設計或執行上可能讓結果偏差的程度 | rozental-et-al-2018 |
+| 盲化 | blinding | 讓參與者或評估者不知道誰接受了治療 | rozental-et-al-2018 |
+| 實施意圖 | implementation intentions | 事先寫好「在什麼情況下，我就做什麼」 | goal-setting-and-deadlines |
+| 自我監控 | self-monitoring | 記錄、追蹤自己的行為 | goal-setting-and-deadlines |
+| 功能不良的延後 | dysfunctional delay | 拖延的共同因素 | procrastination-definition |

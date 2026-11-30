@@ -3,7 +3,7 @@ title: 拖延有多普遍
 aliases: [拖延有多普遍, 拖延的盛行率, 人口統計, prevalence of procrastination]
 type: concept
 tags: [是什麼, 學業]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
@@ -16,6 +16,8 @@ updated: 2026-11-30
 - 有研究估計，80%–95% 的大學生會拖延，約 75% 自認是拖延者，將近 50% 長期而且有問題地拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Ellis & Knaus 1977; O’Brien 2002; Potts 1987 等］ "Estimates indicate that 80%–95% of college students engage in procrastination (Ellis & Knaus, 1977; O’Brien, 2002), approximately 75% consider themselves procrastinators (Potts, 1987), and almost 50% procrastinate consistently and problematically (Day, Mensink, & O’Sullivan, 2000; Haycock, 1993; Micek, 1982; Onwuegbuzie, 2000a; Solomon & Rothblum, 1984)."
 - 一項研究中，學生自述拖延通常佔每天活動的三分之一以上，常見的形式是睡覺、玩樂或看電視 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Pychyl et al. 2000］ "The absolute amount of procrastination is considerable, with students reporting that it typically occupies over one third of their daily activities, often enacted through sleeping, playing, or TV watching (Pychyl, Lee, Thibodeau, & Blunt, 2000)."
 - 有研究估計，約 15%–20% 的成人長期拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Harriott & Ferrari 1996］ "In addition to being endemic during college, procrastination is also widespread in the general population, chronically affecting some 15%–20% of adults (J. Harriott & Ferrari, 1996; “Haven’t Filed Yet,” 2003)."
+- Rozental et al. (2018) 引用 Ferrari 等人 (2007) 的研究：最多約 20% 的成人認為自己在日常生活中受拖延所苦 🟡[單一研究] (描述) (Rozental et al., 2018, PDF p. 2) ［原始研究：Ferrari et al. 2007］ "According to research, up to 20% of the adult population regard themselves as struggling with procrastination in their everyday lives (Ferrari et al., 2007)."
+  - 上面 Steel (2007) 的成人比例引用的是 Harriott & Ferrari (1996)，這裡 Rozental et al. (2018) 的成人比例引用的是 Ferrari 等人 (2007)。兩個數字的原始研究都有 Ferrari 參與，不是兩組彼此獨立的研究者得到的結果。
 - 一項研究發現，超過 95% 的拖延者希望減少拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：O’Brien 2002］ "People most strongly characterize it as being bad, harmful, and foolish (Briody, 1980), and over 95% of procrastinators wish to reduce it (O’Brien, 2002)."
 
 ## 年齡
@@ -38,7 +40,7 @@ updated: 2026-11-30
 
 ## 限制
 
-- 盛行率數字都是 Steel 轉述的較早期研究，不是 Steel 自己做的統合分析。
+- 盛行率數字都是 Steel 和 Rozental 等人轉述的研究，不是這兩篇自己做的統合分析。
 - 年代趨勢的結果會隨納入的年份和國家改變，見上方。
 
 ## 相關頁面
@@ -47,3 +49,4 @@ updated: 2026-11-30
 - [[procrastination-definition|拖延的定義]]
 - [[procrastination-as-trait|拖延是一種人格特質]]
 - [[steel-2007|Steel (2007)]]
+- [[rozental-et-al-2018|Rozental et al. (2018)]]

@@ -3,7 +3,7 @@ title: 刺激控制
 aliases: [刺激控制, 調整環境, 減少誘惑, stimulus control]
 type: strategy
 tags: [怎麼改善, 介入]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
@@ -32,6 +32,7 @@ updated: 2026-11-30
 - 支持的研究是 Steel 轉述的單一研究，設計未載明，也沒有效果量。
 - 重複驗證的研究同時使用了其他方法（讚美），效果無法歸給刺激控制本身。
 - 不能保證有效。
+- 刺激控制也是認知行為治療常用的技巧之一，對應時間動機理論的「對延遲的敏感度」，見 [[psychological-treatments|心理治療（含認知行為治療）]]。
 
 ## 教學例子
 
@@ -43,3 +44,4 @@ updated: 2026-11-30
 - [[improving-procrastination|可以怎麼改善]]
 - [[impulsiveness-and-distractibility|衝動性與分心]]
 - [[steel-2007|Steel (2007)]]
+- [[psychological-treatments|心理治療（含認知行為治療）]]

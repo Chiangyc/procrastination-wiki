@@ -3,7 +3,7 @@ title: 時間動機理論
 aliases: [時間動機理論, Temporal Motivation Theory, TMT]
 type: concept
 tags: [理論, 為什麼拖延]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
@@ -46,6 +46,12 @@ updated: 2026-11-30
 - 作者的結論：TMT 預測的關係都得到支持 ⚪[理論推論] (Steel, 2007, PDF p. 17) "These findings provide good convergent validity of TMT, as every outcome that it predicted was obtained (see Table 1)."
 - 支持這個結論的各項相關係數，見上表連結的各概念頁。
 
+## 和治療的對應
+
+- Rozental et al. (2018) 的作者主張，認知行為治療常用的技巧可以對應到 TMT 的四個變項：價值（目標設定等）、期望（示範、行為實驗）、時間（子目標、行為活化）、對延遲的敏感度（刺激控制、實施意圖） ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) ［轉述：Rozental & Carlbring 2014］ "Targeting these aspects could therefore be perceived as important, and CBT usually provides corresponding interventions, e.g., value-directed behavior and goal-setting (value), modeling and behavioral experiments (expectancy), sub-goals and behavioral activation (timing), as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)."
+- 作者也指出，唯一明確依這四個變項設計治療的，是第一作者團隊自己的研究，需要獨立團隊重複驗證 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "The only study that has explicitly developed its treatment in accordance with these variables is performed by Rozental et al. (2015a), warranting further exploration and replication by an independent group of researchers."
+- 治療效果見 [[psychological-treatments|心理治療（含認知行為治療）]]。
+
 ## 作者的示意例子
 
 - 作者用大學生 Thomas Delay 的例子說明 TMT：學期初就拿到 12 月 15 日要交的報告，但寫報告的好處很遙遠，社交的樂趣卻一直在眼前，所以「寫報告」的吸引力要到截止日前才超過「社交」 ⚪[理論推論] (Steel, 2007, PDF p. 7) "In this example, the switch in motivational rank occurs on December 3rd, leaving just 12 days for concentrated effort."
@@ -69,3 +75,5 @@ updated: 2026-11-30
 - [[improving-procrastination|可以怎麼改善]]
 - [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 - [[steel-2007|Steel (2007)]]
+- [[psychological-treatments|心理治療（含認知行為治療）]]
+- [[rozental-et-al-2018|Rozental et al. (2018)]]

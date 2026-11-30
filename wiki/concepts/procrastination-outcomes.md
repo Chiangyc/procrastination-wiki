@@ -3,7 +3,7 @@ title: 拖延的影響：表現、健康與情緒
 aliases: [拖延的影響, 拖延與表現, 拖延與健康, 拖延與情緒, outcomes of procrastination]
 type: concept
 tags: [影響, 學業, 健康]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
@@ -54,6 +54,14 @@ updated: 2026-11-30
 - 作者推測，介入拖延不太可能對單一健康結果有大的效果，但可能對許多健康結果有小的效果；本研究沒有檢驗介入 ⚪[理論推論] (Johansson et al., 2023, PDF p. 8) "Thus, although it seems that intervening on procrastination is unlikely to produce large associations with any specific health outcome, it could possibly produce small associations with a diverse set of different health outcomes."
 - 這是縱貫相關，不能說「拖延導致健康變差」；限制見 [[johansson-et-al-2023|Johansson et al. (2023)]]。
 
+### Rozental et al. (2018) 的整理
+
+- 作者轉述先前研究的結果：拖延的自評量表和憂鬱、焦慮、壓力、生活品質有顯著關聯，平均相關在中等範圍 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) ［原始研究：van Eerde 2003b; Steel 2007; Beutel et al. 2016］ "studies have revealed significant relationships between self-report measures of procrastination, depression, anxiety, stress, and quality of life, with average correlations being in the moderate range (van Eerde, 2003b; Steel, 2007; Beutel et al., 2016)."
+- 作者也指出，拖延和精神疾患的關係，目前幾乎都來自不同自評量表之間的相關 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "This should help clarify the relationship between procrastination and psychiatric disorders, which, at present, has almost exclusively been derived from correlations of different self-report measures (c.f., Beutel et al., 2016)."
+- 和上面 Johansson et al. (2023) 的結果並列：Johansson 的作者自己指出，他們發現的關聯和多數先前研究方向相同，但比較小 ⚪[理論推論] (Johansson et al., 2023, PDF p. 7) "The identified associations are in the same direction, but to a lesser magnitude, than those reported in most previous studies on procrastination and health outcomes."
+  - Johansson 的作者認為，最大的差別是他們控制了大量干擾因子 ⚪[理論推論] (Johansson et al., 2023, PDF p. 7) "However, the arguably largest difference between this study and most previous studies is that we controlled for an extensive set of potential confounders."
+- 治療拖延是否也改善憂鬱、焦慮等，見 [[psychological-treatments|心理治療（含認知行為治療）]]。
+
 ## 情緒
 
 兩篇來源對情緒的看法不同，見 [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]。
@@ -94,3 +102,5 @@ updated: 2026-11-30
 - [[steel-2007|Steel (2007)]]
 - [[johansson-et-al-2023|Johansson et al. (2023)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+- [[psychological-treatments|心理治療（含認知行為治療）]]
+- [[rozental-et-al-2018|Rozental et al. (2018)]]

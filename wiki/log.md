@@ -8,6 +8,36 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | Rozental et al. (2018) ingest 後的修正
+
+- [[procrastination-outcomes|拖延的影響]]：Rozental 的「中等範圍」和 Johansson 的結果並列，差異的理由只引用 Johansson 原文的兩句說明；log 中 wiki 自己的「不算衝突」判斷改為中性描述
+- [[procrastination-definition|拖延的定義]]、[[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]：來自 Steel (2010) 的說法改成「Rozental et al. (2018) 轉述 Steel (2010)」，標 `［轉述：Steel 2010］`；兩頁和 [[rozental-et-al-2018|Rozental et al. (2018)]] 來源頁註明 Steel (2010) 不在 raw/，和 Steel (2007) 是不同篇
+- [[procrastination-prevalence|拖延有多普遍]]：「最多約 20%」改為註明引用 Ferrari 等人 (2007)；刪掉「相近的數字」，改註明兩個比例的原始研究都有 Ferrari 參與
+- [[goal-setting-and-deadlines|設定目標與截止日]]：改寫成「5 項研究的效果從 −0.40 到 1.42」
+- [[psychological-treatments|心理治療]]、[[improving-procrastination|可以怎麼改善]]、[[rozental-et-al-2018|Rozental et al. (2018)]]：CBT 結果依「整體小效果 → 四個 CBT 研究合併不顯著 → 排除一個研究後中等效果（暫定）」呈現，白話摘要同步改寫
+- 原因：使用者在 commit 前要求修正
+
+## 2026-11-30 ingest | Rozental et al. (2018)
+
+- 來源：`2018-rozental-et-al-treatment-meta-analysis.pdf`
+- 模式：自動（第 4 篇）
+- 新增：
+  - 來源：[[rozental-et-al-2018|Rozental et al. (2018)]]
+  - 策略：[[psychological-treatments|心理治療（含認知行為治療）]]（🟢 統合分析）
+- 修改：
+  - [[improving-procrastination|可以怎麼改善]]：白話摘要、表格、證據強度提醒、相關策略加入心理治療（補充）
+  - [[goal-setting-and-deadlines|設定目標與截止日]]：新增「隨機對照試驗的結果」一節（目標設定等 RCT 的效果差異很大）、實施意圖的說明；白話摘要和限制同步更新（補充）
+  - [[stimulus-control|刺激控制]]：限制加一行，連到心理治療（補充）
+  - [[temporal-motivation-theory|時間動機理論]]：新增「和治療的對應」一節（補充）
+  - [[procrastination-prevalence|拖延有多普遍]]：加入「最多約 20% 的成人」（支持）
+  - [[procrastination-definition|拖延的定義]]：新增「只有一種拖延？」一節（補充）
+  - [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]：新增「Rozental et al. (2018) 的整理」一節（補充）
+  - [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]：加入「不一定和較差的表現有關，但很少有幫助」、拖延只有一個共同因素（補充）
+  - `index.md`（加入 2 頁）、`glossary.md`（加入 13 個術語）
+- 修改（非 wiki）：`scripts/lint.py`：行尾的連字號或破折號接回下一行時不留空白。原本「0.50–」換行接「0.80」會被正規化成「0.50 0.80」，和原句比對失敗；這是規格 §1.2 原有的「斷字接回」，屬於實作錯誤的修正，既有引用重跑全部通過。
+- 並列：Rozental 轉述先前研究的相關「在中等範圍」，Johansson et al. (2023) 形容自己的結果「很弱」，並自己指出結果比多數先前研究小。兩邊各附出處並列在 [[procrastination-outcomes|拖延的影響]]，差異的理由只引用 Johansson 原文寫出的說明。沒有新增爭議頁。
+- 原因：第 4 篇自動 ingest。
+
 ## 2026-11-30 lint-fix | 修正新 #4 規則找到的 9 行，並加上中文數字檢查
 
 - 依據：新的 #4 規則（含數字的行都要有出處）找到 9 行，使用者逐行確認處理方式
