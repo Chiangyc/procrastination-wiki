@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拖延是什麼？｜給大學生的心理學入門</title>
+<style>
+  :root {
+    --bg: #f6f3ee;
+    --paper: #fffdf9;
+    --ink: #22252b;
+    --muted: #5d6470;
+    --line: #e2ddd3;
+    --accent: #c8553d;
+    --accent-soft: #f6e3dc;
+    --green: #2f7d4f;  --green-bg: #e3f1e8;
+    --yellow: #9a6b00; --yellow-bg: #fbf0d4;
+    --white: #4b5563;  --white-bg: #eceef1;
+    --red: #b3261e;    --red-bg: #fbe3e1;
+    --idea: #3d5a9e;   --idea-bg: #e6ecf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #2b2d31; }
+  body {
+    font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+    color: var(--ink);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .deck { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; container-type: inline-size; }
+  .slide {
+    position: absolute; inset: 0;
+    background: var(--bg);
+    padding: 5.2% 6.5% 8.5%;
+    display: none; flex-direction: column;
+    font-size: 1.5cqw;
+    line-height: 1.6;
+  }
+  .slide.active { display: flex; }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; font-size: .78em; margin-bottom: .4em; }
+  h1 { font-size: 2.6em; line-height: 1.25; letter-spacing: .02em; }
+  h2 { font-size: 1.75em; line-height: 1.3; margin-bottom: .7em; }
+  p { margin-bottom: .6em; }
+  .lead { font-size: 1.15em; color: var(--muted); }
+  ul.points { list-style: none; display: grid; gap: .55em; }
+  ul.points li { padding-left: 1.1em; position: relative; }
+  ul.points li::before { content: ""; position: absolute; left: 0; top: .68em; width: .42em; height: .42em; border-radius: 50%; background: var(--accent); }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4em; align-items: start; }
+  .cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: .7em; padding: .9em 1.1em; }
+  .card h3 { font-size: 1.02em; margin-bottom: .4em; }
+  .card p, .card li { font-size: .95em; }
+  .big { font-size: 1.55em; font-weight: 700; line-height: 1.4; }
+  .quote-def {
+    background: var(--paper); border-left: .35em solid var(--accent);
+    padding: .9em 1.2em; border-radius: .3em; font-size: 1.35em; font-weight: 600; margin-bottom: .9em;
+  }
+  .mark { background: linear-gradient(transparent 60%, var(--accent-soft) 60%); }
+  .tag {
+    display: inline-block; font-size: .7em; font-weight: 700; line-height: 1.5;
+    padding: .05em .55em; border-radius: 999px; vertical-align: .15em; margin-right: .35em; white-space: nowrap;
+  }
+  .t-green  { color: var(--green);  background: var(--green-bg); }
+  .t-yellow { color: var(--yellow); background: var(--yellow-bg); }
+  .t-white  { color: var(--white);  background: var(--white-bg); }
+  .t-red    { color: var(--red);    background: var(--red-bg); }
+  .t-design { color: var(--muted); background: transparent; border: 1px solid var(--line); }
+  .idea {
+    background: var(--idea-bg); border: 1px dashed var(--idea); border-radius: .7em; padding: .9em 1.2em;
+  }
+  .idea .label { color: var(--idea); font-weight: 700; font-size: .8em; margin-bottom: .3em; display: block; }
+  .caution {
+    background: var(--paper); border: 1px solid var(--line); border-left: .35em solid var(--yellow);
+    border-radius: .3em; padding: .7em 1em; font-size: .92em; margin-top: auto;
+  }
+  .caution b { color: var(--yellow); }
+  .foot {
+    position: absolute; left: 6.5%; right: 6.5%; bottom: 3.2%;
+    display: flex; justify-content: space-between; align-items: flex-end; gap: 2em;
+    font-size: .62em; color: var(--muted); border-top: 1px solid var(--line); padding-top: .5em;
+  }
+  .foot .src::before { content: "出處："; font-weight: 700; }
+  .title-slide { justify-content: center; background: linear-gradient(135deg, #f6f3ee 0%, #f0e2d8 100%); }
+  .title-slide .lead { margin-top: .8em; }
+  .title-slide .meta { margin-top: 2.2em; font-size: .8em; color: var(--muted); }
+  .legend { display: grid; grid-template-columns: auto 1fr; gap: .55em 1em; align-items: center; }
+  .legend .tag { font-size: .8em; justify-self: start; }
+  .refs { list-style: none; display: grid; gap: .75em; font-size: .82em; }
+  .refs li { padding-left: 2em; text-indent: -2em; }
+  .vs { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1em; align-items: stretch; }
+  .vs .mid { align-self: center; color: var(--muted); font-weight: 700; }
+  .summary { counter-reset: s; list-style: none; display: grid; gap: .8em; }
+  .summary li { counter-increment: s; display: grid; grid-template-columns: 2em 1fr; gap: .6em; align-items: start; }
+  .summary li::before { content: counter(s); background: var(--accent); color: #fff; border-radius: 50%; width: 1.6em; height: 1.6em; display: grid; place-items: center; font-weight: 700; font-size: .9em; margin-top: .15em; }
+  .nav {
+    position: fixed; bottom: 14px; right: 18px; display: flex; gap: 8px; align-items: center;
+    color: #cfd2d8; font: 13px/1 -apple-system, "PingFang TC", sans-serif; z-index: 10;
+  }
+  .nav button { background: #44474e; color: #fff; border: 0; border-radius: 6px; padding: 7px 11px; cursor: pointer; font-size: 13px; }
+  .nav button:hover { background: #5a5e66; }
+  .progress { position: absolute; left: 0; bottom: 0; height: .35%; background: var(--accent); transition: width .2s; }
+  @media print {
+    @page { size: 1280px 720px; margin: 0; }
+    html, body { background: #fff; height: auto; overflow: visible; display: block; }
+    .deck { width: 1280px; aspect-ratio: auto; }
+    .slide { position: relative; display: flex !important; width: 1280px; height: 720px; font-size: 19px; page-break-after: always; break-after: page; }
+    .nav, .progress { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <!-- 1 封面 -->
+  <section class="slide title-slide">
+    <div class="kicker">PROCRASTINATION 101</div>
+    <h1>拖延是什麼？</h1>
+    <p class="lead">給大學生的心理學入門：定義、有多普遍、是不是一種性格</p>
+    <p class="meta">內容依據本專案 wiki 整理的五篇文獻；每頁底部列出處，最後一頁是完整參考文獻。</p>
+  </section>
+
+  <!-- 2 怎麼讀這份簡報 -->
+  <section class="slide">
+    <div class="kicker">開始之前</div>
+    <h2>怎麼讀這份簡報：證據的標籤</h2>
+    <div class="cols">
+      <div class="legend">
+        <span class="tag t-green">🟢 統合分析</span><span>合併很多研究算出來的結果</span>
+        <span class="tag t-yellow">🟡 單一研究</span><span>來自一項（或少數幾項）研究</span>
+        <span class="tag t-white">⚪ 理論推論</span><span>作者的主張、定義或推測</span>
+        <span class="tag t-red">🔴 通俗說法</span><span>一般說法，沒有研究支持（本簡報沒有用到）</span>
+      </div>
+      <div class="card">
+        <h3>另外兩件事</h3>
+        <ul class="points">
+          <li><span class="tag t-design">相關</span>表示兩件事「一起出現」，<b>不代表</b>其中一件造成另一件。</li>
+          <li><span class="idea" style="padding:.05em .5em;border-radius:.4em;font-size:.8em">💡 教學用例子</span> 是為了好懂而編的情境，<b>不是研究內容</b>。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot"><span class="src">本專案 wiki 的標記規則（docs/citation-and-tags.md）</span><span>2 / 13</span></div>
+  </section>
+
+  <!-- 3 情境 -->
+  <section class="slide">
+    <div class="kicker">先想一想</div>
+    <h2>這算不算拖延？</h2>
+    <div class="idea">
+      <span class="label">💡 教學用例子，非研究內容</span>
+      <p class="big">小美打算這週末寫完報告，也知道拖到週日晚上會很趕。週六她還是先追了劇，報告留到最後一晚。</p>
+    </div>
+    <p style="margin-top:1.2em" class="lead">她不是不想寫，而是「明明打算做、也知道延後不好，卻還是延後了」。下一頁看看研究者怎麼定義拖延。</p>
+    <div class="foot"><span class="src">wiki〈拖延的定義〉的教學例子（非研究內容）</span><span>3 / 13</span></div>
+  </section>
+
+  <!-- 4 定義 -->
+  <section class="slide">
+    <div class="kicker">一、拖延怎麼定義</div>
+    <h2>研究者的定義</h2>
+    <div class="quote-def">拖延＝<span class="mark">自願</span>延後<span class="mark">原本打算做</span>的事，即使<span class="mark">預期延後會讓自己更糟</span>。</div>
+    <div class="cols3">
+      <div class="card"><h3>① 自願</h3><p>不是被別人或意外耽誤，是自己選擇延後。</p></div>
+      <div class="card"><h3>② 原本打算做</h3><p>延的是自己本來就想做的事。</p></div>
+      <div class="card"><h3>③ 預期會更糟</h3><p>心裡知道延後不划算，還是延了，所以被視為「不理性的延後」。</p></div>
+    </div>
+    <p style="margin-top:1em"><span class="tag t-white">⚪ 理論推論</span>這是 Steel (2007) 綜合各家說法提出的定義；本 wiki 收錄的五篇來源都使用或轉述這個定義。</p>
+    <div class="foot"><span class="src">Steel (2007)；Sirois &amp; Pychyl (2013)；Rozental &amp; Carlbring (2014)；Rozental et al. (2018)；Johansson et al. (2023)</span><span>4 / 13</span></div>
+  </section>
+
+  <!-- 5 什麼不算拖延 -->
+  <section class="slide">
+    <div class="kicker">一、拖延怎麼定義</div>
+    <h2>什麼「不算」這裡說的拖延？</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>一開始就不打算做</h3>
+        <p>拖延針對的是「原本打算做」的事。一開始就打算不做決定，研究者稱為「決策迴避」，和拖延不同。</p>
+        <p><span class="tag t-white">⚪ 理論推論</span></p>
+      </div>
+      <div class="card">
+        <h3>有好處的延後</h3>
+        <p>有些人把「等更多資訊再行動」也叫拖延。但這種正面的用法比較次要，研究討論的是負面的拖延。</p>
+        <p><span class="tag t-white">⚪ 理論推論</span></p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:1.1em">
+      <h3>拖延是一種「自我調節失敗」</h3>
+      <p>Steel 把拖延描述為普遍而有害的自我調節失敗：沒辦法讓自己的行為配合自己的目標。拖延和人格特質裡的「盡責性」概念重疊，但不等於盡責性。<span class="tag t-white">⚪ 理論推論</span></p>
+    </div>
+    <div class="foot"><span class="src">Steel (2007)</span><span>5 / 13</span></div>
+  </section>
+
+  <!-- 6 盛行率 -->
+  <section class="slide">
+    <div class="kicker">二、拖延有多普遍</div>
+    <h2>很多人都會拖延</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>大學生</h3>
+        <p class="big">80%–95% 會拖延<br>約一半長期而且有問題地拖延</p>
+        <p><span class="tag t-yellow">🟡 單一研究</span><span class="tag t-design">描述</span>有研究估計，經 Steel (2007) 轉述</p>
+      </div>
+      <div class="card">
+        <h3>成人</h3>
+        <p class="big">約 15%–20% 長期拖延</p>
+        <p><span class="tag t-yellow">🟡 單一研究</span><span class="tag t-design">描述</span>有研究估計，經 Steel (2007) 轉述</p>
+      </div>
+    </div>
+    <div class="caution"><b>要注意：</b>這些數字全部來自自評問卷。一篇回顧文章認為，真正受拖延所苦的人可能比自評的數字少。<span class="tag t-white">⚪ 理論推論</span></div>
+    <div class="foot"><span class="src">Steel (2007)；Rozental &amp; Carlbring (2014)</span><span>6 / 13</span></div>
+  </section>
+
+  <!-- 7 誰比較會拖延 -->
+  <section class="slide">
+    <div class="kicker">二、拖延有多普遍</div>
+    <h2>誰比較會拖延？</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>年齡</h3>
+        <p>年紀較大的人，拖延較少。</p>
+        <p><span class="tag t-green">🟢 統合分析</span><span class="tag t-design">相關</span></p>
+        <p style="color:var(--muted);font-size:.88em">這是比較<b>不同年齡的人</b>得到的結果，不是追蹤同一個人隨年齡改變；比較各樣本平均的分析也不顯著。</p>
+      </div>
+      <div class="card">
+        <h3>性別</h3>
+        <p>男性只比女性稍微多拖延一點，差異很小。</p>
+        <p><span class="tag t-green">🟢 統合分析</span><span class="tag t-design">相關</span></p>
+      </div>
+    </div>
+    <div class="foot"><span class="src">Steel (2007)</span><span>7 / 13</span></div>
+  </section>
+
+  <!-- 8 越來越多嗎 -->
+  <section class="slide">
+    <div class="kicker">二、拖延有多普遍</div>
+    <h2>拖延越來越多了嗎？兩份來源並列，不判斷誰對</h2>
+    <div class="vs">
+      <div class="card">
+        <h3>Steel (2007) 的統合分析</h3>
+        <ul class="points">
+          <li>到 2003 年為止的資料，拖延隨年代增加</li>
+          <li>加入 2004、2005 年的資料後，趨勢變得<b>不顯著</b></li>
+          <li>排除美國資料後，其他地區在增加</li>
+        </ul>
+        <p style="margin-top:.4em"><span class="tag t-green">🟢 統合分析</span><span class="tag t-design">相關</span></p>
+        <p style="font-size:.85em;color:var(--muted)">作者提醒：也可能只是大家比較願意承認自己拖延。<span class="tag t-white">⚪ 理論推論</span></p>
+      </div>
+      <div class="mid">並列</div>
+      <div class="card">
+        <h3>Rozental &amp; Carlbring (2014) 的轉述</h3>
+        <ul class="points">
+          <li>1970 年代約 4%–5% 的成人自述有拖延問題，近年是 15%–20%</li>
+        </ul>
+        <p style="margin-top:.4em"><span class="tag t-white">⚪ 理論推論</span>轉述的自評數字，不是統合分析</p>
+        <p style="font-size:.85em;color:var(--muted)">作者推測原因可能是大眾更意識到拖延，或和網路、手機等科技有關。</p>
+      </div>
+    </div>
+    <div class="foot"><span class="src">Steel (2007)；Rozental &amp; Carlbring (2014)</span><span>8 / 13</span></div>
+  </section>
+
+  <!-- 9 特質 -->
+  <section class="slide">
+    <div class="kicker">三、拖延是一時的，還是一種特質</div>
+    <h2>拖延相當穩定，研究者把它視為人格特質</h2>
+    <div class="cols3">
+      <div class="card"><h3>隔幾週再測</h3><p>多項研究平均，結果相當接近</p><p><span class="tag t-green">🟢 統合分析</span><span class="tag t-design">縱貫相關</span></p></div>
+      <div class="card"><h3>隔很多年再測</h3><p>一項研究顯示，結果仍然相當接近</p><p><span class="tag t-yellow">🟡 單一研究</span><span class="tag t-design">縱貫相關</span></p></div>
+      <div class="card"><h3>隔幾個月再測</h3><p>一項瑞典大學生研究，結果相當接近</p><p><span class="tag t-yellow">🟡 單一研究</span><span class="tag t-design">縱貫相關</span></p></div>
+    </div>
+    <div class="caution"><b>不同的說法：</b>一篇回顧文章寫道，它列出的常用拖延量表都沒有評估過再測信度；這和 Steel (2007) 轉述的長期再測研究不同。兩種說法並列，本簡報不判斷誰對。<span class="tag t-white">⚪ 理論推論</span><br>
+    <span style="color:var(--muted)">「特質」代表相對穩定，不代表不會改變。</span></div>
+    <div class="foot"><span class="src">Steel (2007)；Johansson et al. (2023)；Rozental &amp; Carlbring (2014)</span><span>9 / 13</span></div>
+  </section>
+
+  <!-- 10 意圖行動落差 -->
+  <section class="slide">
+    <div class="kicker">拖延的核心特徵</div>
+    <h2>拖延不等於「不想做」</h2>
+    <div class="cols" style="grid-template-columns: 1.35fr 1fr">
+      <div>
+        <ul class="points" style="gap:.4em">
+          <li>拖延的人打算付出的努力和別人差不多，落差出在<b>沒照計畫行動</b>。<br><span class="tag t-green">🟢 統合分析</span><span class="tag t-design">相關</span></li>
+          <li>一項研究發現，計畫訂得越遠，落差越大。<br><span class="tag t-yellow">🟡 單一研究</span><span class="tag t-design">設計未載明</span></li>
+          <li>有研究發現，截止日前拖延者反而做得比打算的多。<br><span class="tag t-yellow">🟡 單一研究</span><span class="tag t-design">設計未載明</span></li>
+          <li>一項研究發現，學業拖延者沒打算少讀，卻還是少讀了，主因是容易受社交方面的誘惑。<br><span class="tag t-white">⚪ 理論推論</span>經理論文章轉述</li>
+        </ul>
+      </div>
+      <div class="idea">
+        <span class="label">💡 教學用例子，非研究內容</span>
+        <p>週一，小芸在行事曆寫下「週三、週四各讀三小時」。到了週三，她覺得「明天再一起讀」。週四又延到週末。考試前一晚，她一口氣讀了很久，比原本計畫的還多，只是全擠在最後。</p>
+      </div>
+    </div>
+    <div class="foot"><span class="src">Steel (2007)；Sirois &amp; Pychyl (2013)</span><span>10 / 13</span></div>
+  </section>
+
+  <!-- 11 回到小美 -->
+  <section class="slide">
+    <div class="kicker">回到開頭</div>
+    <h2>小美算不算拖延？</h2>
+    <div class="cols3">
+      <div class="card"><h3>① 自願？</h3><p>是。沒有人逼她先追劇。</p></div>
+      <div class="card"><h3>② 原本打算做？</h3><p>是。她打算這週末寫完。</p></div>
+      <div class="card"><h3>③ 預期會更糟？</h3><p>是。她知道拖到週日晚上會很趕。</p></div>
+    </div>
+    <p style="margin-top:1.1em" class="big">三個條件都符合，這就是研究者說的拖延。</p>
+    <p class="lead">她也不是「不想寫」：打算和行動之間出現了落差。</p>
+    <div class="foot"><span class="src">Steel (2007)；情境為教學用例子（非研究內容）</span><span>11 / 13</span></div>
+  </section>
+
+  <!-- 12 重點整理 -->
+  <section class="slide">
+    <div class="kicker">重點整理</div>
+    <h2>今天帶走這四件事</h2>
+    <ol class="summary">
+      <li><span>拖延是<b>自願</b>延後<b>原本打算做</b>的事，即使<b>知道延後會更糟</b>。</span></li>
+      <li><span>拖延在大學生之間很普遍，但盛行率都來自自評，實際受困擾的人可能比較少。</span></li>
+      <li><span>拖延的程度相當穩定，研究者把它視為人格特質；但「穩定」不代表不會改變，量表的再測證據也有不同說法。</span></li>
+      <li><span>拖延的人不是不想做，而是<b>打算和行動之間有落差</b>。</span></li>
+    </ol>
+    <p style="margin-top:1em" class="lead">下一個問題：為什麼會拖延？</p>
+    <div class="foot"><span class="src">Steel (2007)；Rozental &amp; Carlbring (2014)；Johansson et al. (2023)；Sirois &amp; Pychyl (2013)</span><span>12 / 13</span></div>
+  </section>
+
+  <!-- 13 參考文獻 -->
+  <section class="slide">
+    <div class="kicker">參考文獻（APA 第 7 版）</div>
+    <h2>參考文獻</h2>
+    <ul class="refs">
+      <li>Johansson, F., Rozental, A., Edlund, K., Côté, P., Sundberg, T., Onell, C., Rudman, A., &amp; Skillgate, E. (2023). Associations between procrastination and subsequent health outcomes among university students in Sweden. <i>JAMA Network Open, 6</i>(1), e2249346. https://doi.org/10.1001/jamanetworkopen.2022.49346</li>
+      <li>Rozental, A., Bennett, S., Forsström, D., Ebert, D. D., Shafran, R., Andersson, G., &amp; Carlbring, P. (2018). Targeting procrastination using psychological treatments: A systematic review and meta-analysis. <i>Frontiers in Psychology, 9</i>, 1588. https://doi.org/10.3389/fpsyg.2018.01588</li>
+      <li>Rozental, A., &amp; Carlbring, P. (2014). Understanding and treating procrastination: A review of a common self-regulatory failure. <i>Psychology, 5</i>, 1488–1502. https://doi.org/10.4236/psych.2014.513160</li>
+      <li>Sirois, F., &amp; Pychyl, T. (2013). Procrastination and the priority of short-term mood regulation: Consequences for future self. <i>Social and Personality Psychology Compass, 7</i>(2), 115–127. https://doi.org/10.1111/spc3.12011</li>
+      <li>Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. <i>Psychological Bulletin, 133</i>(1), 65–94. https://doi.org/10.1037/0033-2909.133.1.65</li>
+    </ul>
+    <div class="foot"><span>教學例子（💡）為簡報自編情境，不是研究內容。</span><span>13 / 13</span></div>
+  </section>
+
+  <div class="progress" id="progress"></div>
+</div>
+
+<div class="nav">
+  <button id="prev" aria-label="上一頁">←</button>
+  <span id="count">1 / 13</span>
+  <button id="next" aria-label="下一頁">→</button>
+</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const count = document.getElementById('count');
+  const progress = document.getElementById('progress');
+  let i = Math.max(0, Math.min(slides.length - 1, (parseInt(location.hash.slice(1), 10) || 1) - 1));
+  function show(n) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, k) => s.classList.toggle('active', k === i));
+    count.textContent = (i + 1) + ' / ' + slides.length;
+    progress.style.width = ((i + 1) / slides.length * 100) + '%';
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+  document.getElementById('prev').onclick = () => show(i - 1);
+  document.getElementById('next').onclick = () => show(i + 1);
+  document.addEventListener('keydown', e => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(i + 1); }
+    if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(i - 1); }
+    if (e.key === 'Home') show(0);
+    if (e.key === 'End') show(slides.length - 1);
+  });
+  show(i);
+</script>
+</body>
+</html>
