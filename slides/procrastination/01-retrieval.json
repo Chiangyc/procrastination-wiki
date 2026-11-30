@@ -1,0 +1,837 @@
+{
+  "depth": 2,
+  "pages": [
+    {
+      "slug": "biases-and-heuristics",
+      "file": "wiki/concepts/biases-and-heuristics.md",
+      "type": "concept",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "rozental-carlbring-2014",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "conscientiousness-and-self-control",
+      "file": "wiki/concepts/conscientiousness-and-self-control.md",
+      "type": "concept",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "impulsiveness-and-distractibility",
+        "myth-anxious-personality",
+        "other-strategies",
+        "procrastination-as-trait",
+        "procrastination-definition",
+        "steel-2007",
+        "temporal-motivation-theory",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "consequences-of-procrastination",
+      "file": "wiki/topics/consequences-of-procrastination.md",
+      "type": "topic",
+      "questions": [
+        "影響"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "johansson-et-al-2023",
+        "myth-work-better-under-pressure",
+        "procrastination-health-model",
+        "procrastination-outcomes",
+        "rozental-carlbring-2014",
+        "sirois-pychyl-2013",
+        "steel-2007",
+        "主題頁"
+      ],
+      "depth": 0
+    },
+    {
+      "slug": "glossary",
+      "file": "wiki/glossary.md",
+      "type": "meta",
+      "questions": [],
+      "reach": [],
+      "via": [
+        "術語卡來源"
+      ],
+      "depth": 99
+    },
+    {
+      "slug": "goal-setting-and-deadlines",
+      "file": "wiki/strategies/goal-setting-and-deadlines.md",
+      "type": "strategy",
+      "questions": [
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "怎麼改善"
+      ],
+      "via": [
+        "improving-procrastination",
+        "intention-action-gap",
+        "psychological-treatments",
+        "temporal-motivation-theory",
+        "一定納入（strategies/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "improving-procrastination",
+      "file": "wiki/topics/improving-procrastination.md",
+      "type": "topic",
+      "questions": [
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "goal-setting-and-deadlines",
+        "other-strategies",
+        "procrastination-treatment-rcts",
+        "psychological-treatments",
+        "rozental-carlbring-2014",
+        "rozental-et-al-2018",
+        "steel-2007",
+        "stimulus-control",
+        "temporal-motivation-theory",
+        "主題頁"
+      ],
+      "depth": 0
+    },
+    {
+      "slug": "impulsiveness-and-distractibility",
+      "file": "wiki/concepts/impulsiveness-and-distractibility.md",
+      "type": "concept",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "conscientiousness-and-self-control",
+        "myth-anxious-personality",
+        "steel-2007",
+        "stimulus-control",
+        "temporal-motivation-theory",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "intention-action-gap",
+      "file": "wiki/concepts/intention-action-gap.md",
+      "type": "concept",
+      "questions": [
+        "是什麼",
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "goal-setting-and-deadlines",
+        "procrastination-definition",
+        "steel-2007",
+        "temporal-motivation-theory",
+        "what-is-procrastination",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "johansson-et-al-2023",
+      "file": "wiki/sources/johansson-et-al-2023.md",
+      "type": "source",
+      "questions": [
+        "是什麼",
+        "影響"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "procrastination-as-trait",
+        "procrastination-definition",
+        "procrastination-health-model",
+        "procrastination-outcomes",
+        "rozental-carlbring-2014",
+        "what-is-procrastination",
+        "一定納入（sources/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "mood-regulation-perspective",
+      "file": "wiki/concepts/mood-regulation-perspective.md",
+      "type": "concept",
+      "questions": [
+        "為什麼",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "improving-procrastination",
+        "other-strategies",
+        "present-and-future-self",
+        "procrastination-outcomes",
+        "sirois-pychyl-2013",
+        "task-aversiveness",
+        "tmt-vs-mood-regulation",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "myth-anxious-personality",
+      "file": "wiki/myths/myth-anxious-personality.md",
+      "type": "myth",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "impulsiveness-and-distractibility",
+        "myth-perfectionism",
+        "procrastination-as-trait",
+        "rozental-carlbring-2014",
+        "steel-2007",
+        "temporal-motivation-theory",
+        "tmt-vs-mood-regulation",
+        "why-we-procrastinate",
+        "一定納入（myths/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "myth-perfectionism",
+      "file": "wiki/myths/myth-perfectionism.md",
+      "type": "myth",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "為什麼"
+      ],
+      "via": [
+        "myth-anxious-personality",
+        "why-we-procrastinate",
+        "一定納入（myths/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "myth-work-better-under-pressure",
+      "file": "wiki/myths/myth-work-better-under-pressure.md",
+      "type": "myth",
+      "questions": [
+        "影響"
+      ],
+      "reach": [
+        "影響"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "procrastination-outcomes",
+        "procrastination-performance-link",
+        "一定納入（myths/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "other-strategies",
+      "file": "wiki/strategies/other-strategies.md",
+      "type": "strategy",
+      "questions": [
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "conscientiousness-and-self-control",
+        "improving-procrastination",
+        "mood-regulation-perspective",
+        "rozental-carlbring-2014",
+        "task-aversiveness",
+        "一定納入（strategies/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "present-and-future-self",
+      "file": "wiki/concepts/present-and-future-self.md",
+      "type": "concept",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "biases-and-heuristics",
+        "mood-regulation-perspective",
+        "sirois-pychyl-2013",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-as-trait",
+      "file": "wiki/concepts/procrastination-as-trait.md",
+      "type": "concept",
+      "questions": [
+        "是什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "conscientiousness-and-self-control",
+        "johansson-et-al-2023",
+        "procrastination-definition",
+        "procrastination-prevalence",
+        "rozental-carlbring-2014",
+        "steel-2007",
+        "what-is-procrastination"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-definition",
+      "file": "wiki/concepts/procrastination-definition.md",
+      "type": "concept",
+      "questions": [
+        "是什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "intention-action-gap",
+        "procrastination-as-trait",
+        "procrastination-prevalence",
+        "sirois-pychyl-2013",
+        "steel-2007",
+        "tmt-vs-mood-regulation",
+        "what-is-procrastination"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-health-model",
+      "file": "wiki/concepts/procrastination-health-model.md",
+      "type": "concept",
+      "questions": [
+        "影響"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "johansson-et-al-2023",
+        "procrastination-outcomes",
+        "sirois-pychyl-2013"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-outcomes",
+      "file": "wiki/concepts/procrastination-outcomes.md",
+      "type": "concept",
+      "questions": [
+        "影響"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "johansson-et-al-2023",
+        "mood-regulation-perspective",
+        "myth-work-better-under-pressure",
+        "procrastination-health-model",
+        "procrastination-performance-link",
+        "steel-2007",
+        "tmt-vs-mood-regulation"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-performance-link",
+      "file": "wiki/debates/procrastination-performance-link.md",
+      "type": "debate",
+      "questions": [
+        "影響"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "myth-work-better-under-pressure",
+        "procrastination-outcomes",
+        "rozental-carlbring-2014",
+        "一定納入（debates/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-prevalence",
+      "file": "wiki/concepts/procrastination-prevalence.md",
+      "type": "concept",
+      "questions": [
+        "是什麼"
+      ],
+      "reach": [
+        "是什麼"
+      ],
+      "via": [
+        "procrastination-as-trait",
+        "procrastination-definition",
+        "what-is-procrastination"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "procrastination-treatment-rcts",
+      "file": "wiki/debates/procrastination-treatment-rcts.md",
+      "type": "debate",
+      "questions": [
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "improving-procrastination",
+        "psychological-treatments",
+        "rozental-carlbring-2014",
+        "rozental-et-al-2018",
+        "一定納入（debates/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "psychological-treatments",
+      "file": "wiki/strategies/psychological-treatments.md",
+      "type": "strategy",
+      "questions": [
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "goal-setting-and-deadlines",
+        "improving-procrastination",
+        "procrastination-outcomes",
+        "procrastination-treatment-rcts",
+        "rozental-carlbring-2014",
+        "rozental-et-al-2018",
+        "stimulus-control",
+        "temporal-motivation-theory",
+        "一定納入（strategies/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "rozental-carlbring-2014",
+      "file": "wiki/sources/rozental-carlbring-2014.md",
+      "type": "source",
+      "questions": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "biases-and-heuristics",
+        "conscientiousness-and-self-control",
+        "consequences-of-procrastination",
+        "goal-setting-and-deadlines",
+        "improving-procrastination",
+        "intention-action-gap",
+        "myth-anxious-personality",
+        "myth-perfectionism",
+        "myth-work-better-under-pressure",
+        "other-strategies",
+        "procrastination-as-trait",
+        "procrastination-definition",
+        "procrastination-health-model",
+        "procrastination-outcomes",
+        "procrastination-performance-link",
+        "procrastination-prevalence",
+        "procrastination-treatment-rcts",
+        "psychological-treatments",
+        "rozental-et-al-2018",
+        "stimulus-control",
+        "task-aversiveness",
+        "temporal-motivation-theory",
+        "what-is-procrastination",
+        "why-we-procrastinate",
+        "一定納入（sources/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "rozental-et-al-2018",
+      "file": "wiki/sources/rozental-et-al-2018.md",
+      "type": "source",
+      "questions": [
+        "是什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "goal-setting-and-deadlines",
+        "improving-procrastination",
+        "myth-work-better-under-pressure",
+        "procrastination-definition",
+        "procrastination-outcomes",
+        "procrastination-performance-link",
+        "procrastination-prevalence",
+        "procrastination-treatment-rcts",
+        "psychological-treatments",
+        "rozental-carlbring-2014",
+        "temporal-motivation-theory",
+        "what-is-procrastination",
+        "一定納入（sources/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "sirois-pychyl-2013",
+      "file": "wiki/sources/sirois-pychyl-2013.md",
+      "type": "source",
+      "questions": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "improving-procrastination",
+        "intention-action-gap",
+        "mood-regulation-perspective",
+        "myth-anxious-personality",
+        "myth-work-better-under-pressure",
+        "other-strategies",
+        "present-and-future-self",
+        "procrastination-definition",
+        "procrastination-health-model",
+        "procrastination-outcomes",
+        "task-aversiveness",
+        "tmt-vs-mood-regulation",
+        "what-is-procrastination",
+        "why-we-procrastinate",
+        "一定納入（sources/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "steel-2007",
+      "file": "wiki/sources/steel-2007.md",
+      "type": "source",
+      "questions": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "conscientiousness-and-self-control",
+        "consequences-of-procrastination",
+        "goal-setting-and-deadlines",
+        "improving-procrastination",
+        "impulsiveness-and-distractibility",
+        "intention-action-gap",
+        "myth-anxious-personality",
+        "myth-perfectionism",
+        "myth-work-better-under-pressure",
+        "other-strategies",
+        "procrastination-as-trait",
+        "procrastination-definition",
+        "procrastination-outcomes",
+        "procrastination-performance-link",
+        "procrastination-prevalence",
+        "rozental-carlbring-2014",
+        "rozental-et-al-2018",
+        "stimulus-control",
+        "task-aversiveness",
+        "temporal-motivation-theory",
+        "tmt-vs-mood-regulation",
+        "what-is-procrastination",
+        "why-we-procrastinate",
+        "一定納入（sources/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "stimulus-control",
+      "file": "wiki/strategies/stimulus-control.md",
+      "type": "strategy",
+      "questions": [
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "improving-procrastination",
+        "impulsiveness-and-distractibility",
+        "psychological-treatments",
+        "rozental-carlbring-2014",
+        "一定納入（strategies/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "task-aversiveness",
+      "file": "wiki/concepts/task-aversiveness.md",
+      "type": "concept",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "mood-regulation-perspective",
+        "myth-anxious-personality",
+        "other-strategies",
+        "steel-2007",
+        "temporal-motivation-theory",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "temporal-motivation-theory",
+      "file": "wiki/concepts/temporal-motivation-theory.md",
+      "type": "concept",
+      "questions": [
+        "為什麼",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "biases-and-heuristics",
+        "conscientiousness-and-self-control",
+        "goal-setting-and-deadlines",
+        "improving-procrastination",
+        "impulsiveness-and-distractibility",
+        "intention-action-gap",
+        "myth-anxious-personality",
+        "other-strategies",
+        "present-and-future-self",
+        "psychological-treatments",
+        "rozental-carlbring-2014",
+        "rozental-et-al-2018",
+        "steel-2007",
+        "task-aversiveness",
+        "tmt-vs-mood-regulation",
+        "why-we-procrastinate"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "tmt-vs-mood-regulation",
+      "file": "wiki/debates/tmt-vs-mood-regulation.md",
+      "type": "debate",
+      "questions": [
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "consequences-of-procrastination",
+        "improving-procrastination",
+        "mood-regulation-perspective",
+        "myth-anxious-personality",
+        "procrastination-outcomes",
+        "sirois-pychyl-2013",
+        "temporal-motivation-theory",
+        "why-we-procrastinate",
+        "一定納入（debates/）"
+      ],
+      "depth": 1
+    },
+    {
+      "slug": "what-is-procrastination",
+      "file": "wiki/topics/what-is-procrastination.md",
+      "type": "topic",
+      "questions": [
+        "是什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "procrastination-as-trait",
+        "procrastination-definition",
+        "procrastination-prevalence",
+        "steel-2007",
+        "主題頁"
+      ],
+      "depth": 0
+    },
+    {
+      "slug": "why-we-procrastinate",
+      "file": "wiki/topics/why-we-procrastinate.md",
+      "type": "topic",
+      "questions": [
+        "為什麼"
+      ],
+      "reach": [
+        "是什麼",
+        "為什麼",
+        "影響",
+        "怎麼改善"
+      ],
+      "via": [
+        "biases-and-heuristics",
+        "conscientiousness-and-self-control",
+        "impulsiveness-and-distractibility",
+        "intention-action-gap",
+        "mood-regulation-perspective",
+        "myth-anxious-personality",
+        "myth-perfectionism",
+        "present-and-future-self",
+        "rozental-carlbring-2014",
+        "sirois-pychyl-2013",
+        "steel-2007",
+        "task-aversiveness",
+        "temporal-motivation-theory",
+        "tmt-vs-mood-regulation",
+        "主題頁"
+      ],
+      "depth": 0
+    }
+  ]
+}
