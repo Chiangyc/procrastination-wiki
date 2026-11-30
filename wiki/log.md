@@ -8,6 +8,49 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 lint-fix | 修正新 #4 規則找到的 9 行，並加上中文數字檢查
+
+- 依據：新的 #4 規則（含數字的行都要有出處）找到 9 行，使用者逐行確認處理方式
+- 白話摘要拿掉數字：[[procrastination-as-trait|拖延是一種人格特質]]（「十年」「3 個月和 9 個月」改成不含數字的說法，「結果也相當接近」改成「也顯示拖延相當穩定」）、[[procrastination-health-model|拖延—健康模型]]、[[procrastination-outcomes|拖延的影響：表現、健康與情緒]]、[[consequences-of-procrastination|拖延有什麼影響]]（「9 個月後」改成「之後」）
+- 補上出處：[[procrastination-outcomes|拖延的影響：表現、健康與情緒]]（效果量的單位）、[[johansson-et-al-2023|Johansson et al. (2023)]]（9 個月後再測、效果量的單位）、[[steel-2007|Steel (2007)]]（無聊傾向只有 3 個研究）
+- 拿掉重複的數字：[[task-aversiveness|任務厭惡]]（「K = 3」改成「見上方」）
+- 規則更新：`docs/lint-spec.md` #4 和 `scripts/lint.py` 加上中文數字檢查，只抓「中文數字＋單位」（年、個月、週、天、倍、成、分之、％）。以埋錯誤的方式測試：「十年」「三成」「三分之一」「兩個月」和引用行裡的「十年」都抓到；「一項研究」「一致」、原句和［…］裡的中文數字、「幾週」「幾個月」都沒有誤報
+- 中文數字規則在現有頁面找到 1 行新問題（[[mood-regulation-perspective|情緒調節觀點]] 的作者示意例子只寫了「（PDF p. 5）」），經使用者確認後改成完整出處 `⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 5)` 並附原句
+- [[procrastination-as-trait|拖延是一種人格特質]] 的摘要再改寫一次，合併兩個「也顯示拖延相當穩定」，避免重複
+
+## 2026-11-30 edit | 依 AI 審查修正 Johansson et al. (2023) 相關頁面，並更新規則
+
+- 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Johansson et al. (2023) 段落（7 個內容問題），由使用者決定處理方式
+- [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]：
+  - 「拖延可能和健康的許多面向都有關」換成對應的原句；介入效果的推測另寫一行，註明本研究沒有檢驗介入
+  - 「只有 0.13 SD」拆成兩條：數字標 🟡[單一研究] (縱貫相關)（Table 2），作者的「只有」標 ⚪（比照 Steel 的 −.19 和「從不有益」）；刪掉「效果最大」，不比較 β 和 RR
+  - 16 項自評健康結果補上出處；限制段補上作者對干擾因子的回應
+- [[johansson-et-al-2023|Johansson et al. (2023)]]：16 項結果補上出處；限制段補上作者的回應（已控制大量干擾因子、控制先前拖延後結果相似、流失和拖延幾乎無關），並補上兩項漏列的限制（未回覆者先前健康較差、測量誤差可能低估關聯）
+- [[procrastination-health-model|拖延—健康模型]]：「沒有檢驗中介角色」改成「本 wiki 在原文中未找到中介分析」，並附上作者讓共變項不當中介的原句
+- 規則更新：
+  - `docs/lint-spec.md` #4 和 `scripts/lint.py`：內容頁裡任何含數字的行都必須有出處，不再只檢查有引用鍵的行；排除頁碼、年份、出處、連結、網址、Table/Figure 編號、清單和標題編號、全形方括號標註，來源頁的「書目」段落不檢查。以埋錯誤的方式測試：7 個該抓的全部抓到，12 個不該抓的都沒有誤報
+  - `docs/citation-and-tags.md` §1.2d：不能宣稱原文「沒有做」某件事，除非原文明確寫出；wiki 自己的觀察寫成「本 wiki 在原文中未找到……」
+  - `docs/page-templates.md`：來源頁的「限制」如果作者有回應或反駁，要一併寫出
+- 新的 #4 規則找出 9 行既有的問題（白話摘要和說明文字裡的數字沒有出處），列在 `lint-report.md`，尚未修正
+- 原因：AI 審查發現翻譯和原句不符、限制只寫一面、把「沒找到」寫成「沒有做」，所以把檢查往前移
+
+## 2026-11-30 ingest | Johansson et al. (2023)
+
+- 來源：`2023-johansson-et-al-procrastination-health.pdf`
+- 模式：自動（第 3 篇）
+- 新增：
+  - 來源：[[johansson-et-al-2023|Johansson et al. (2023)]]
+- 修改：
+  - [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]：新增「追蹤研究：Johansson et al. (2023)」一節，含 8 項有關聯的結果（Table 2）、沒有明確關聯的結果、作者對效果大小的形容；白話摘要和限制同步更新（補充）
+  - [[procrastination-health-model|拖延—健康模型]]：加入 Johansson 轉述的模型、作者對因果方向的看法、已發表追蹤研究一節；原有「簡報不可宣稱有追蹤研究支持」保留，下面補註這針對的是 Sirois & Pychyl 引用的研究（證據強度改變：新增一行，不刪舊說法）
+  - [[procrastination-as-trait|拖延是一種人格特質]]：加入 3 個月和 9 個月的再測相關（支持）
+  - [[procrastination-definition|拖延的定義]]：加入 Johansson 轉述 Steel 的定義（支持）
+  - [[consequences-of-procrastination|拖延有什麼影響]]、[[what-is-procrastination|拖延是什麼]]：白話摘要或主要來源
+  - `index.md`（加入 1 頁）、`glossary.md`（加入 10 個術語）
+- 修改（非 wiki）：`scripts/lint.py` 和 `docs/lint-spec.md`：數字之間的連字號（信賴區間，例如 0.09-0.17）視為範圍，不當作負號。否則 Table 2 的信賴區間會被誤報為正負號不符。
+- 衝突：無。Johansson 發現的關聯比多數先前研究小，但方向相同，wiki 以補充方式並列。
+- 原因：第 3 篇自動 ingest。
+
 ## 2026-11-30 edit | 依 AI 審查修正 Sirois & Pychyl (2013) 相關頁面，並更新規則
 
 - 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Sirois & Pychyl (2013) 段落（15 個內容問題），由使用者決定處理方式

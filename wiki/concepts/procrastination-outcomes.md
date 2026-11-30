@@ -3,13 +3,13 @@ title: 拖延的影響：表現、健康與情緒
 aliases: [拖延的影響, 拖延與表現, 拖延與健康, 拖延與情緒, outcomes of procrastination]
 type: concept
 tags: [影響, 學業, 健康]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
 updated: 2026-11-30
 ---
 
 # 拖延的影響：表現、健康與情緒
 
-> **白話摘要**：拖延越多的學生，成績通常越差，雖然關係不大，但相當一致。拖延也和比較差的身心健康有關：研究發現，拖延者比較少就醫、運動、好好睡覺，壓力也比較大；有學者提出「拖延—健康模型」來解釋這些關聯。拖延和情緒的關係，兩篇來源說法不同：Steel 認為研究結果還沒有定論；Sirois 和 Pychyl 則主張拖延是為了短期修復情緒，並指出拖延和羞愧、罪惡感有關。這些研究大多只能證明相關。
+> **白話摘要**：拖延越多的學生，成績通常越差，雖然關係不大，但相當一致。拖延也和比較差的身心健康有關：研究發現，拖延者比較少就醫、運動、好好睡覺，壓力也比較大；有學者提出「拖延—健康模型」來解釋這些關聯。一項瑞典大學生的追蹤研究發現，拖延程度較高的學生，之後的憂鬱、焦慮、壓力症狀較多，睡眠、運動、孤獨和經濟狀況也較差，但作者形容這些關聯很弱。拖延和情緒的關係，兩篇來源說法不同：Steel 認為研究結果還沒有定論；Sirois 和 Pychyl 則主張拖延是為了短期修復情緒，並指出拖延和羞愧、罪惡感有關。這些研究大多只能證明相關。
 
 ## 學業表現
 
@@ -27,6 +27,32 @@ updated: 2026-11-30
   - 原文引用的追蹤研究都沒有正式發表，簡報不可宣稱有追蹤研究支持，見 [[procrastination-health-model|拖延—健康模型]]。
 - 拖延和心理健康差、焦慮、憂鬱、壓力有關 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 17) ［原始研究：Stead et al. 2010 等］ "With respect to mental wellbeing, procrastination is associated with poor mental health (Stead, Shanahan, & Neufeld, 2010), anxiety and depression (Ferrari, 1991; Haycock, McCarthy, & Skay, 1998; Lay, Edwards, Parker, & Endler, 1989; Martin, Flett, Hewitt, Krames, & Szanto, 1996; Senecal, Koestner, & Vallerand, 1995), and stress (Flett et al., 1995; Sirois, Melia-Gordon, & Pychyl, 2003; Tice & Baumeister, 1997)."
 - 這些關聯如何發生，見 [[procrastination-health-model|拖延—健康模型]]。
+
+### 追蹤研究：Johansson et al. (2023)
+
+一項已發表的世代研究追蹤瑞典大學生，先測拖延，之後再測自評健康結果，並控制了每項結果先前的數值和其他可能的干擾因子。詳見 [[johansson-et-al-2023|Johansson et al. (2023)]]。
+
+- 9 個月後測量的健康結果共 16 項，都是自評 🟡[單一研究] (描述) (Johansson et al., 2023, PDF p. 1) "Sixteen self-reported health outcomes were assessed at the 9-month follow-up."
+
+- 拖延程度較高的學生，9 個月後的心理健康較差，上肢失能性疼痛、睡眠品質差、缺乏運動、孤獨、經濟困難也較多 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7) "In this cohort of Swedish university students, higher levels of procrastination were associated with worse subsequent mental health (depression, anxiety, and stress symptom levels), having disabling pain in the upper extremities, unhealthy lifestyle behaviors (poor sleep quality and physical inactivity), and worse levels of psychosocial health factors (higher loneliness and more economic difficulties) 9 months later."
+- 各項結果的效果量（拖延每增加 1 個標準差；β 是標準化效果量，RR 是風險比） 🟡[單一研究] (描述) (Johansson et al., 2023, PDF p. 4) "Estimates for continuous outcomes are thus interpreted as the difference in the outcome as measured in SDs associated with a 1-SD increase in procrastination, and estimates for the binary outcomes are interpreted as the risk ratio (RR) of the outcome associated with a 1-SD increase in procrastination."
+  - 憂鬱症狀 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Depression symptoms；β = 0.13 (95% CI 0.09-0.17)
+  - 焦慮症狀 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Anxiety symptoms；β = 0.08 (95% CI 0.04-0.12)
+  - 壓力症狀 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Stress symptoms；β = 0.11 (95% CI 0.08-0.15)
+  - 上肢失能性疼痛 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Upper extremities；RR = 1.27 (95% CI 1.14-1.42)
+  - 睡眠品質差 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Poor sleep quality；RR = 1.09 (95% CI 1.05-1.14)
+  - 缺乏運動 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Physical inactivity；RR = 1.07 (95% CI 1.04-1.11)
+  - 孤獨 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Loneliness；RR = 1.07 (95% CI 1.02-1.12)
+  - 經濟困難 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Economic difficulties；RR = 1.15 (95% CI 1.02-1.30)
+- 其他身體部位的疼痛、菸酒和大麻使用、不吃早餐、整體健康，沒有明確的關聯 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 6) "The results showed no clear evidence of associations between procrastination and subsequent disabling pain in other body regions; use of tobacco, alcohol, or cannabis, breakfast skipping; or general health afer adjustment for the prebaseline covariates."
+- 作者形容這些關聯「很弱」（作者原文用語） ⚪[理論推論] (Johansson et al., 2023, PDF p. 8) "Our estimates indicate that the associations between procrastination and subsequent health outcomes are weak."
+  - 數字：拖延每增加 1 個標準差，之後的憂鬱症狀平均增加 0.13 個標準差 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 7, Table 2) "Procrastination and Subsequent Health Outcomes" 列：Depression symptoms；β = 0.13 (95% CI 0.09-0.17)
+  - 作者的形容：憂鬱症狀「只有」增加 0.13 個標準差，很多關聯比這更弱 ⚪[理論推論] (Johansson et al., 2023, PDF p. 8) "For instance, a 1-SD increase in procrastination was associated with a mean increase in subsequent depression symptoms of only 0.13 SDs, and many of the associations were weaker than this."
+- 這些關聯和多數先前研究的方向相同，但比較小 ⚪[理論推論] (Johansson et al., 2023, PDF p. 7) "The identified associations are in the same direction, but to a lesser magnitude, than those reported in most previous studies on procrastination and health outcomes."
+  - 作者認為最大的差別是本研究控制了大量干擾因子 ⚪[理論推論] (Johansson et al., 2023, PDF p. 7) "However, the arguably largest difference between this study and most previous studies is that we controlled for an extensive set of potential confounders."
+- 作者認為，雖然關聯不強，拖延可能和健康的許多面向都有關 ⚪[理論推論] (Johansson et al., 2023, PDF p. 8) "Still, even though the associations are not very strong, it seems that procrastination could have associations with many different aspects of health, including mental health, physical pain, lifestyle behaviors, and psychosocial health factors."
+- 作者推測，介入拖延不太可能對單一健康結果有大的效果，但可能對許多健康結果有小的效果；本研究沒有檢驗介入 ⚪[理論推論] (Johansson et al., 2023, PDF p. 8) "Thus, although it seems that intervening on procrastination is unlikely to produce large associations with any specific health outcome, it could possibly produce small associations with a diverse set of different health outcomes."
+- 這是縱貫相關，不能說「拖延導致健康變差」；限制見 [[johansson-et-al-2023|Johansson et al. (2023)]]。
 
 ## 情緒
 
@@ -55,6 +81,7 @@ updated: 2026-11-30
 
 - 表現和健康的結果都是相關，不能說「拖延導致成績差」或「拖延導致生病」。
 - 情緒的研究結果方向不一致，Steel 沒有做統合分析。
+- Johansson et al. (2023) 是追蹤研究，結果是縱貫相關；作者指出未測量的干擾因子可能解釋掉這些關聯，但也認為已控制的大量干擾因子涵蓋了其中相當部分；樣本是疫情期間的瑞典大學生，健康結果都是自評。詳見 [[johansson-et-al-2023|Johansson et al. (2023)]] 的限制。
 - Sirois & Pychyl (2013) 是理論文章，健康和情緒的說法都標 ⚪；部分支持研究在文章發表時還沒有發表。
 - 作者也提醒，較差的情緒和表現這些結果，也可能是拖延比較間接的原因，例如讓憂鬱增加或自我效能下降 ⚪[理論推論] (Steel, 2007, PDF p. 15) "It is important to note that these outcomes may still represent more distal causes of procrastination, possibly increasing depression or decreasing self-efficacy, for example."
 
@@ -65,4 +92,5 @@ updated: 2026-11-30
 - [[procrastination-health-model|拖延—健康模型]]
 - [[mood-regulation-perspective|情緒調節觀點]]
 - [[steel-2007|Steel (2007)]]
+- [[johansson-et-al-2023|Johansson et al. (2023)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

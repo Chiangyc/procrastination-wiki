@@ -3,13 +3,13 @@ title: 拖延是一種人格特質
 aliases: [拖延是一種人格特質, 特質拖延, trait procrastination]
 type: concept
 tags: [是什麼, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2023-johansson-et-al-procrastination-health.pdf]
 updated: 2026-11-30
 ---
 
 # 拖延是一種人格特質
 
-> **白話摘要**：同一群人的拖延程度隔了幾週再測，結果相當接近；一項研究隔了十年再測，結果也相當接近。所以研究者把拖延視為一種相對穩定的人格特質。它和「盡責性」這個人格特質關係特別密切。
+> **白話摘要**：同一群人的拖延程度隔了幾週再測，結果相當接近；一項研究隔了很長一段時間再測，另一項瑞典大學生的研究隔了幾個月再測，兩者都顯示拖延相當穩定。所以研究者把拖延視為一種相對穩定的人格特質。它和「盡責性」這個人格特質關係特別密切。
 
 ## 證據
 
@@ -18,6 +18,7 @@ updated: 2026-11-30
   - 這 9 個研究的來源；作者找到 9 個研究後取平均，沒有列在統合分析的表格裡。維持 🟢 是判斷後的決定，見 [[log|修改紀錄]] 🟢[統合分析] (描述) (Steel, 2007, PDF p. 3) "Nine short-term studies (N = 928) were located that had test–retest reliability data."
 - 長期穩定性：一項研究發現，間隔 10 年的再測相關是 .77 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "With a hiatus of 10 years, the correlation was .77, a further indication that procrastination is sufficiently stable to be a trait."
   - 這個研究的樣本 🟡[單一研究] (描述) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "In addition, Elliot (2002) managed to obtain long-term test–retest data for 281 participants who took the Adult Inventory of Procrastination."
+- 一項瑞典大學生的研究中，5 題拖延量表間隔 3 個月的再測相關是 0.79，間隔 9 個月是 0.75 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 3) "In this sample, the scale had a Cronbach α of 0.92 at baseline and a test-retest reliability (Pearson r) of 0.79 over 3 months and of 0.75 over 9 months."
 
 ## 和盡責性的關係
 
@@ -46,3 +47,4 @@ updated: 2026-11-30
 - [[what-is-procrastination|拖延是什麼]]
 - [[procrastination-definition|拖延的定義]]
 - [[steel-2007|Steel (2007)]]
+- [[johansson-et-al-2023|Johansson et al. (2023)]]

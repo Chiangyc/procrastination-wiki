@@ -19,6 +19,7 @@ updated: 2026-11-30
 
 - [[steel-2007|Steel (2007)：拖延的本質]]：統合分析加理論回顧
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)：拖延與短期情緒調節的優先性]]：理論文章
+- [[johansson-et-al-2023|Johansson et al. (2023)：拖延與之後健康結果的關聯]]：世代研究（追蹤研究）
 
 ## 概念
 

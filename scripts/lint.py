@@ -62,7 +62,7 @@ CATEGORY = {
 }
 CHECK_NAME = {
     "#1": "frontmatter", "#2": "證據標記", "#3a": "缺研究設計", "#3b": "多餘研究設計",
-    "#3c": "非實證來源標 🟢🟡", "#4": "數字缺原句", "#5": "連結", "#6": "檔名重複",
+    "#3c": "非實證來源標 🟢🟡", "#4": "數字缺出處或原句", "#5": "連結", "#6": "檔名重複",
     "#7": "💡 區塊", "#8": "因果用詞", "#9": "index 同步", "#10": "raw 缺來源頁",
     "#11": "原句比對", "#11b": "表格出處", "#12": "sources 檔名", "#13": "raw 被修改",
     "#14": "log 紀錄", "#15": "引用鍵", "#16": "引用 query 頁",
@@ -76,6 +76,8 @@ CITE_RE = re.compile(
 )
 LINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\\?\|[^\]]*)?\]\]")
 NUM_RE = re.compile(r"-?\d[\d,]*\.?\d*|-?\.\d+")
+# 中文數字＋單位（docs/lint-spec.md #4）：只抓「十年」「三成」這類，不抓單獨的「一項」「一致」
+CN_NUM_RE = re.compile(r"[一二三四五六七八九十兩百千萬]+(?:年|個月|週|天|倍|成|分之|％|%)")
 
 
 # ---------------------------------------------------------------------------
@@ -92,6 +94,11 @@ def number_in(num: str, text: str) -> bool:
     else:
         pat = r"(?<![\d.\-])" + re.escape(num) + r"(?![\d])"
     return re.search(pat, text) is not None
+
+
+def signed_text(text: str) -> str:
+    """數字檢查用的文字：不刪連字號，但把數字之間的連字號（範圍，例如 0.09-0.17）換成「~」，不當作負號。"""
+    return re.sub(r"(?<=\d)-(?=\.?\d)", " ~ ", normalize(text, strip_hyphens=False))
 
 
 def normalize(text: str, strip_hyphens: bool = True) -> str:
@@ -209,6 +216,22 @@ def mask_line(line: str) -> str:
     line = re.sub(r"［[^］]*］", " ", line)
     line = re.sub(r'"[^"]*"', ' "" ', line)
     return line
+
+
+def has_bare_number(line: str) -> bool:
+    """#4(a)：排除頁碼、年份、出處、連結等格式後，這一行是否還有數字（docs/lint-spec.md #4）。"""
+    t = mask_line(line)                                              # 英文原句、表格標題、［…］
+    t = re.sub(r"\[\[[^\]]*\]\]", " ", t)                              # [[連結]]
+    t = re.sub(r"https?://\S+", " ", t)                                 # 網址
+    t = CITE_RE.sub(" ", t)                                            # 出處本身
+    t = re.sub(r"\bPDF pp?\. ?\d+(?:\s*[–-]\s*\d+)?", " ", t)            # PDF p. N / PDF pp. N–M
+    t = re.sub(r"\bpp?\. ?\d+(?:\s*[–-]\s*\d+)?", " ", t)                # p. N
+    t = re.sub(r"第\s*\d+(?:\s*[–-]\s*\d+)?\s*頁", " ", t)                # 第 N 頁、第 N–M 頁
+    t = re.sub(r"共\s*\d+\s*頁", " ", t)                                 # 共 N 頁
+    t = re.sub(r"(?<![\d.])(?:19|20)\d{2}[a-z]?(?![\d.])", " ", t)         # 年份
+    t = re.sub(r"\b(?:Table|Figure)\s+\d+\w*", " ", t)                     # Table N、Figure N
+    t = re.sub(r"^\s*(?:>\s*)?(?:#+\s*)?\d+\.\s", " ", t)                   # 有序清單、標題編號
+    return re.search(r"\d", t) is not None or CN_NUM_RE.search(t) is not None
 
 
 def find_citations(line: str):
@@ -344,10 +367,19 @@ def run_checks(root: Path) -> list[Issue]:
         if p.is_meta:
             continue
         in_idea = False
+        in_code = False
+        section = ""
         for i, line in enumerate(p.lines, 1):
             if i <= p.fm_end:
                 continue
             loc = f"{p.rel}:{i}"
+            if line.startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            if line.startswith("## "):
+                section = line[3:].strip()
 
             # #7 💡 區塊
             if line.startswith("> 💡"):
@@ -364,6 +396,9 @@ def run_checks(root: Path) -> list[Issue]:
 
             masked, cites = find_citations(line)
             if not cites:
+                # #4(a) 含數字的行都要有出處
+                if not (p.type == "source" and section == "書目") and has_bare_number(line):
+                    add("#4", loc, "含數字的行沒有出處", "附上出處和英文原句；數字不是研究內容時，改寫成不含數字的說法")
                 continue
             head = masked[: cites[0].start()]
             evs = [EVIDENCE_TAGS[t] for t in EVIDENCE_TAGS if t in masked]
@@ -408,7 +443,7 @@ def run_checks(root: Path) -> list[Issue]:
                 if src_page is not None and ev in ("green", "yellow") and str(src_page.fm.get("empirical", "")).lower() != "true":
                     add("#3c", loc, f"`{key}` 是 empirical: false，不能標 🟢/🟡", "改標 ⚪ 或 🔴")
 
-                if re.search(r"\d", head) and quote is None:
+                if (re.search(r"\d", head) or CN_NUM_RE.search(head)) and quote is None:
                     add("#4", loc, "有數字的引用行沒有附英文原句", "附上該頁的英文原句，或改用表格出處格式")
 
                 if src_page is None:
@@ -442,13 +477,13 @@ def run_checks(root: Path) -> list[Issue]:
                         add("#11b", loc, "表格出處缺少「列：變項名稱」", "補上 列：變項名稱")
                         continue
                     np_ = normalize(page_text)
-                    npk = normalize(page_text, strip_hyphens=False)
+                    npk = signed_text(page_text)
                     if normalize(quote) not in np_:
                         add("#11b", loc, f"表格標題不在 PDF p. {a}：{quote[:50]}", "照原文抄表格標題")
                     row = m.group(1).strip()
                     if normalize(row) not in np_:
                         add("#11b", loc, f"變項名稱 `{row}` 不在 PDF p. {a}", "照原文抄變項名稱")
-                    values = normalize(m.group(2) or "", strip_hyphens=False)
+                    values = signed_text(m.group(2) or "")
                     for num in NUM_RE.findall(values):
                         num = num.rstrip(".,")
                         if num and not number_in(num, npk):
@@ -465,8 +500,8 @@ def run_checks(root: Path) -> list[Issue]:
                     where = f"PDF p. {c.group('p1')}" if c.group("p1") else "原文"
                     add("#11", loc, f"原句不在{where}：{quote[:60]}", "核對頁碼和原文；被頁碼、頁首或表格打斷時改取單頁連續片段")
                     continue
-                npk = normalize(page_text, strip_hyphens=False)
-                for num in NUM_RE.findall(normalize(quote, strip_hyphens=False)):
+                npk = signed_text(page_text)
+                for num in NUM_RE.findall(signed_text(quote)):
                     num = num.rstrip(".,")
                     if num and not number_in(num, npk):
                         add("#11", loc, f"原句的數字 `{num}` 和 PDF 不符（正負號或位數）", "核對數字和正負號")

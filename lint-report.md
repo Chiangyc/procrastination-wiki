@@ -1,18 +1,43 @@
-# Lint 報告：2026-11-30 17:28
+# Lint 報告：2026-11-30 19:30
 
 ## 摘要
-- 🧮 腳本檢查：3 個問題（格式類 0、內容類 3）
+- 🧮 腳本檢查：2 個問題（格式類 0、內容類 2）
 
 ## 問題列表
 | # | 檢查項目 | 類別 | 位置 | 問題 | 建議修法 |
 |---|---|---|---|---|---|
 | 1 | #10 raw 缺來源頁 | 內容 | raw/2014-rozental-carlbring-understanding-treating.pdf | 沒有對應的 source 頁 | ingest 這篇資料，建立 source 頁 |
 | 2 | #10 raw 缺來源頁 | 內容 | raw/2018-rozental-et-al-treatment-meta-analysis.pdf | 沒有對應的 source 頁 | ingest 這篇資料，建立 source 頁 |
-| 3 | #10 raw 缺來源頁 | 內容 | raw/2023-johansson-et-al-procrastination-health.pdf | 沒有對應的 source 頁 | ingest 這篇資料，建立 source 頁 |
 
 ## 🧑‍⚖️ AI 審查
 
+### Johansson et al. (2023)
+
+審查日期：2026-11-30
+範圍：`wiki/` 中所有以 `(Johansson et al., 2023` 引用的頁面（5 頁，共 36 行引用），加上連到這些頁面的 2 個主題頁（consequences-of-procrastination、what-is-procrastination）。對照 `raw/2023-johansson-et-al-procrastination-health.pdf`（`pdftotext` 逐頁抽取）。審查的是尚未 commit 的 ingest 版本。
+結果：7 個問題，全部屬於「內容」類，**怎麼修由使用者決定**。依嚴重程度排序：B 過度推論或翻譯不符 → C 白話摘要 → E 證據標記 → F 可追溯性與小問題。這次沒有發現講反、說話者歸屬錯誤或策略頁的問題（沒有策略頁引用本篇）。
+
+| # | 檢查項目 | 類別 | 位置 | 問題 | 原文依據 | 建議修法 |
+|---|---|---|---|---|---|---|
+| 1 | B 翻譯和原句不符 | 內容 | wiki/concepts/procrastination-outcomes.md:50 | 中文寫「雖然關聯不強，拖延可能和健康的許多面向都有關」，但附的原句講的是另一件事：**介入拖延**不太可能對單一健康結果有大的效果，但可能有許多小的效果。這是作者對介入效果的推測，本研究沒有檢驗介入。中文對應的其實是前一句 | 前一句 PDF p. 8 "Still, even though the associations are not very strong, it seems that procrastination could have associations with many different aspects of health, including mental health, physical pain, lifestyle behaviors, and psychosocial health factors." | 把原句換成這句。若要保留介入那句，另寫一行「作者推測，介入拖延可能對許多健康結果有小的效果（本研究沒有檢驗介入）」 |
+| 2 | B 只寫一面 | 內容 | wiki/sources/johansson-et-al-2023.md:50；wiki/concepts/procrastination-outcomes.md:80 | 限制段只寫「未測量的干擾因子可能解釋掉這些關聯」，沒有寫作者緊接著的兩點：(a) 這種干擾必須和拖延、結果都有中度關聯，而且已控制大量干擾因子；(b) 控制先前的拖延程度後結果相似。讀者會以為限制比作者評估的更嚴重 | PDF p. 8 "Given the large number of confounders adjusted for in these analyses, it is likely that a substantial proportion of any unmeasured confounding is already accounted for in our analyses." | 在來源頁第 50 行下補一行 ⚪，附這句原文；另可補敏感度分析，附 p. 8 "Controlling for prior procrastination levels gave results similar to those in the main analysis, limiting the risk of reverse causality and unmeasured confounding" |
+| 3 | C 白話摘要／可追溯性 | 內容 | wiki/concepts/procrastination-health-model.md:12、57 | 摘要寫「也沒有檢驗壓力的中介角色」，第 57 行寫「沒有檢驗模型的中介路徑」。原文沒有這樣的說法，這是 wiki 從「沒看到中介分析」推出的負面陳述。原文的設計是把壓力當成 16 項結果之一，而且刻意讓共變項不當中介 | PDF p. 4 "All covariates were measured at prebaseline to ensure that none were mediators between procrastination and the outcomes." | 改成「這項研究把壓力當成健康結果之一，原文沒有報告中介分析」，並附 p. 1 原句 "Sixteen self-reported health outcomes were assessed at the 9-month follow-up." |
+| 4 | F 可追溯性 | 內容 | wiki/sources/johansson-et-al-2023.md:33、53；wiki/concepts/procrastination-outcomes.md:33 | 「健康結果共 16 項，都是自評」「拖延和健康結果都是自評」這些說法有數字或屬於重點，卻沒有出處（因為沒有引用鍵，lint 抓不到） | PDF p. 1 "Sixteen self-reported health outcomes were assessed at the 9-month follow-up." | 在來源頁第 33 行附 🟡[單一研究] (描述) 和這句原文；第 53 行和 outcomes 第 33 行改成連到來源頁 |
+| 5 | F 限制段漏列 | 內容 | wiki/sources/johansson-et-al-2023.md:46–55 | 作者自己列的兩項限制沒有收錄：(a) 沒回覆追蹤的人，先前的健康結果比較差，可能影響外部效度（作者認為不影響內部效度）；(b) 部分結果的測量誤差可能讓關聯被低估 | PDF p. 8 "There were, however, small differences in prebaseline characteristics, especially prior outcome levels, between responders and nonresponders, which could affect external validity" | 補兩行 ⚪；(b) 可附 p. 8 "misclassification may have attenuated the observed associations for some of the outcomes." |
+| 6 | E 證據標記 | 內容 | wiki/concepts/procrastination-outcomes.md:47 | 「效果最大的憂鬱症狀也只有 0.13 個標準差」標 ⚪，但這句的主體是本研究的結果數字，只是加上作者的形容 only。依「看這一句話本身」的規則，也可以標 🟡[單一研究] (縱貫相關)。請使用者決定 | PDF p. 8 "For instance, a 1-SD increase in procrastination was associated with a mean increase in subsequent depression symptoms of only 0.13 SDs, and many of the associations were weaker than this." | 二選一：改標 🟡 (縱貫相關)；或維持 ⚪，在 citation-and-tags.md 寫明「作者對自己結果的形容標 ⚪」 |
+| 7 | F 小問題 | 內容 | wiki/concepts/procrastination-outcomes.md:47 | 「效果最大的憂鬱症狀」不準確：Table 2 裡 β 只能和 β 比（憂鬱 0.13 是三項 β 裡最大的）；RR 是另一種指標，不能和 β 比大小。原句說的是 "many of the associations were weaker than this"，不是「最大」 | PDF p. 8（同 #6） | 改成「作者舉例：憂鬱症狀只增加 0.13 個標準差，很多關聯比這更弱」 |
+
+**沒有發現問題的項目**
+
+- 證據標記：本研究的結果都標 🟡[單一研究] (縱貫相關)，樣本描述標 (描述)，作者詮釋和前言背景標 ⚪，和來源頁第 25 行的說明一致（#6 為可討論的例外）。
+- 相關寫成因果：沒有發現。來源頁和 outcomes 頁都寫了「不能說拖延導致健康變差」，也引用了作者「因果假設不太可能完全成立」的說法。
+- 說話者：definition 頁和 health-model 頁的 `［轉述：…］` 用法正確；依參考文獻，第 12、17 號確實是 Sirois (2007) 和 Sirois, Melia-Gordon, & Pychyl (2003)。
+- 單一研究寫法：摘要、主題頁和 trait 頁都寫成「一項研究」「一項追蹤研究」，也寫了作者形容關聯「很弱」。
+- 抽查的原句、表格列名和 Table 2 的數字都和 PDF 一致。
+
 ### Sirois & Pychyl (2013)
+
+已依本段報告修正，見 `wiki/log.md` 和 commit 614d0ac。
 
 審查日期：2026-11-30
 範圍：`wiki/` 中所有以 `(Sirois & Pychyl, 2013` 引用的頁面（12 頁，共 53 行引用），加上連到這些頁面的 4 個主題頁（依 `docs/lint-spec.md` §2 的新規則）。對照 `raw/2013-sirois-pychyl-mood-regulation.pdf`（`pdftotext` 逐頁抽取）。

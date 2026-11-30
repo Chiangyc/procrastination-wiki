@@ -75,3 +75,13 @@ updated: 2026-11-30
 | 中介 | mediation | 一個變項解釋另外兩個變項之間的關聯 | procrastination-health-model |
 | 拖延認知 | procrastinatory cognitions | 反覆想著過去拖延的負面念頭 | procrastination-health-model |
 | 結構化拖延 | structured procrastination | John Perry 的通俗說法：逃避一件事時改做其他事 | other-strategies |
+| 世代研究 | cohort study | 追蹤同一群人一段時間的研究設計 | johansson-et-al-2023 |
+| 追蹤研究 | longitudinal study | 在不同時間點重複測量同一群人 | johansson-et-al-2023 |
+| 干擾因子 | confounder | 同時和拖延、結果都有關，可能造成假關聯的變項 | johansson-et-al-2023 |
+| 反向因果 | reverse causation | 結果其實反過來影響了原以為的原因 | johansson-et-al-2023 |
+| 前基準點 | prebaseline | 測量拖延之前的時間點，用來測量干擾因子 | johansson-et-al-2023 |
+| 標準化效果量 | standardized effect size (β) | 拖延每增加 1 個標準差，結果改變幾個標準差 | johansson-et-al-2023 |
+| 風險比 | risk ratio (RR) | 兩組發生某結果的機率之比 | johansson-et-al-2023 |
+| E 值 | E-value | 未測量的干擾因子要多強，才能解釋掉觀察到的關聯 | johansson-et-al-2023 |
+| 純粹拖延量表 | Pure Procrastination Scale (PPS) | 測量拖延傾向的自評量表 | johansson-et-al-2023 |
+| 失能性疼痛 | disabling pain | 影響日常活動的疼痛 | procrastination-outcomes |

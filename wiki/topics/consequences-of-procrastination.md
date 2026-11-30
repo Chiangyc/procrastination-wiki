@@ -3,13 +3,13 @@ title: 拖延有什麼影響
 aliases: [拖延有什麼影響, 拖延的後果, consequences of procrastination]
 type: topic
 tags: [影響]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
 updated: 2026-11-30
 ---
 
 # 拖延有什麼影響
 
-> **白話摘要**：拖延越多，學業表現通常越差，也和比較差的身心健康有關，例如壓力比較大、比較少就醫和運動。拖延和情緒的關係，兩篇來源的看法不同。這些研究大多只能證明相關。
+> **白話摘要**：拖延越多，學業表現通常越差，也和比較差的身心健康有關，例如壓力比較大、比較少就醫和運動；一項追蹤研究也發現，拖延和之後較差的心理健康、睡眠和運動等有關，但關聯很弱。拖延和情緒的關係，兩篇來源的看法不同。這些研究大多只能證明相關。
 
 ## 概覽
 
@@ -40,3 +40,4 @@ updated: 2026-11-30
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+- [[johansson-et-al-2023|Johansson et al. (2023)]]

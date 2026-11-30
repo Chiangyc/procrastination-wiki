@@ -3,13 +3,13 @@ title: 拖延的定義
 aliases: [拖延的定義, 拖延, procrastination, definition of procrastination]
 type: concept
 tags: [是什麼, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
 updated: 2026-11-30
 ---
 
 # 拖延的定義
 
-> **白話摘要**：拖延的核心是把事情往後延，而且延的是自己原本打算做的事，而且心裡其實知道延了會比較糟。研究者大多把它看成一種不理性的延後，也是自我調節失敗的典型例子。Sirois 和 Pychyl (2013) 也沿用這個定義。
+> **白話摘要**：拖延的核心是把事情往後延，而且延的是自己原本打算做的事，而且心裡其實知道延了會比較糟。研究者大多把它看成一種不理性的延後，也是自我調節失敗的典型例子。Sirois 和 Pychyl (2013)、Johansson 等人 (2023) 也沿用這個定義。
 
 ## 定義與主張
 
@@ -18,6 +18,7 @@ updated: 2026-11-30
 - 拖延通常被視為**不理性的延後** ⚪[理論推論] (Steel, 2007, PDF p. 2) "In addition, procrastination is most often considered to be the irrational delay of behavior (Akerlof, 1991; Burka & Yuen, 1983; Ellis & Knaus, 1977; Silver & Sabini, 1981), which reflects the dictionary definition: “defer action, especially without good reason” (Oxford English Reference Dictionary, 1996)."
 - Steel 綜合以上要素提出的定義：自願延後原本打算做的事，即使預期延後會讓自己更糟 ⚪[理論推論] (Steel, 2007, PDF p. 2) "Combining these elements suggests that to procrastinate is to voluntarily delay an intended course of action despite expecting to be worse off for the delay."
 - Sirois 和 Pychyl (2013) 也沿用這個定義 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 5) "The voluntary delay of an intended action despite knowing that one will probably be worse off for the delay illustrated in the above scenarios is how research psychologists have defined procrastination (e.g., Steel, 2007)."
+- Johansson et al. (2023) 也轉述了 Steel (2007) 的定義 ⚪[理論推論] (Johansson et al., 2023, PDF p. 2) ［轉述：Steel 2007］ "Procrastination is defined as voluntarily delaying an intended course of action despite expecting to be worse off because of the delay"
 
 ## 正向的「拖延」
 
@@ -44,4 +45,5 @@ updated: 2026-11-30
 - [[procrastination-as-trait|拖延是一種人格特質]]
 - [[intention-action-gap|意圖—行動落差]]
 - [[steel-2007|Steel (2007)]]
+- [[johansson-et-al-2023|Johansson et al. (2023)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
