@@ -8,6 +8,22 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 依 AI 審查修正 Sirois & Pychyl (2013) 相關頁面，並更新規則
+
+- 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Sirois & Pychyl (2013) 段落（15 個內容問題），由使用者決定處理方式
+- 說話者：3 處「厭惡的任務引起焦慮和擔心…」改成「作者轉述 Tice & Bratslavsky (2000) 的論點」，加上 `［轉述：Tice & Bratslavsky 2000］`：[[mood-regulation-perspective|情緒調節觀點]]、[[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]、[[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
+- 比較頁：標題由「時間動機說 vs 情緒調節說」改成「時間動機說與情緒調節說的比較」（檔名不變，所有連結的顯示名稱已更新）；開頭寫明這是本 wiki 的比較，Sirois & Pychyl 全文沒有提到 TMT，兩篇作者沒有直接爭論；第 1 點改成「解釋的重點」；Steel p. 17 的翻譯補上「雖然可能有關聯」
+- 焦慮迷思頁和比較頁：補上 p. 15「負面情緒可能不是唯一動機」，以及失去做事樂趣的發現（未發表，簡報不使用）
+- 健康模型頁：寫明引用的追蹤研究都沒有正式發表（一篇 in revision、一篇是研討會論文），註明簡報不可宣稱有追蹤研究支持；[[procrastination-outcomes|拖延的影響：表現、健康與情緒]] 和來源頁也加上同樣的提醒
+- 單一研究與過度推論：情緒調節觀點頁（「之後更難受」只依據一項研究、反事實思考研究用的是假想情境、「助長之後的拖延」改成作者推論、「原因是」改成「可以用…來解釋」）；[[other-strategies|其他改善策略]]（拆成兩行，第二行改成「作者引用一項研究…可能減少拖延」）；[[present-and-future-self|現在的自己與未來的自己]]（摘要寫明兩項研究）；來源頁的健康模型改成「模型主張」並附出處
+- 主題頁：[[why-we-procrastinate|為什麼會拖延]]（補上負面情緒可能不是唯一動機）、[[what-is-procrastination|拖延是什麼]]（「研究者把它視為」、刪掉「什麼都不做」）、[[consequences-of-procrastination|拖延有什麼影響]]（補上主要來源）、[[improving-procrastination|可以怎麼改善]]（補上比較頁連結）
+- 規則更新：
+  - `docs/citation-and-tags.md` §1.2c：新增說話者規則，轉述別人的論點寫成「作者轉述 X 的論點」並加 `［轉述：作者 年份］`；「作者主張」只用在作者自己的論點
+  - `docs/ingest.md`：ingest 報告的每一條說法都要標出說話者
+  - `docs/page-templates.md`：爭議頁要寫明是直接爭論還是本 wiki 的比較
+  - `docs/lint-spec.md` #15 和 `scripts/lint.py`：`［轉述：…］` 和 `［原始研究：…］` 一樣不算引用鍵；出處後面可以連續有多個全形方括號標註
+- 原因：AI 審查發現把別人的論點寫成作者主張、把 wiki 自己的比較寫成作者之間的爭論，所以把說話者的判斷往前移到 ingest 階段
+
 ## 2026-11-30 ingest | Sirois & Pychyl (2013)
 
 - 來源：`2013-sirois-pychyl-mood-regulation.pdf`
@@ -15,7 +31,7 @@ updated: 2026-11-30
 - 新增：
   - 來源：[[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
   - 概念：[[mood-regulation-perspective|情緒調節觀點]]、[[present-and-future-self|現在的自己與未來的自己]]、[[procrastination-health-model|拖延—健康模型]]
-  - 爭議：[[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
+  - 爭議：[[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 - 修改：
   - [[procrastination-definition|拖延的定義]]：加入 Sirois & Pychyl 沿用 Steel 定義（支持）
   - [[task-aversiveness|任務厭惡]]：加入情緒調節觀點的解釋、任務厭惡隨目標階段變化（補充）
@@ -27,7 +43,7 @@ updated: 2026-11-30
   - [[temporal-motivation-theory|時間動機理論]]：相關頁面連到爭議頁
   - 四個主題頁：白話摘要、概覽和主要來源
   - `index.md`（加入 5 頁）、`glossary.md`（加入 18 個術語）
-- 衝突：Steel (2007) 和 Sirois & Pychyl (2013) 在「用什麼解釋拖延」「焦慮的角色」「情緒證據有多明確」三點說法不同，兩邊並列於 [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]，不選邊。
+- 衝突：Steel (2007) 和 Sirois & Pychyl (2013) 在「用什麼解釋拖延」「焦慮的角色」「情緒證據有多明確」三點說法不同，兩邊並列於 [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]，不選邊。
 - 原因：第 2 篇互動式 ingest。重點報告和白話摘要草稿經使用者兩輪修正後寫入。來源是理論文章（`empirical: false`），所有說法標 ⚪ 或 🔴；未發表研究的數字標「簡報不使用」。
 
 ## 2026-11-30 edit | 依 AI 審查修正 Steel (2007) 相關頁面，並更新規則

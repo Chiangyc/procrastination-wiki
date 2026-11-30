@@ -36,14 +36,15 @@ Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term 
 - 沿用 Steel (2007) 的拖延定義 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 5) "The voluntary delay of an intended action despite knowing that one will probably be worse off for the delay illustrated in the above scenarios is how research psychologists have defined procrastination (e.g., Steel, 2007)." → [[procrastination-definition|拖延的定義]]
 - 核心主張：拖延是一種自我調節失敗，短期情緒修復被放在長期目標之前 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 20) "In this paper, we have argued that procrastination may be best understood as a form of self-regulation failure that involves the primacy of short-term mood repair and emotion regulation over the longer-term pursuit of intended actions." → [[mood-regulation-perspective|情緒調節觀點]]
 - 從時間的角度看，這也是「現在的自己」優先於「未來的自己」 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 9) "From a temporal perspective, the focus on short-term mood repair that characterizes procrastination reflects not just the primacy of immediate mood over longer-term goals and rewards, but a primacy of present self over the needs of the future self." → [[present-and-future-self|現在的自己與未來的自己]]
-- 對人格特質研究的批評：那些研究是相關性質，缺少對歷程的解釋 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 7) "What is lacking is an explanation of the processes underlying these relations." → [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
-- 拖延—健康模型：拖延透過壓力和健康行為兩條路徑和健康有關 → [[procrastination-health-model|拖延—健康模型]]
+- 對人格特質研究的批評：那些研究是相關性質，缺少對歷程的解釋 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 7) "What is lacking is an explanation of the processes underlying these relations." → [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
+- 拖延—健康模型主張，拖延透過壓力和健康行為兩條路徑帶來健康風險 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 17) ［原始研究：Sirois et al. 2003］ "the procrastination-health model (Sirois et al., 2003) proposed that procrastination confers risk for poor health-related outcomes through both direct (stress) and indirect (behavioral) routes." → [[procrastination-health-model|拖延—健康模型]]
 
 ## 限制
 
 - 理論文章，作者沒有新資料。轉述的研究大多沒有寫出研究設計和效果量。
 - 作者引用了多項自己研究團隊**引用時尚未發表**的研究（under review、in revision、in preparation），其中包括幾項關鍵證據。這些研究的數字在 wiki 標註「簡報不使用」。
 - 很多支持證據來自作者本人的研究團隊。
+- 原文引用的追蹤研究都沒有正式發表（一篇 in revision、一篇是研討會論文），簡報不可宣稱有追蹤研究支持，見 [[procrastination-health-model|拖延—健康模型]]。
 - 作者把「不愉快的情緒會讓自我調節瓦解」寫成因果主張，但本文轉述的支持研究中，原文明確寫出是實驗的只有 Tice、Bratslavsky 和 Baumeister (2001) 一項，見 [[mood-regulation-perspective|情緒調節觀點]]。
 - 作者自承，對情緒調節如何隨時間變化、如何和考量未來自己有關，所知還很少 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) "Although research has found that procrastination is associated with less consideration of the future consequences of current behavior (Sirois, 2012), we know very little about the dynamics of mood regulation over time with respect to how consideration of the future self is linked to procrastination."
 - 本文是已接受版本，頁碼和正式出版版本不同。
@@ -52,4 +53,4 @@ Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term 
 
 - [[why-we-procrastinate|為什麼會拖延]]
 - [[consequences-of-procrastination|拖延有什麼影響]]
-- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
+- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]

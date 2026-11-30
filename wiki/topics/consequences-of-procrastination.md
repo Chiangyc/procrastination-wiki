@@ -19,7 +19,7 @@ updated: 2026-11-30
 2. **健康與財務**
 3. **情緒與壓力**
 
-三者都見 [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]。健康的部分另見 [[procrastination-health-model|拖延—健康模型]]；情緒的兩種看法見 [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]。
+三者都見 [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]。健康的部分另見 [[procrastination-health-model|拖延—健康模型]]；情緒的兩種看法見 [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]。
 
 「拖延能讓我在壓力下表現更好」這個說法，見 [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]。
 
@@ -33,9 +33,10 @@ updated: 2026-11-30
 ## 相關爭議和迷思
 
 - [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]
-- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
+- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 
 ## 主要來源
 
 - [[steel-2007|Steel (2007)]]
+- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

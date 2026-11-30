@@ -44,9 +44,10 @@ updated: 2026-11-30
 
 ## 減少對過去拖延的負面情緒
 
-證據強度：⚪ 理論推論（來源是理論文章，只有一句轉述）
+證據強度：⚪ 理論推論（來源是理論文章，只轉述了一項研究）
 
-- 對過去拖延的負面情緒可能助長拖延，而減少這種負面情緒可以減少拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) ［原始研究：Wohl et al. 2010］ "whereas reducing negative affect about past procrastinating can reduce procrastination (Wohl et al., 2010)."
+- 作者認為，對過去拖延的負面情緒似乎會助長拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) "and with the act of procrastination in the past (Lay, 1994; Tykocinski & Pittman, 1998), appear to promote procrastination (Stainton et al., 2000)"
+- 作者引用一項研究，認為減少對過去拖延的負面情緒可能減少拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) ［原始研究：Wohl et al. 2010］ "whereas reducing negative affect about past procrastinating can reduce procrastination (Wohl et al., 2010)."
 - 相關說明見 [[mood-regulation-perspective|情緒調節觀點]]。
 - 目前只有這一句轉述，沒有做法細節、研究設計或效果量。之後若有更多證據，再考慮獨立成一頁。
 

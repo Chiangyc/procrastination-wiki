@@ -204,7 +204,7 @@ def load_pages(wiki: Path, root: Path) -> list[Page]:
 
 
 def mask_line(line: str) -> str:
-    """去掉英文原句、表格標題和［原始研究：...］，只留下 wiki 自己的文字和出處。"""
+    """去掉英文原句、表格標題和［原始研究：...］、［轉述：...］，只留下 wiki 自己的文字和出處。"""
     line = re.sub(r'§"([^"]*)"', r"§「\1」", line)       # 先保護網頁出處的小節名稱
     line = re.sub(r"［[^］]*］", " ", line)
     line = re.sub(r'"[^"]*"', ' "" ', line)
@@ -223,7 +223,7 @@ def quote_after(line: str, cite_text: str) -> tuple[str | None, str]:
     if idx < 0:
         return None, ""
     rest = protected[idx + len(cite_text):]
-    rest = re.sub(r"^\s*［[^］]*］", "", rest)
+    rest = re.sub(r"^(?:\s*［[^］]*］)+", "", rest)   # 可以連續多個，例如［轉述：…］［原始研究：…］
     m = re.match(r'\s*"([^"]*)"(.*)$', rest)
     if not m:
         return None, rest

@@ -1,4 +1,4 @@
-# Lint 報告：2026-11-30 17:20
+# Lint 報告：2026-11-30 17:28
 
 ## 摘要
 - 🧮 腳本檢查：3 個問題（格式類 0、內容類 3）
@@ -11,6 +11,43 @@
 | 3 | #10 raw 缺來源頁 | 內容 | raw/2023-johansson-et-al-procrastination-health.pdf | 沒有對應的 source 頁 | ingest 這篇資料，建立 source 頁 |
 
 ## 🧑‍⚖️ AI 審查
+
+### Sirois & Pychyl (2013)
+
+審查日期：2026-11-30
+範圍：`wiki/` 中所有以 `(Sirois & Pychyl, 2013` 引用的頁面（12 頁，共 53 行引用），加上連到這些頁面的 4 個主題頁（依 `docs/lint-spec.md` §2 的新規則）。對照 `raw/2013-sirois-pychyl-mood-regulation.pdf`（`pdftotext` 逐頁抽取）。
+結果：15 個問題，全部屬於「內容」類，**怎麼修由使用者決定**。依嚴重程度排序：A 講反或歸屬錯誤 → B 過度推論 → C 白話摘要 → D 策略頁語氣 → F 可追溯性與小問題。證據標記沒有發現錯誤。
+
+| # | 檢查項目 | 類別 | 位置 | 問題 | 原文依據 | 建議修法 |
+|---|---|---|---|---|---|---|
+| 1 | A 歸屬錯誤 | 內容 | wiki/myths/myth-anxious-personality.md:39；wiki/debates/tmt-vs-mood-regulation.md:41；wiki/concepts/mood-regulation-perspective.md:20 | 「厭惡的任務引起焦慮和擔心，逃避是為了躲開負面情緒」被寫成 Sirois & Pychyl 自己的主張（迷思頁寫「主張」，爭議頁放在「說法 B」）。原文是作者在轉述 **Tice 和 Bratslavsky (2000)** 的論點，前文是 "They argue"，這句用 "the argument is" 帶出 | PDF p. 8 "In terms of procrastination, the argument is that aversive tasks lead to anxiety and worry, and that task avoidance is a strategy to avoid this negative mood." | 三處都改成「Sirois & Pychyl 轉述 Tice 和 Bratslavsky (2000) 的論點：…」，並加上 `［原始研究：Tice & Bratslavsky 2000］` |
+| 2 | A 過度推論 | 內容 | wiki/myths/myth-anxious-personality.md:66；wiki/debates/tmt-vs-mood-regulation.md:39–46 | 小結寫「Sirois 和 Pychyl 主張面對任務時的焦慮是拖延的機制」，爭議頁第 2 點也只列這一面。但作者在同一篇明確保留：負面情緒可能**不是唯一**的動機，失去做事的樂趣也有關（見情緒調節觀點頁第 44–45 行） | PDF p. 15 "suggesting that just feeling bad about a task may not be the only motivation to avoid it through procrastination." | 小結改成「Sirois 和 Pychyl 認為面對任務時的負面情緒是拖延的機制之一，但也指出它可能不是唯一動機」；爭議頁「說法 B」補一行附這句原文 |
+| 3 | B 過度推論 | 內容 | wiki/debates/tmt-vs-mood-regulation.md:16、18–29 | 爭議頁把兩篇寫成對立的兩方（「兩者在以下三點的說法不同」），但 Sirois & Pychyl **全文沒有提到時間動機理論**，而且把 Steel (2007) 的統合分析當成背景引用。第 1 點的「對立」是 wiki 自己的並列，不是兩篇作者之間的爭論。作者批評「只是相關、缺少歷程解釋」的對象是人格特質和任務特性的研究，不是 TMT | PDF p. 6 "As reviewed in meta-analyses conducted by VanEerde (2003) and Steel (2007), measures of procrastination share variance with some core personality traits, particularly Conscientiousness of the Big Five" | 在「爭議是什麼」加一行：Sirois & Pychyl 沒有直接討論 TMT，第 1 點是兩種解釋的重點不同，不是作者之間的爭論。第 1 點標題可考慮改成「解釋的重點」 |
+| 4 | B 過度推論 | 內容 | wiki/concepts/mood-regulation-perspective.md:12、32；wiki/concepts/procrastination-outcomes.md:49 | 「優先修復短期情緒，常常讓人之後更難受」寫成通則（摘要寫「往往」），但作者在這裡引用的證據只有**一項**追蹤研究（Tice & Baumeister, 1997） | PDF p. 9 "Not only does the procrastination potentially undermine performance with a hasty effort at the last minute, but as Tice and Baumeister (1997) have demonstrated, the overall level of negative affect is likely to be even greater than if we had worked on the task all along." | 在第 32 行和 outcomes 第 49 行下各加一行，註明作者的依據是一項研究；摘要改成「作者主張…，主要依據一項研究」 |
+| 5 | B 過度推論 | 內容 | wiki/concepts/mood-regulation-perspective.md:12、40 | 「對自己拖延的負面情緒，可能反而助長之後的拖延」：作者引用的 Sirois (2004a)，依 p. 14 的描述，是讓受試者對兩個**假想的焦慮情境**寫出反事實思考，原文沒有寫它測量了之後的拖延。所以這是作者的延伸推論，不是那項研究的直接發現 | PDF p. 14 "in response to two anxiety-provoking scenarios, procrastinators in one study favored making immediate mood-repairing downward counterfactuals" | 第 40 行改成「作者依一項反事實思考的情境研究推論…」；第 39 行補上「研究用的是兩個假想情境」；摘要保留「可能」，並加上「作者推論」 |
+| 6 | B 過度推論 | 內容 | wiki/concepts/mood-regulation-perspective.md:45 | 「原因是失去做事的樂趣」：原文的 explained 是統計上的解釋（中介），而且出自一項當時還沒發表的研究，寫成「原因」太強 | PDF p. 15 "loss of task enjoyment rather than increased task frustration explained why procrastinators were more susceptible to positive social temptations." | 改成「…這個關聯可以用失去做事的樂趣來解釋，而不是挫折感增加」 |
+| 7 | B 過度推論＋D 策略頁 | 內容 | wiki/strategies/other-strategies.md:49 | 「減少這種負面情緒可以減少拖延」只來自一項研究（Wohl et al., 2010），卻在策略頁寫成通則。前半句「對過去拖延的負面情緒可能助長拖延」也不是引用原句支持的內容 | PDF p. 21 "whereas reducing negative affect about past procrastinating can reduce procrastination (Wohl et al., 2010)." | 拆成兩行：(1) 作者認為對過去拖延的負面情緒似乎會助長拖延，附 p. 21 "and with the act of procrastination in the past (Lay, 1994; Tykocinski & Pittman, 1998), appear to promote procrastination (Stainton et al., 2000)"；(2) 「作者引用一項研究，認為減少對過去拖延的負面情緒可能減少拖延」 |
+| 8 | B 證據強度說明 | 內容 | wiki/concepts/procrastination-health-model.md:30、35、41–42；wiki/concepts/procrastination-outcomes.md:26 | 頁面寫「部分支持研究引用時尚未發表」，低估了問題：健康行為的兩項追蹤研究，一項是 in revision，一項是研討會報告；壓力中介的「至少一項追蹤研究」也正是那篇研討會報告（Sirois, Voth, & Pychyl, 2009）。也就是說，原文引用的追蹤證據**全部**還沒正式發表 | PDF p. 19 "and at least one longitudinal study (Sirois et al., 2009)." 對照 PDF p. 30（參考文獻）"Paper presented at the 6th Biennial conference of Counselling the Procrastinator in Academic Settings" | 第 35 行和限制段明確寫出：唯一的追蹤證據是研討會報告；第 30 行寫出兩項追蹤研究都沒有正式發表 |
+| 9 | C 白話摘要 | 內容 | wiki/concepts/present-and-future-self.md:12 | 「研究發現，拖延和重視當下享樂的時間觀有關」：依據是兩項研究（第 23 行），依新規則要寫出研究數量；摘要也漏了「當下宿命」 | PDF p. 10 "positively associated with a present-hedonistic and present-fatalistic time orientation (Ferrari & Díaz-Morales, 2007; Jackson, Fritch, Nagasaka, & Pope, 2003)." | 改成「兩項研究發現，拖延和重視當下享樂、當下宿命的時間觀有關」 |
+| 10 | C 白話摘要 | 內容 | wiki/topics/why-we-procrastinate.md:12、24 | 主題頁把情緒調節觀點寫成「拖延常常是為了躲開任務帶來的不舒服」，沒有提到作者自己的保留（正面情緒、失去樂趣也有關），讀者會以為這個觀點只談負面情緒 | PDF p. 15（同 #2） | 加半句：「作者也指出，失去做事的樂趣可能也有關」 |
+| 11 | F 小問題 | 內容 | wiki/debates/tmt-vs-mood-regulation.md:36 | 中文「拖延看起來和焦慮無關」漏掉原句前半的保留（雖然可能有關聯） | Steel, 2007, PDF p. 17 "Although there can be a connection, procrastination does not appear to be anxiety related." | 改成「雖然可能有關聯，但拖延看起來和焦慮無關」 |
+| 12 | F 可追溯性 | 內容 | wiki/sources/sirois-pychyl-2013.md:40 | 「拖延透過壓力和健康行為兩條路徑和健康有關」寫成事實，而且沒有出處和標記；原文是模型「主張」（proposed） | PDF p. 17 "the procrastination-health model (Sirois et al., 2003) proposed that procrastination confers risk for poor health-related outcomes through both direct (stress) and indirect (behavioral) routes." | 改成「拖延—健康模型主張…」，附 ⚪[理論推論] 和原句 |
+| 13 | F 主題頁 | 內容 | wiki/topics/what-is-procrastination.md:12、18 | (a) 摘要寫拖延「是一種相對穩定的人格特質」，比概念頁的「研究者把拖延視為…」更確定；(b) 第 18 行說定義頁會比較拖延和「什麼都不做」，但上一輪修正已刪掉定義頁的這個說法 | 對照 wiki/concepts/procrastination-as-trait.md:12、wiki/concepts/procrastination-definition.md:12 | (a) 改成「研究者把它視為一種相對穩定的人格特質」；(b) 刪掉「什麼都不做」 |
+| 14 | F 主題頁 | 內容 | wiki/topics/consequences-of-procrastination.md:38–40 | 「主要來源」只列 Steel (2007)，但本頁已經連到依 Sirois & Pychyl (2013) 寫成的健康模型頁和爭議頁 | — | 補上 [[sirois-pychyl-2013\|Sirois & Pychyl (2013)]] |
+| 15 | F 主題頁 | 內容 | wiki/topics/improving-procrastination.md:38–40 | 本頁收錄了情緒調節觀點的策略，但「相關爭議和迷思」寫「目前尚無」，沒有連到時間動機說 vs 情緒調節說的爭議頁（小問題，可不改） | — | 視需要補連結 |
+
+**沒有發現問題的項目**
+
+- 證據標記：53 行引用全部標 ⚪（結構化拖延標 🔴），沒有研究設計標記，符合 `empirical: false` 的規則。爭議頁也說明了「標記差異不代表證據強弱」。
+- 相關寫成因果：沒有發現。健康模型頁的限制段寫了「不能說拖延導致生病」。
+- 🔴 當證據：結構化拖延標 🔴，並註明作者是把它當作未來研究方向，不是建議做法。
+- 策略頁保證有效：other-strategies.md 寫了「不能保證有效」；唯一的語氣問題是 #7。
+- 未發表研究：都有標「引用時未發表」或「簡報不使用」（除了 #8 的程度問題）。
+- 抽查的原句和頁碼都和 PDF 一致；Steel p. 17 新引用的原句也存在。
+
+### Steel (2007)
+
+已依本段報告修正，見 `wiki/log.md` 2026-11-30 的 edit 紀錄。
 
 審查日期：2026-11-30
 範圍：`wiki/` 中所有以 `(Steel, 2007` 引用的頁面（17 頁），對照 `raw/2007-steel-nature-of-procrastination.pdf`（`pdftotext` 逐頁抽取）。主題頁（`topics/`）沒有直接引用 Steel (2007)，不在本次範圍內。

@@ -42,7 +42,7 @@ python3 scripts/lint.py
 | 12 | 所有 `sources:` 裡的檔名都存在於 raw/ | 一起檢查 |
 | 13 | raw/ 沒有被修改：`git diff --stat HEAD -- raw/` 和 `git status --porcelain raw/` 都沒有輸出 | — |
 | 14 | 每個 source 頁都在 `log.md` 有對應的 `ingest` 紀錄 | — |
-| 15 | 引用鍵 `(作者, 年份` 都對應到某個 source 頁的 `cite`。全形方括號 `［原始研究：...］` 裡的內容不算引用鍵 | 一起檢查 |
+| 15 | 引用鍵 `(作者, 年份` 都對應到某個 source 頁的 `cite`。全形方括號 `［原始研究：...］`、`［轉述：...］` 裡的內容不算引用鍵 | 一起檢查 |
 | 16 | 沒有頁面把 `query` 頁當作出處引用 | — |
 
 ### 1.2 原句比對規則

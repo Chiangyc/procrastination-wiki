@@ -34,10 +34,12 @@ updated: 2026-11-30
 - 越討厭一件事、越覺得它費力或令人焦慮，就越會拖延 🟢[統合分析] (相關) (Steel, 2007, PDF p. 11) "Consistently and strongly, the more people dislike a task, the more they consider it effortful or anxiety producing, the more they procrastinate (r̄ = .40, K = 8)."
 - 這也是相關，不能說「任務讓人焦慮導致拖延」。詳見 [[task-aversiveness|任務厭惡]]。
 
-### 另一種觀點：任務引起的焦慮是拖延的機制
+### 另一種觀點：任務引起的負面情緒
 
-- Sirois & Pychyl (2013) 主張，厭惡的任務引起焦慮和擔心，逃避任務是為了躲開這種負面情緒 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 8) "In terms of procrastination, the argument is that aversive tasks lead to anxiety and worry, and that task avoidance is a strategy to avoid this negative mood."
-- 這裡談的是面對任務時的焦慮，不是焦慮性格。兩種說法的比較見 [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]。
+- Sirois & Pychyl (2013) 作者轉述 Tice & Bratslavsky (2000) 的論點：厭惡的任務引起焦慮和擔心，逃避任務是為了躲開這種負面情緒 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 8) ［轉述：Tice & Bratslavsky 2000］ "In terms of procrastination, the argument is that aversive tasks lead to anxiety and worry, and that task avoidance is a strategy to avoid this negative mood."
+- 作者提醒，任務帶來的負面情緒可能不是唯一動機 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) "suggesting that just feeling bad about a task may not be the only motivation to avoid it through procrastination."
+- 作者轉述一項當時未發表的研究：拖延者比較容易被有趣的社交誘惑吸引，這可以用失去做事的樂趣來解釋，而不是挫折感增加（未發表，簡報不使用） ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) ［原始研究：Sirois Guigere & Eren in revision，引用時未發表］ "loss of task enjoyment rather than increased task frustration explained why procrastinators were more susceptible to positive social temptations."
+- 這裡談的是面對任務時的焦慮，不是焦慮性格。兩種說法的比較見 [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]。
 
 ### 害怕失敗
 
@@ -63,13 +65,13 @@ updated: 2026-11-30
 
 ## 小結
 
-依 Steel (2007)，焦慮性格（神經質）和拖延只有弱相關，而且這個相關主要來自衝動性。但這**不代表焦慮和拖延無關**：覺得任務令人焦慮、討厭或費力，和拖延有強而一致的相關；害怕失敗（包括評價焦慮）和拖延也有弱相關。比較貼近研究的說法是：和拖延關係較強的是人對任務的感受，而不是焦慮的性格。以上都是相關研究的結果。作者也提醒，相關低的特質不該馬上被排除。另外，Sirois 和 Pychyl (2013) 主張面對任務時的焦慮是拖延的機制，見爭議頁。
+依 Steel (2007)，焦慮性格（神經質）和拖延只有弱相關，而且這個相關主要來自衝動性。但這**不代表焦慮和拖延無關**：覺得任務令人焦慮、討厭或費力，和拖延有強而一致的相關；害怕失敗（包括評價焦慮）和拖延也有弱相關。比較貼近研究的說法是：和拖延關係較強的是人對任務的感受，而不是焦慮的性格。以上都是相關研究的結果。作者也提醒，相關低的特質不該馬上被排除。另外，Sirois 和 Pychyl (2013) 轉述 Tice 和 Bratslavsky (2000) 的論點，認為面對任務時的焦慮和擔心是拖延的機制之一，但作者也提醒負面情緒可能不是唯一動機，見比較頁。
 
 ## 相關頁面
 
 - [[why-we-procrastinate|為什麼會拖延]]
 - [[task-aversiveness|任務厭惡]]
 - [[conscientiousness-and-self-control|盡責性與自我控制]]
-- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
+- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]

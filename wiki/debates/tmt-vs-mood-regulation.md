@@ -1,21 +1,25 @@
 ---
-title: 時間動機說 vs 情緒調節說
-aliases: [時間動機說 vs 情緒調節說, TMT vs 情緒調節, TMT vs mood regulation]
+title: 時間動機說與情緒調節說的比較
+aliases: [時間動機說與情緒調節說的比較, 時間動機說 vs 情緒調節說, TMT vs 情緒調節, TMT vs mood regulation]
 type: debate
 tags: [為什麼拖延, 理論]
 sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
 updated: 2026-11-30
 ---
 
-# 時間動機說 vs 情緒調節說
+# 時間動機說與情緒調節說的比較
 
-> **白話摘要**：對於拖延為什麼會發生，時間動機理論強調任務的期望、價值和延遲，情緒調節觀點則強調人想讓自己當下好過一點。兩篇文章關注的焦慮層面不同，對情緒證據有多明確的看法也不同。本頁把兩邊的說法並列，不判斷誰對。
+> **白話摘要**：對於拖延為什麼會發生，時間動機理論強調任務的期望、價值和延遲，情緒調節觀點則強調人想讓自己當下好過一點。兩篇文章關注的焦慮層面不同，對情緒證據有多明確的看法也不同。這是本 wiki 整理出的比較，兩篇作者之間沒有直接爭論。本頁把兩邊的說法並列，不判斷誰對。
 
 ## 爭議是什麼
 
-Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延的相關因素；Sirois & Pychyl (2013) 提出 [[mood-regulation-perspective|情緒調節觀點]]，把短期情緒修復放在核心。兩者在以下三點的說法不同。
+**性質：這是本 wiki 比較兩篇文章整理出的差異。Sirois & Pychyl (2013) 全文沒有提到時間動機理論，兩篇作者之間沒有直接爭論。**
 
-## 1. 用什麼解釋拖延
+- Sirois & Pychyl 把 Steel (2007) 的統合分析當作背景引用 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 6) "As reviewed in meta-analyses conducted by VanEerde (2003) and Steel (2007), measures of procrastination share variance with some core personality traits, particularly Conscientiousness of the Big Five"
+
+Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延的相關因素；Sirois & Pychyl (2013) 提出 [[mood-regulation-perspective|情緒調節觀點]]，把短期情緒修復放在核心。兩篇在以下三點的重點不同。
+
+## 1. 解釋的重點
 
 ### 說法 A：時間動機理論（Steel, 2007）
 
@@ -25,7 +29,7 @@ Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延�
 ### 說法 B：情緒調節觀點（Sirois & Pychyl, 2013）
 
 - 拖延是短期情緒修復被放在長期目標之前 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 20) "In this paper, we have argued that procrastination may be best understood as a form of self-regulation failure that involves the primacy of short-term mood repair and emotion regulation over the longer-term pursuit of intended actions."
-- 對人格特質和任務特性的研究，作者認為它們是相關性質 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 7) "While certainly an oversimplification, this summary statement highlights the correlational nature of this research."
+- 對人格特質和任務特性的研究（不是特別針對 TMT），作者認為它們是相關性質 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 7) "While certainly an oversimplification, this summary statement highlights the correlational nature of this research."
 - 作者認為這些研究缺少對歷程的解釋 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 7) "What is lacking is an explanation of the processes underlying these relations."
 
 ## 2. 焦慮扮演什麼角色
@@ -33,16 +37,18 @@ Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延�
 ### 說法 A：Steel (2007)
 
 - 焦慮性格（神經質）和拖延雖然有弱的正相關，但作者認為頂多很弱地相關 🟢[統合分析] (相關) (Steel, 2007, PDF p. 11) "Despite generating a weak positive correlation (r̄ = .24, K = 59), it is at best very weakly associated with procrastination."
-- 作者的結論：拖延看起來和焦慮無關 ⚪[理論推論] (Steel, 2007, PDF p. 17) "Although there can be a connection, procrastination does not appear to be anxiety related."
+- 作者的結論：雖然可能有關聯，但拖延看起來和焦慮無關 ⚪[理論推論] (Steel, 2007, PDF p. 17) "Although there can be a connection, procrastination does not appear to be anxiety related."
 - 但 Steel 也發現，越覺得任務費力或令人焦慮，越會拖延 🟢[統合分析] (相關) (Steel, 2007, PDF p. 11) "Consistently and strongly, the more people dislike a task, the more they consider it effortful or anxiety producing, the more they procrastinate (r̄ = .40, K = 8)."
 
 ### 說法 B：Sirois & Pychyl (2013)
 
-- 厭惡的任務引起焦慮和擔心，逃避任務是為了躲開這種負面情緒 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 8) "In terms of procrastination, the argument is that aversive tasks lead to anxiety and worry, and that task avoidance is a strategy to avoid this negative mood."
+- 作者轉述 Tice & Bratslavsky (2000) 的論點：厭惡的任務引起焦慮和擔心，逃避任務是為了躲開這種負面情緒 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 8) ［轉述：Tice & Bratslavsky 2000］ "In terms of procrastination, the argument is that aversive tasks lead to anxiety and worry, and that task avoidance is a strategy to avoid this negative mood."
+- 作者提醒，任務帶來的負面情緒可能不是唯一動機 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) "suggesting that just feeling bad about a task may not be the only motivation to avoid it through procrastination."
+- 作者轉述一項當時未發表的研究：拖延者比較容易被有趣的社交誘惑吸引，這可以用失去做事的樂趣來解釋，而不是挫折感增加（未發表，簡報不使用） ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) ［原始研究：Sirois Guigere & Eren in revision，引用時未發表］ "loss of task enjoyment rather than increased task frustration explained why procrastinators were more susceptible to positive social temptations."
 
 ### 兩邊關注的層面
 
-- Steel 統合分析的「神經質」是人格特質，指一個人平常就容易焦慮；Sirois & Pychyl 談的是面對某個任務時產生的焦慮和擔心。
+- Steel 統合分析的「神經質」是人格特質，指一個人平常就容易焦慮；Sirois & Pychyl 轉述的論點談的是面對某個任務時產生的焦慮和擔心，而且作者也提醒負面情緒可能不是唯一動機。
 - 兩篇文章關注的焦慮層面不同。本頁只陳述這個差異，不判斷哪一方對。
 
 ## 3. 情緒的證據有多明確

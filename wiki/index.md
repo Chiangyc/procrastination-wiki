@@ -43,7 +43,7 @@ updated: 2026-11-30
 
 ## 爭議
 
-- [[tmt-vs-mood-regulation|時間動機說 vs 情緒調節說]]
+- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 
 ## 迷思
 
