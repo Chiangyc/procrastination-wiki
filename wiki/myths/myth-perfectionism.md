@@ -3,7 +3,7 @@ title: 迷思：完美主義是拖延的元兇
 aliases: [迷思：完美主義是拖延的元兇, 完美主義, perfectionism]
 type: myth
 tags: [為什麼拖延]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -25,6 +25,7 @@ updated: 2026-11-30
 - Steel 在註腳中轉述一位審稿人的看法：完美主義者也許不會延後「開始」，但可能延後「完成」 ⚪[理論推論] (Steel, 2007, PDF p. 17) "Although perfectionists do not appear to unduly delay initiating tasks, they may still delay completing them as they strive to meet their own onerous standards."
   - 這個看法出自審稿人，不是作者自己的主張 ⚪[理論推論] (Steel, 2007, PDF p. 17) "As one reviewer noted, there is still an additional issue to be resolved."
 - 作者提醒，相關低的特質仍可能是比較間接的因素，未來研究不該馬上排除它們 ⚪[理論推論] (Steel, 2007, PDF p. 19) "Future research, then, should not immediately dismiss these traits but rather should determine whether they are more distally related."
+- Rozental & Carlbring (2014) 轉述另一項研究：自我導向的完美主義和拖延無關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) ［原始研究：Haycock McCarthy & Skay 1998］ "Self-prescribed perfectionism, on the other hand, is unrelated to procrastination (Haycock, McCarthy, & Skay, 1998)."
 
 ## 小結
 
@@ -38,3 +39,4 @@ updated: 2026-11-30
 - [[why-we-procrastinate|為什麼會拖延]]
 - [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]
 - [[steel-2007|Steel (2007)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

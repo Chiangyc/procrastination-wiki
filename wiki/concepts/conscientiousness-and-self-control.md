@@ -3,7 +3,7 @@ title: 盡責性與自我控制
 aliases: [盡責性與自我控制, 盡責性, 自我控制, 自我效能, 成就需求, conscientiousness, self-control, self-efficacy]
 type: concept
 tags: [為什麼拖延, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -32,6 +32,7 @@ updated: 2026-11-30
   - 作者指出，自我效能和自尊都和拖延有關，方向和強度都符合預期 ⚪[理論推論] (Steel, 2007, PDF p. 12) "Both variables were associated with procrastination, both in the expected direction and to the expected degree."
 - 自尊（self-esteem）也是負相關，但比較弱 🟢[統合分析] (相關) (Steel, 2007, PDF p. 13) "For self-esteem, the average correlation was similarly negative, but weaker at −.27 (K = 33)."
 - 作者認為，害怕失敗和拖延的關聯，是透過缺乏自信或低自我效能 ⚪[理論推論] (Steel, 2007, PDF p. 17) "Similarly, fear of failure appears to gain its relationship through lack of self-confidence or low self-efficacy, which does have a strong dependable connection."
+- Rozental & Carlbring (2014) 的作者主張，自我效能不足和向下的螺旋，可能是拖延持續下去的關鍵 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 6) "Lack of self-efficacy and the development of downward spirals could therefore be essential to comprehending the maintenance of procrastination, indicating that many individuals are likely to continue to procrastinate unless their self-efficacy increases."
 
 ## 限制
 
@@ -45,3 +46,4 @@ updated: 2026-11-30
 - [[impulsiveness-and-distractibility|衝動性與分心]]
 - [[other-strategies|其他改善策略]]
 - [[steel-2007|Steel (2007)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

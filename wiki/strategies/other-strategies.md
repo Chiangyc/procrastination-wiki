@@ -3,7 +3,7 @@ title: 其他改善策略
 aliases: [其他改善策略, 自動化, 提升自我效能, 提高任務價值, automaticity]
 type: strategy
 tags: [怎麼改善, 介入, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -20,6 +20,7 @@ updated: 2026-11-30
 - 一件事需要做選擇的地方越多，越容易拖延 ⚪[理論推論] (Steel, 2007, PDF p. 18) "The more junctures that require choice, the more likely it is that one will procrastinate."
 - 自動化（automaticity）指的是不太需要意識注意就能進行的習慣化行動 ⚪[理論推論] (Steel, 2007, PDF p. 19) "It refers to a habitualized course of action that can be conducted with little or no conscious attention (Bargh & Barndollar, 1996; Karoly, 1993)."
 - 自動化的例行程序把決定限制在手邊的任務上，因此能維持目標追求 ⚪[理論推論] (Steel, 2007, PDF p. 19) "These automatic routines can maintain goal pursuit, as they limit decision making to that relevant to the task at hand."
+- Rozental & Carlbring (2014) 轉述 Steel (2007) 的論點：所有能建立例行程序的介入，對抑制拖延都很重要 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Steel 2007］ "In general, all treatment interventions that promote routine are fundamental in inhibiting procrastination (Steel, 2007), similar to using timetables and predetermined activities in a behavioral activation treatment for depression (Jacobson, Martell, & Dimidjian, 2001)."
 
 ## 透過成功經驗提升自我效能
 
@@ -35,12 +36,19 @@ updated: 2026-11-30
 - 任務要有挑戰性，但仍然做得到 ⚪[理論推論] (Steel, 2007, PDF p. 18) "Consequently, tasks should be constructed to be challenging but still achievable."
 - 把遠期目標和眼前喜歡的事搭在一起，例如喜歡社交的人組讀書會 ⚪[理論推論] (Steel, 2007, PDF p. 18) "Other examples of impulse pairing or fusing can include the creation of study groups by those who enjoy socializing."
 - 習得勤奮（learned industriousness）：透過制約，讓努力本身變得有回饋，獎勵在做的當下就出現 ⚪[理論推論] (Steel, 2007, PDF p. 18) "In this way, work can become intrinsically reinforcing; that is, rewards are experienced during the act, not afterwards."
+- Rozental & Carlbring (2014) 轉述的「融合」例子：和同學一起讀書，而不是自己讀 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) ［轉述：Murray 1938］ "Some individuals might also profit from fusing (Murray, 1938), combining the commitment being postponed with an activity that is experienced as more rewarding—for instance, studying with classmates rather than alone."
 
 ## 轉移對誘惑的注意力
 
 證據強度：⚪ 理論推論
 
 - 作者認為改變對誘惑的注意力是很有潛力的方法，但相關研究主要來自兒童延宕滿足的研究 ⚪[理論推論] (Steel, 2007, PDF p. 20) "Particularly promising as a method of motivational control is altering one’s attention toward a temptation."
+## 逐步接觸逃避的事、從最小的努力開始
+
+證據強度：⚪ 理論推論（來源是敘述性回顧，沒有效果量）
+
+- Rozental & Carlbring (2014) 轉述 Brown (1991) 的論點：拖延和逃避有關，逐步接觸被逃避的活動，應該有助於減少讓人拖延的感受 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Brown 1991］ "Second, because procrastination is associated with avoidance behavior, gradually exposing the individual to the avoided activity should be beneficial in reducing the feelings that lead to deferring tasks and assignments (Brown, 1991)."
+- 作者轉述的做法：先訂下願意付出的最小努力，例如先做十五分鐘再決定要不要繼續 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Burka & Yuen 2008］ "Prescribing the minimal amount of effort the individual is willing to exert could be implemented as a means of overcoming the feelings that cause procrastination (Burka & Yuen, 2008)—for instance, working for fifteen minutes before evaluating whether to continue."
 
 ## 減少對過去拖延的負面情緒
 
@@ -76,3 +84,4 @@ updated: 2026-11-30
 - [[mood-regulation-perspective|情緒調節觀點]]
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

@@ -101,3 +101,19 @@ updated: 2026-11-30
 | 漏斗圖 | funnel plot | 用來檢查發表偏誤的圖 | psychological-treatments |
 | 安全失效數 | fail-safe N | 還要多少個沒有效果的研究，整體效果才會變得不顯著 | psychological-treatments |
 | 灰色文獻 | gray literature | 未正式發表的稿件、研討會摘要等 | rozental-et-al-2018 |
+| 敘述性回顧 | narrative review | 以文字整理既有研究，沒有量化合併結果 | rozental-carlbring-2014 |
+| 個別化取向 | idiographic approach | 依每個人的狀況找出問題成因，再安排介入 | psychological-treatments |
+| 個案概念化 | cognitive case conceptualization | 整理一個人的想法、行為和問題如何互相維持 | psychological-treatments |
+| 功能分析 | functional analysis | 分析某個行為的前因和後果，找出維持它的因素 | psychological-treatments |
+| 認知重建 | cognitive restructuring | 檢視並調整妨礙行動的想法 | psychological-treatments |
+| 行為實驗 | behavioral experiment | 實際去做一件事，檢驗原本的想法對不對 | psychological-treatments |
+| 效能—表現螺旋 | efficacy performance spiral | 自我效能和表現互相影響，越來越好或越來越差 | rozental-carlbring-2014 |
+| 刺激線索 | stimulus cues | 指出何時、何地做某件事的環境提示 | rozental-carlbring-2014 |
+| 準實驗 | quasi-experimental design | 有比較組但沒有隨機分派的研究設計 | psychological-treatments |
+| 現時偏誤 | present bias | 評估結果時高估眼前的狀況 | biases-and-heuristics |
+| 計畫謬誤 | planning fallacy | 計畫未來時忽略過去的經驗 | biases-and-heuristics |
+| 投射偏誤 | projection bias | 用現在的狀態預測未來的行為 | biases-and-heuristics |
+| 未來折扣 | future discounting | 看輕未來事件的價值 | biases-and-heuristics |
+| 融合 | fusing | 把要做的事和比較愉快的活動結合在一起 | other-strategies |
+| 暴露 | exposure | 逐步接觸原本逃避的事物 | other-strategies |
+| 子目標 | subgoals | 把長期目標拆成的小目標 | goal-setting-and-deadlines |

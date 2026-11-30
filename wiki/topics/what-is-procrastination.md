@@ -3,13 +3,13 @@ title: 拖延是什麼
 aliases: [拖延是什麼, what is procrastination]
 type: topic
 tags: [是什麼]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2014-rozental-carlbring-understanding-treating.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
 # 拖延是什麼
 
-> **白話摘要**：拖延是自願把原本打算做的事往後延，即使知道延了會比較糟。它在大學生之間非常普遍，研究者也把它視為一種相對穩定的人格特質。
+> **白話摘要**：拖延是自願把原本打算做的事往後延，即使知道延了會比較糟；本 wiki 收錄的五篇來源都使用或轉述這個定義。研究估計拖延在大學生之間非常普遍，成人也有不少人長期拖延，但這些數字都來自自評，一篇回顧認為真正受拖延所苦的人可能比較少。Steel 的統合分析認為拖延穩定到可以視為人格特質，但一篇回顧指出常用量表的再測信度還沒有被充分評估。
 
 ## 概覽
 
@@ -37,3 +37,5 @@ updated: 2026-11-30
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
 - [[johansson-et-al-2023|Johansson et al. (2023)]]
+- [[rozental-et-al-2018|Rozental et al. (2018)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

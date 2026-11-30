@@ -3,7 +3,7 @@ title: 任務厭惡
 aliases: [任務厭惡, task aversiveness, 無聊傾向, boredom proneness]
 type: concept
 tags: [為什麼拖延, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -25,6 +25,7 @@ updated: 2026-11-30
 - 有研究發現，和拖延行為關係最強的任務特性是挫折、憤恨，尤其是無聊 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 11) ［原始研究：Ackerman & Gross 2005 等］ "Instead, behavioral procrastination was most strongly associated with the aversive task components of frustration, resentment, and, in particular, boredom (Ackerman & Gross, 2005; Blunt & Pychyl, 2000; Briody, 1980; Haycock, 1993; Puffer, 1989; Strongman & Burt, 2000)."
 - 有實驗研究發現，把任務弄得越無聊、越困難，人越可能延後去做 🟡[單一研究] (實驗) (Steel, 2007, PDF p. 11) ［原始研究：Senécal et al. 1997; Sigall et al. 2000］ "The more boring and difficult a task was made, the more likely people were to delay doing it."
 - 一項研究指出，任務厭惡和拖延會隨目標完成的不同階段改變 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 22) ［原始研究：Blunt & Pychyl 2000］ "Indeed, there is research demonstrating that task aversiveness, and therefore procrastination varies across the different stages of goal completion (Blunt & Pychyl, 2000)."
+- 不同的形容：Steel (2007) 用 consistently and strongly 形容上面這個相關；Rozental & Carlbring (2014) 轉述同一個數字時，形容為「中等」的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) ［原始研究：Steel 2007］ "Experiencing a commitment as aversive is often portrayed as an explanation for its delay, and this is supported by research investigating the relation between task characteristics and procrastination, representing a moderate correlation (r = .40) (Steel, 2007)."
 
 ## 無聊傾向
 
@@ -49,3 +50,4 @@ updated: 2026-11-30
 - [[mood-regulation-perspective|情緒調節觀點]]
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

@@ -3,13 +3,13 @@ title: 拖延有什麼影響
 aliases: [拖延有什麼影響, 拖延的後果, consequences of procrastination]
 type: topic
 tags: [影響]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2014-rozental-carlbring-understanding-treating.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
 updated: 2026-11-30
 ---
 
 # 拖延有什麼影響
 
-> **白話摘要**：拖延越多，學業表現通常越差，也和比較差的身心健康有關，例如壓力比較大、比較少就醫和運動；一項追蹤研究也發現，拖延和之後較差的心理健康、睡眠和運動等有關，但關聯很弱。拖延和情緒的關係，兩篇來源的看法不同。這些研究大多只能證明相關。
+> **白話摘要**：拖延越多，學業表現通常越差，但關係不大；統合分析形容這個關係「弱但一致」，另一篇回顧轉述同一個數字時，則形容為「小而且不一致」，見爭議頁。拖延也和比較差的身心健康有關，例如壓力比較大、比較少就醫和運動；一項追蹤研究發現，拖延和之後較差的心理健康、睡眠和運動等有關，但作者形容這些關聯很弱。拖延和情緒的關係，兩篇來源的看法不同。這些研究大多只能證明相關。
 
 ## 概覽
 
@@ -33,11 +33,13 @@ updated: 2026-11-30
 ## 相關爭議和迷思
 
 - [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]
+- [[procrastination-performance-link|拖延和表現的關係]]
 - [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 
 ## 主要來源
 
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
-- [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
 - [[johansson-et-al-2023|Johansson et al. (2023)]]
+- [[rozental-et-al-2018|Rozental et al. (2018)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

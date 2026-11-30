@@ -3,7 +3,7 @@ title: 刺激控制
 aliases: [刺激控制, 調整環境, 減少誘惑, stimulus control]
 type: strategy
 tags: [怎麼改善, 介入]
-sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -26,6 +26,7 @@ updated: 2026-11-30
 - 一項研究發現，在固定地點讀書的學生拖延減少 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 18) ［原始研究：Ziesat et al. 1978］ "For example, procrastination decreased for students who studied in the same location (Ziesat, Rosenthal, & White, 1978), a finding that might confirm the merit of offices."
 - 另外兩項研究大致重複了這個結果，但那兩個研究同時使用了讚美，所以無法單獨看出刺激控制的效果 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 18) ［原始研究：Shoham-Salomon et al. 1989; Mulry et al. 1994］ "This result was largely replicated by Shoham-Salomon et al. (1989) as well as by Mulry et al. (1994), although both used praise in conjunction with stimulus control."
 - 作者以 email 為例的推論：讓 email 不那麼顯眼或延後存取，應該能減少拖延 ⚪[理論推論] (Steel, 2007, PDF p. 18) "Because the e-mail icon is perpetually within the field of view, and its access borders on instantaneous, simply making e-mail less visible or delaying access to it should decrease procrastination."
+- Rozental & Carlbring (2014) 轉述的例子：關掉電腦或手機的通知、使用沒有干擾的固定工作區 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Mulry Fleming & Gottschalk 1994］ "Stimulus control can, for instance, be used to remove aspects that might interfere with the initiation or completion of a given course of action (Mulry, Fleming, & Gottschalk, 1994), such as disabling notifications on the computer or smartphone and using designated work areas free from distractions and other forms of immediate gratification."
 
 ## 限制
 
@@ -45,3 +46,4 @@ updated: 2026-11-30
 - [[impulsiveness-and-distractibility|衝動性與分心]]
 - [[steel-2007|Steel (2007)]]
 - [[psychological-treatments|心理治療（含認知行為治療）]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

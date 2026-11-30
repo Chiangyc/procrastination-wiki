@@ -3,7 +3,7 @@ title: 拖延—健康模型
 aliases: [拖延—健康模型, 拖延健康模型, procrastination-health model]
 type: concept
 tags: [影響, 健康, 理論]
-sources: [2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf]
+sources: [2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -49,6 +49,11 @@ updated: 2026-11-30
 - 這項研究把壓力當作 16 項健康結果之一 🟡[單一研究] (描述) (Johansson et al., 2023, PDF p. 1) "Sixteen self-reported health outcomes were assessed at the 9-month follow-up."
   - 本 wiki 在原文中未找到壓力或健康行為的中介分析；作者刻意讓所有共變項在拖延之前測量，避免它們成為中介 ⚪[理論推論] (Johansson et al., 2023, PDF p. 4) "All covariates were measured at prebaseline to ensure that none were mediators between procrastination and the outcomes."
 - 作者也指出，在這篇研究之前，拖延和之後健康的追蹤證據很少 ⚪[理論推論] (Johansson et al., 2023, PDF p. 2) "However, longitudinal evidence from studies of procrastination and subsequent health outcomes is scant and focuses on only 1 or a few health outcomes."
+### Rozental & Carlbring (2014) 的轉述
+
+- 作者轉述研究：拖延和延後就醫、較少的健康行為（包括身體和牙齒檢查）、較多的疾病和急性健康問題有弱到中等的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［原始研究：Sirios Melia-Gordon & Pychyl 2003; Sirios 2007］ "In addition, procrastination is also weakly to moderately correlated with physical health, contributing to treatment delay (r = .19) and is associated with fewer wellness behaviors (r = −.24), particularly medical checkups (r = −.22) and dental checkups (r = −.30), leading to greater illness (r = −.20) and acute health problems (r = .17) (Sirios, Melia-Gordon, & Pychyl, 2003; Sirios, 2007)."
+  - 原文轉述的是相關係數，但用了 contributing to、leading to 這類寫法。wiki 只寫成「有相關」。
+  - 原文的正文和參考文獻都把作者名拼成 Sirios，wiki 照原文拼法。同名的兩篇論文（“I’ll look after my health, later”）在 Johansson et al. (2023) 的參考文獻中，作者寫成 Sirois。
 
 ## 限制或批評
 
@@ -65,3 +70,4 @@ updated: 2026-11-30
 - [[procrastination-outcomes|拖延的影響：表現、健康與情緒]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
 - [[johansson-et-al-2023|Johansson et al. (2023)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

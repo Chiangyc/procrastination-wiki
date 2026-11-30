@@ -3,7 +3,7 @@ title: 拖延是一種人格特質
 aliases: [拖延是一種人格特質, 特質拖延, trait procrastination]
 type: concept
 tags: [是什麼, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf, 2023-johansson-et-al-procrastination-health.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -19,6 +19,12 @@ updated: 2026-11-30
 - 長期穩定性：一項研究發現，間隔 10 年的再測相關是 .77 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "With a hiatus of 10 years, the correlation was .77, a further indication that procrastination is sufficiently stable to be a trait."
   - 這個研究的樣本 🟡[單一研究] (描述) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "In addition, Elliot (2002) managed to obtain long-term test–retest data for 281 participants who took the Adult Inventory of Procrastination."
 - 一項瑞典大學生的研究中，5 題拖延量表間隔 3 個月的再測相關是 0.79，間隔 9 個月是 0.75 🟡[單一研究] (縱貫相關) (Johansson et al., 2023, PDF p. 3) "In this sample, the scale had a Cronbach α of 0.92 at baseline and a test-retest reliability (Pearson r) of 0.79 over 3 months and of 0.75 over 9 months."
+### 不同來源的說法：拖延量表有沒有再測信度的資料
+
+- Rozental & Carlbring (2014) 的作者列出幾種常用的拖延量表，其中包括成人拖延量表（Adult Inventory of Procrastination） ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "Several outcome measures have been proposed and are often implemented when investigating the prevalence of procrastination among students and the adult population, most notably the General Procrastination Scale (Lay, 1986), the Adult Inventory of Procrastination (Steel, 2010), the Decisional Procrastination Questionnaire (Steel, 2010), the Procrastination Assessment Scale-Students (Solomon & Rothblum, 1984), and the Procrastination Scale (Tuckman, 1991)."
+- 作者寫道，這些量表都沒有評估過再測信度 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "However, although examined in terms of their internal consistency, none of these self-report measures have been evaluated with regard to their test-retest reliability."
+- 和上方並列：Steel (2007) 轉述的長期再測研究，用的就是成人拖延量表（見上方 Elliot 2002 那兩行）；Johansson et al. (2023) 也報告了純粹拖延量表的再測相關。
+- 本 wiki 在 Rozental & Carlbring (2014) 原文中，未找到對這些再測資料的討論。本頁只並列，不判斷誰對。
 
 ## 和盡責性的關係
 
@@ -48,3 +54,4 @@ updated: 2026-11-30
 - [[procrastination-definition|拖延的定義]]
 - [[steel-2007|Steel (2007)]]
 - [[johansson-et-al-2023|Johansson et al. (2023)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

@@ -3,7 +3,7 @@ title: 迷思：容易焦慮的人才會拖延
 aliases: [迷思：容易焦慮的人才會拖延, 迷思：拖延是焦慮造成的, 神經質, 焦慮, 害怕失敗, 非理性信念, neuroticism, irrational beliefs, fear of failure]
 type: myth
 tags: [為什麼拖延]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -28,6 +28,9 @@ updated: 2026-11-30
 - 作者的結論：神經質和拖延的關聯幾乎完全來自衝動性 ⚪[理論推論] (Steel, 2007, PDF p. 17) "The connection with neuroticism appears to be due almost entirely to impulsiveness, which is sometimes nested under that trait." 見 [[impulsiveness-and-distractibility|衝動性與分心]]。
 - 已發表的研究在神經質和非理性信念上的相關比較高，顯示有發表偏誤 🟢[統合分析] (相關) (Steel, 2007, PDF p. 10) "Published works tended to have .06 and .09 higher correlations for neuroticism and irrational beliefs, respectively, than unpublished."
 - 時間動機理論本來就預測神經質不影響拖延，見 [[temporal-motivation-theory|時間動機理論]]。
+- 不同的說法：Rozental & Carlbring (2014) 轉述同一個神經質的相關，形容為「小」的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［原始研究：Steel 2007］ "Results demonstrate only weak correlations between procrastination and openness to experience (r = .03), agreeableness (r = −.12), and extraversion (r = −.12) but a small correlation with neuroticism (r = .24), and a large correlation with conscientiousness (r = −.62) (Steel, 2007)."
+  - 這兩位作者轉述另一項研究，用焦慮、憂鬱、擔心的傾向來解釋這個相關，而不是上面 Steel (2007) 寫的衝動性 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［轉述：Hettema et al. 2006］ "Neuroticism involves the tendency to experience feelings of anxiety and depression, as well as to be more self-conscious and worrisome, which could explain the relation with procrastination (Hettema, Neale, Myers, Prescott, & Kendler 2006)."
+  - 本 wiki 在 Rozental & Carlbring (2014) 原文中，未找到對 Steel (2007)「主要來自衝動性」這個結論的討論。兩種解釋並列，本頁不判斷誰對。
 
 ### 任務讓人焦慮（任務厭惡）：強而一致的相關
 
@@ -75,3 +78,4 @@ updated: 2026-11-30
 - [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

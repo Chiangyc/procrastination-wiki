@@ -41,7 +41,7 @@ Rozental, A., Bennett, S., Forsström, D., Ebert, D. D., Shafran, R., Andersson,
 - 作者的結論：心理治療對拖延似乎有小的好處，但研究間差異顯著 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) "Conclusions: Psychological treatments seem to have small benefits on procrastination, but the studies displayed significant between-study variation."
 - CBT 子群組分析：四個 CBT 研究全部放在一起時，效果不顯著 🟢[統合分析] (實驗) (Rozental et al., 2018, PDF p. 5) "The standardized mean difference g at post-treatment was almost the same, 0.35, 95% CI [−0.01, 0.70], p = 0.06, although, not significant."
 - 排除一個離群研究後，其餘三個 CBT 研究顯示中等效果（作者說頂多是暫定的，見限制） 🟢[統合分析] (實驗) (Rozental et al., 2018, PDF p. 1) "Conducting a subgroup analysis of three out of four studies using cognitive behavior therapy (CBT) found an effect size g of 0.55, 95% CI [0.32, 0.77], and no longer showing any heterogeneity, Q(4) = 3.92, p = 0.42, I2 = 0.00%, 95% CI [0.00, 91.02] (N = 236)."
-- Rozental et al. (2018) 引用 Rozental & Carlbring (2014) 的論點：CBT 常用的**技巧**可以對應到 Steel (2007) 提出的四個變項（對應的是技巧，不是效果；本文沒有檢驗各變項的效果）→ [[temporal-motivation-theory|時間動機理論]]
+- 本篇作者主張，並引用 Rozental & Carlbring (2014)：CBT 常用的**技巧**可以對應到 Steel (2007) 提出的四個變項（對應的是技巧，不是效果；本文沒有檢驗各變項的效果）→ [[temporal-motivation-theory|時間動機理論]]（2014 原文的寫法見 [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]）
 
 ## 限制
 
@@ -60,7 +60,8 @@ Rozental, A., Bennett, S., Forsström, D., Ebert, D. D., Shafran, R., Andersson,
 - 納入的研究中，唯一依時間動機理論設計治療的是第一作者團隊自己的研究，作者也建議由獨立團隊重複驗證 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "The only study that has explicitly developed its treatment in accordance with these variables is performed by Rozental et al. (2015a), warranting further exploration and replication by an independent group of researchers."
 - 本文引用的 Steel (2010) 不在 raw/ 裡，和 [[steel-2007|Steel (2007)]] 是不同篇。wiki 裡來自 Steel (2010) 的說法，一律寫成「Rozental et al. (2018) 轉述一項研究（Steel 2010）發現…」並標 `［原始研究：Steel 2010］`（Steel (2010) 是研究發現，不是論點）。中文不要寫成「(Steel, 2010」，以免被 lint 當成引用鍵。
 - **同名同年的另一篇研究**：原文 p. 11–12 還引用了另一篇同作者、同年份的 Rozental et al. (2018)，是比較團體 CBT 和網路自助 CBT 的試驗，不是本篇統合分析。本 wiki 提到那篇時，一律標 `［原始研究：Rozental et al. 2018 團體與網路 CBT 比較試驗］`，並在中文寫明「另一篇同名研究」，不能和本篇的引用鍵混用 ⚪[理論推論] (Rozental et al., 2018, PDF p. 12) ［原始研究：Rozental et al. 2018 團體與網路 CBT 比較試驗］ "Some evidence of this was provided by Rozental et al. (2018), in which participants in group treatment fared better in the long-run than those only receiving an unguided intervention format"
-- Rozental & Carlbring (2014) 就在 raw/ 裡（尚未 ingest）。目前 wiki 透過本篇引用它的地方（[[psychological-treatments|心理治療]]、[[temporal-motivation-theory|時間動機理論]]、本頁「主要發現」），ingest 該篇時要改成直接引用 raw/ 原文。
+- Rozental & Carlbring (2014) 已 ingest，見 [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]。本篇引用它的論點（CBT 技巧對應四個變項）保留為本篇作者的主張；本 wiki 在 2014 原文中未找到逐項對應的寫法，2014 原文的直接引用已加在 [[psychological-treatments|心理治療]] 和 [[temporal-motivation-theory|時間動機理論]]。
+- 本篇納入的隨機對照試驗數量，和 Rozental & Carlbring (2014) 寫的「只有一個」不同，見 [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]。
 - 第一作者 Rozental 也是 Rozental & Carlbring (2014) 的作者，以及 Johansson et al. (2023) 的共同作者（見各篇 PDF 第 1 頁作者名單）。
 
 ## 相關頁面

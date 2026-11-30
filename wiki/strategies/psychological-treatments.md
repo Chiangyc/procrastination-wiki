@@ -3,7 +3,7 @@ title: 心理治療（含認知行為治療）
 aliases: [心理治療, 認知行為治療, CBT, psychological treatments, cognitive behavior therapy]
 type: strategy
 tags: [怎麼改善, 介入]
-sources: [2018-rozental-et-al-treatment-meta-analysis.pdf]
+sources: [2018-rozental-et-al-treatment-meta-analysis.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -15,6 +15,9 @@ updated: 2026-11-30
 
 - 心理治療在這篇統合分析裡定義得很寬：任何專門針對拖延、事先規劃好內容的心理介入都算，例如 CBT、自我控制訓練、自我監控、目標設定、治療性隱喻等 ⚪[理論推論] (Rozental et al., 2018, PDF p. 3) "using a very broad definition of psychological treatments to identify studies where some form of intervention has been delivered in a pre-specified and coherent fashion."
 - 認知行為治療（cognitive behavior therapy, CBT）可以個別進行、團體進行或透過網路進行。
+- Rozental & Carlbring (2014) 的作者主張，拖延是因人而異的行為問題，治療前需要個案概念化或功能分析 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 1) "A general implication is that procrastination should be regarded as an idiosyncratic behavioral problem that requires a cognitive case conceptualization or a functional analysis in order to guide therapists in their work."
+- Rozental & Carlbring (2014) 介紹的認知技巧包括認知重建和行為實驗，例如針對過度樂觀：比平常早開始、為最壞情況擬定行動計畫 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) ［轉述：Vancouver & Day 2005; Vancouver More & Yoder 2008］ "However, procrastination can also be caused by exaggerated optimism (Vancouver & Day, 2005), warranting cognitive restructuring and behavioral experiments that target cognitions resulting in ineffective time management and difficulties related to self-control (Vancouver, More, & Yoder, 2008) (e.g., commencing tasks and assignments earlier than usual, creating action plans for worst-case scenarios)."
+- 非理性信念和拖延的整體相關不規則而且弱，但作者轉述臨床經驗：處理這些想法可能很重要 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) ［轉述：Flett et al. 2012］ "Although the general relationship between irrational beliefs and procrastination is irregular and weak (Steel, 2007), clinical experience suggests that attending to assumptions, core beliefs, and negative automatic thoughts may be essential in order to prevent the individual from postponing commitments (Flett, Stainton, Hewitt, Sherry, & Lay, 2012)."
 
 ## 證據
 
@@ -40,7 +43,9 @@ updated: 2026-11-30
   - 作者的形容：CBT 有中等的好處，但只來自三個研究 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) "Meanwhile, CBT was associated with a moderate benefit, but consisted of only three studies."
   - 作者說這個結果頂多是暫定的 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "Moreover, when including the study by Larson (1992), the effect sized dropped markedly to just g of 0.35, making these results tentative at best and warranting further research when more randomized controlled trials become available."
 - 作者主張，CBT 是不是最有效的治療還不清楚，因為其他取向的研究太少 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) "Whether CBT should be regarded as the most efficacious type of psychological treatment for procrastination is unclear given the few cases of other theoretical modalities included in the systematic review and meta-analysis."
-- Rozental et al. (2018) 引用 Rozental & Carlbring (2014) 的論點：CBT 常見的技巧可以對應到時間動機理論的四個變項（待 ingest Rozental & Carlbring (2014) 後改成直接引用） ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) ［轉述：Rozental & Carlbring 2014］ "Targeting these aspects could therefore be perceived as important, and CBT usually provides corresponding interventions, e.g., value-directed behavior and goal-setting (value), modeling and behavioral experiments (expectancy), sub-goals and behavioral activation (timing), as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)."
+- Rozental et al. (2018) 的作者主張，並引用 Rozental & Carlbring (2014)：CBT 常見的技巧可以對應到時間動機理論的四個變項 ⚪[理論推論] (Rozental et al., 2018, PDF p. 11) ［轉述：Rozental & Carlbring 2014］ "Targeting these aspects could therefore be perceived as important, and CBT usually provides corresponding interventions, e.g., value-directed behavior and goal-setting (value), modeling and behavioral experiments (expectancy), sub-goals and behavioral activation (timing), as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)."
+  - 本 wiki 在 Rozental & Carlbring (2014) 原文中，未找到把認知行為治療的技巧逐項對應到四個變項的寫法；2014 原文的寫法見下一行。
+  - Rozental & Carlbring (2014) 的作者列出可用的治療技巧 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 1) "A number of treatment interventions might be used in relation to procrastination—for example, efficacy performance spirals, automaticity, stimulus control, stimulus cues, learned industriousness, and cognitive restructuring."
 
 ### 單一研究的例子
 
@@ -69,6 +74,14 @@ updated: 2026-11-30
 - 一項研究發現，很多參與者跟不上治療進度，治療本身變成待辦清單上又一件被拖延的事 🟡[單一研究] (設計未載明) (Rozental et al., 2018, PDF p. 12) ［原始研究：Rozental et al. 2015b］ "For instance, Rozental et al. (2015b) found that many participants struggled to keep up with the treatment they were receving, which became yet another task on their long list of postponed to-dos."
 - 作者建議可以用治療師帶領的團體形式提高責任感 ⚪[理論推論] (Rozental et al., 2018, PDF p. 12) "One way of overcoming this issue might be to use a therapist-led group setting in order to increase accountability, help those not on track, and create naturally occurring social reinforcers to treatment adherence."
 - 作者建議治療至少要有八次或八週 ⚪[理論推論] (Rozental et al., 2018, PDF p. 12) "Future studies should therefore try to improve the results by providing an adequate dose of the interventions, such as admininstering psychological treatments for at least eight sessions or weeks."
+### 2014 年時的證據（Rozental & Carlbring, 2014）
+
+這篇敘述性回顧和 Rozental et al. (2018) 的第一作者相同，但是另一篇文章，說法分開列出。
+
+- 一些團體治療研究報告了正向結果 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) ［原始研究：van Essen et al. 2004; van Horebeek et al. 2004］ "Van Essen et al. (2004) and van Horebeek et al. (2004) used both behavioral and cognitive interventions intended to alleviate problems of procrastination among students and reported positive results for procrastination, test anxiety, and course grades."
+- 但作者指出，這些研究多半是準實驗設計，缺少隨機分派 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "The major disadvantages of these trials—and of research exploring treatment interventions for procrastination in general—are the use of quasi-experimental methods and the lack of randomization, which limits the generalizability of the results."
+- 作者寫道，當時只有一個隨機對照試驗，因此沒有足夠證據支持 CBT ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 11) "Hence, there is currently insufficient evidence to support the notion that CBT is suitable for the treatment of procrastination."
+- 這和 Rozental et al. (2018) 納入的研究數量不同，兩邊並列於 [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]。
 
 ## 限制
 
@@ -91,3 +104,5 @@ updated: 2026-11-30
 - [[stimulus-control|刺激控制]]
 - [[temporal-motivation-theory|時間動機理論]]
 - [[rozental-et-al-2018|Rozental et al. (2018)]]
+- [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

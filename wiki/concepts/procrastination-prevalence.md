@@ -3,7 +3,7 @@ title: 拖延有多普遍
 aliases: [拖延有多普遍, 拖延的盛行率, 人口統計, prevalence of procrastination]
 type: concept
 tags: [是什麼, 學業]
-sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -19,6 +19,9 @@ updated: 2026-11-30
 - Rozental et al. (2018) 引用 Ferrari 等人 (2007) 的研究：最多約 20% 的成人認為自己在日常生活中受拖延所苦 🟡[單一研究] (描述) (Rozental et al., 2018, PDF p. 2) ［原始研究：Ferrari et al. 2007］ "According to research, up to 20% of the adult population regard themselves as struggling with procrastination in their everyday lives (Ferrari et al., 2007)."
   - 上面 Steel (2007) 的成人比例引用的是 Harriott & Ferrari (1996)，這裡 Rozental et al. (2018) 的成人比例引用的是 Ferrari 等人 (2007)。兩個數字的原始研究都有 Ferrari 參與，不是兩組彼此獨立的研究者得到的結果。
 - 一項研究發現，超過 95% 的拖延者希望減少拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：O’Brien 2002］ "People most strongly characterize it as being bad, harmful, and foolish (Briody, 1980), and over 95% of procrastinators wish to reduce it (O’Brien, 2002)."
+- Rozental & Carlbring (2014) 轉述：約 15%–20% 的成人、50% 的學生認為自己拖延到造成困擾，而且這些盛行率全部來自自評 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［原始研究：Harriott & Ferrari 1996; Day et al. 2000］ "Measures of the prevalence of procrastination are exclusively based on self-report measures, which indicate that approximately 15% - 20% of the adult population (Harriott & Ferrari, 1996) and 50% of the student population (Day, Mensink, & O’Sullivan, 2000) perceive themselves as engaging in procrastination to the extent that it causes personal distress or difficulties."
+  - 成人的比例引用的是 Harriott & Ferrari (1996)，和上面 Steel (2007) 引用的是同一篇研究。
+- 作者主張，真正受拖延所苦的人可能比自評的數字少 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) "The number of individuals actually suffering from procrastination may therefore be lower, warranting further research on the phenomenon’s prevalence using additional information in order to increase the validity of the results (e.g., behavioral assessments and validated outcome measures)."
 
 ## 年齡
 
@@ -33,10 +36,20 @@ updated: 2026-11-30
 
 ## 年代趨勢
 
+兩份來源對「拖延是否越來越多」的說法並列如下，wiki 不判斷誰對。
+
+### Steel (2007) 的統合分析
+
 - 控制測量工具後，到 2003 年為止的資料顯示拖延隨年代增加 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "After the different procrastination measures were controlled for, year of publication had a significant effect for data up to 2003, ΔR2 = .06, F(1, 123) = 7.81, p = .006, B =.027."
 - 加入 2004、2005 年的資料後，這個趨勢減弱並變得不顯著 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "However, including 2004 data diminished this effect, ΔR2 = .03, F(1, 132) = 4.39, p = .04, and by 2005 it no longer was significant, ΔR2 = .02, F(1, 135) = 3.12, p = .08."
 - 排除佔結果 65% 的美國資料後，世界其他地區的拖延在增加 🟢[統合分析] (相關) (Steel, 2007, PDF p. 17) "constitutes 65% of the results, are excluded, procrastination in the rest of the world is increasing, ΔR2 = .30, F(1, 43) = 18.85, p < .001, B =.046."
 - 作者提醒：這種趨勢也可能只是人們比較願意承認自己拖延 ⚪[理論推論] (Steel, 2007, PDF p. 7) "However, although self-reports provide the best available data for studying the historical prevalence of procrastination, it is always possible that any observed trend represents changes in cultural response sets (e.g., a greater willingness to admit procrastination) rather than reflecting a true change in underlying behavior."
+### Rozental & Carlbring (2014) 的轉述
+
+- 和上面並列：Steel (2007) 自己的年代分析中，含 2004、2005 年資料後整體趨勢不顯著，只有排除美國資料後才顯著（見上方三行）。下面這行是另一份來源轉述的自評數字，不是統合分析的結果。
+- Rozental & Carlbring (2014) 轉述：1970 年代約 4%–5% 的成人自述有拖延問題，最近的數字是 15%–20% ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) ［原始研究：Steel 2012］ "Self-reported problems of procrastination appeared among 4% - 5% of the adult population during the 1970s, compared to the most recent figures of 15% - 20% (Steel, 2012)."
+  - Steel (2012) 不在 raw/ 裡，和 [[steel-2007|Steel (2007)]] 是不同篇。
+- Rozental & Carlbring (2014) 的作者主張，增加的原因可能是大眾更意識到拖延，也可能和即時滿足、網路和手機等科技有關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) "A greater awareness and the popularity of procrastination as a phenomenon might be one explanation behind this growth, but the availability of immediate gratification and modern information technology (e.g., Internet, computers, and smartphones) could also be involved (Andersson, Cuijpers, Carlbring, Riper, & Hedman, in press)."
 
 ## 限制
 
@@ -50,3 +63,4 @@ updated: 2026-11-30
 - [[procrastination-as-trait|拖延是一種人格特質]]
 - [[steel-2007|Steel (2007)]]
 - [[rozental-et-al-2018|Rozental et al. (2018)]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]

@@ -21,9 +21,11 @@ updated: 2026-11-30
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)：拖延與短期情緒調節的優先性]]：理論文章
 - [[johansson-et-al-2023|Johansson et al. (2023)：拖延與之後健康結果的關聯]]：世代研究（追蹤研究）
 - [[rozental-et-al-2018|Rozental et al. (2018)：以心理治療改善拖延的系統性回顧與統合分析]]：統合分析（隨機對照試驗）
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)：理解與治療拖延的回顧]]：敘述性回顧
 
 ## 概念
 
+- [[biases-and-heuristics|決策偏誤與捷思]]
 - [[procrastination-definition|拖延的定義]]
 - [[procrastination-prevalence|拖延有多普遍]]
 - [[procrastination-as-trait|拖延是一種人格特質]]
@@ -46,6 +48,8 @@ updated: 2026-11-30
 
 ## 爭議
 
+- [[procrastination-performance-link|拖延和表現的關係：一致還是不一致]]
+- [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]
 - [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
 
 ## 迷思

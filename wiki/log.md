@@ -8,6 +8,32 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 五篇 ingest 完成後更新主題頁摘要；爭議頁使用範圍
+
+- 四個主題頁的白話摘要依五篇來源改寫，草稿經使用者確認：[[what-is-procrastination|拖延是什麼]]、[[why-we-procrastinate|為什麼會拖延]]、[[consequences-of-procrastination|拖延有什麼影響]]、[[improving-procrastination|可以怎麼改善]]
+- 「五篇來源都使用或轉述這個定義」逐篇查證；[[procrastination-definition|拖延的定義]] 補上 Rozental et al. (2018) 轉述定義的一行
+- [[improving-procrastination|可以怎麼改善]] 表格加一列「逐步接觸逃避的事、從最小的努力開始」；[[what-is-procrastination|拖延是什麼]]、[[consequences-of-procrastination|拖延有什麼影響]] 的主要來源補上 Rozental et al. (2018)；consequences 重複的 Sirois & Pychyl 刪掉一行
+- [[procrastination-prevalence|拖延有多普遍]]：年代趨勢分成 Steel (2007) 統合分析和 Rozental & Carlbring (2014) 轉述兩個小節並列
+- `docs/page-templates.md`：爭議頁只用在四大問題的核心衝突；細節衝突頁內並列，並列進來源頁的「和其他來源的說法差異」一節
+- 原因：使用者要求
+
+## 2026-11-30 ingest | Rozental & Carlbring (2014)
+
+- 來源：`2014-rozental-carlbring-understanding-treating.pdf`
+- 模式：自動（第 5 篇）
+- 新增：
+  - 來源：[[rozental-carlbring-2014|Rozental & Carlbring (2014)]]（`empirical: false`，全部標 ⚪）
+  - 概念：[[biases-and-heuristics|決策偏誤與捷思]]
+  - 爭議：[[procrastination-performance-link|拖延和表現的關係：一致還是不一致]]、[[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]（性質都是「本 wiki 的比較」）
+- 待辦處理（Rozental et al. 2018 引用 2014 的地方）：四處都保留 2018 的轉述，改寫成「Rozental et al. (2018) 的作者主張，並引用 Rozental & Carlbring (2014)」，並註明本 wiki 在 2014 原文中未找到逐項對應四個變項的寫法；另加 2014 原文的直接引用
+  - [[psychological-treatments|心理治療]]、[[temporal-motivation-theory|時間動機理論]]、[[rozental-et-al-2018|Rozental et al. (2018)]] 的「主要發現」和限制、[[improving-procrastination|可以怎麼改善]] 的證據強度提醒
+- 修改：
+  - 衝突（兩邊並列，理由只用原文）：[[procrastination-outcomes|拖延的影響]]、[[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]（表現「一致／不一致」，連到爭議頁）；[[psychological-treatments|心理治療]]、[[improving-procrastination|可以怎麼改善]]（隨機對照試驗數量，連到爭議頁）；[[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]（神經質相關的解釋：衝動性 vs 焦慮傾向，頁內並列）；[[procrastination-as-trait|拖延是一種人格特質]]（量表有沒有再測信度資料，頁內並列）；[[task-aversiveness|任務厭惡]]（同一個相關，形容詞不同）
+  - 支持或補充：[[procrastination-definition|拖延的定義]]、[[procrastination-prevalence|拖延有多普遍]]、[[myth-perfectionism|迷思：完美主義是拖延的元兇]]、[[intention-action-gap|意圖—行動落差]]、[[conscientiousness-and-self-control|盡責性與自我控制]]、[[procrastination-health-model|拖延—健康模型]]、[[stimulus-control|刺激控制]]、[[goal-setting-and-deadlines|設定目標與截止日]]、[[other-strategies|其他改善策略]]（新增「逐步接觸逃避的事、從最小的努力開始」一節）
+  - 主題頁：[[why-we-procrastinate|為什麼會拖延]]、[[consequences-of-procrastination|拖延有什麼影響]]、[[what-is-procrastination|拖延是什麼]]、[[improving-procrastination|可以怎麼改善]]
+  - `index.md`（加入 4 頁）、`glossary.md`（加入 16 個術語）
+- 原因：第 5 篇自動 ingest。本篇和 Rozental et al. (2018) 第一作者相同，兩篇說法分開引用，不合併。
+
 ## 2026-11-30 edit | 依 AI 審查修正 Rozental et al. (2018) 相關頁面，並更新規則
 
 - 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Rozental et al. (2018) 段落（12 個內容問題），由使用者決定處理方式

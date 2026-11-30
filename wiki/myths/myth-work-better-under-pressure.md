@@ -3,7 +3,7 @@ title: 迷思：我在壓力下表現比較好
 aliases: [迷思：我在壓力下表現比較好, 壓力下表現比較好, 尋求刺激, sensation seeking]
 type: myth
 tags: [影響, 學業]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
@@ -22,6 +22,8 @@ updated: 2026-11-30
 - 平均相關 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "The average correlation was −.19 (K = 41)."
 - 作者的詮釋：拖延通常有害、有時無害，但從來沒有幫助 ⚪[理論推論] (Steel, 2007, PDF p. 16) "As the credibility interval indicates, procrastination is usually harmful, sometimes harmless, but never helpful."
 - Rozental et al. (2018) 的作者轉述研究：拖延不一定和較差的表現有關，但在工作和學業中很少被認為有幫助，而且常帶來不必要的壓力 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) ［原始研究：Chun Chu & Choi 2005; Rice et al. 2012］ "In addition, even though procrastination does not always lead to lower performance (Chun Chu and Choi, 2005), it is rarely seen as a particularly helpful behavior in the context of work and education, resulting in more stress and tension than what is necessary (Rice et al., 2012)."
+
+- 不同的說法：Rozental & Carlbring (2014) 轉述同一個平均相關時，形容為「小而且不一致」，並把 Steel (2007) 的論點轉述成「幾乎從來不是有幫助的行為」；兩篇並列於 [[procrastination-performance-link|拖延和表現的關係]]。
 
 ### 很少人真的是為了刺激而拖延
 
@@ -56,3 +58,5 @@ updated: 2026-11-30
 - [[steel-2007|Steel (2007)]]
 - [[sirois-pychyl-2013|Sirois & Pychyl (2013)]]
 - [[rozental-et-al-2018|Rozental et al. (2018)]]
+- [[procrastination-performance-link|拖延和表現的關係]]
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]
