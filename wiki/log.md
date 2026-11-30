@@ -8,6 +8,13 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 setup | 新增 scripts/lint.py
+
+- 新增：`scripts/lint.py`（依 `docs/lint-spec.md` §1 實作所有腳本檢查）
+- 修改：`docs/lint-spec.md`（執行方式、PDF 抽取模式、#4 的判斷方式、數字檢查擴大到所有數字並要求完整比對、保留 AI 審查段落）
+- 第一次執行結果：4 個問題，都是尚未 ingest 的 raw/ 檔案（#10）
+- 原因：第 1 篇 ingest 完成、格式確定後，把臨時檢查腳本整理成正式工具
+
 ## 2026-11-30 ingest | Steel (2007)
 
 - 來源：`2007-steel-nature-of-procrastination.pdf`
