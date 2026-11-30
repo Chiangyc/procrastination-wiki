@@ -80,7 +80,7 @@ updated: 2026-11-30
 
 - 一些團體治療研究報告了正向結果 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) ［原始研究：van Essen et al. 2004; van Horebeek et al. 2004］ "Van Essen et al. (2004) and van Horebeek et al. (2004) used both behavioral and cognitive interventions intended to alleviate problems of procrastination among students and reported positive results for procrastination, test anxiety, and course grades."
 - 但作者指出，這些研究多半是準實驗設計，缺少隨機分派 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "The major disadvantages of these trials—and of research exploring treatment interventions for procrastination in general—are the use of quasi-experimental methods and the lack of randomization, which limits the generalizability of the results."
-- 作者寫道，當時只有一個隨機對照試驗，而且是兩位作者自己的研究 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) ［原始研究：Rozental & Carlbring 2013］ "In fact, there currently exists only one randomized controlled trial investigating treatment interventions for procrastination (Rozental & Carlbring, 2013)"
+- 作者寫道，當時只有一個隨機對照試驗，也就是兩位作者自己在 2013 年發表的試驗 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "In fact, there currently exists only one randomized controlled trial investigating treatment interventions for procrastination (Rozental & Carlbring, 2013)"
 - 作者的結論：當時沒有足夠證據支持 CBT ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 11) "Hence, there is currently insufficient evidence to support the notion that CBT is suitable for the treatment of procrastination."
 - 這和 Rozental et al. (2018) 納入的研究數量不同，兩邊並列於 [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]]。
 

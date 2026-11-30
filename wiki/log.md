@@ -8,6 +8,13 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 修正 topic-slides run 發現的兩處 wiki 違規
+
+- [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]] 說法 A、[[psychological-treatments|心理治療]] 的「2014 年時的證據」：「當時只有一個隨機對照試驗」是作者對當時文獻的陳述，說話者是「作者主張」；拿掉 `［原始研究：Rozental & Carlbring 2013］`，改用文字說明那個試驗是兩位作者自己在 2013 年發表的
+- [[goal-setting-and-deadlines|設定目標與截止日]]：效果範圍那一行改成「有些研究的效果從 −0.40 到 1.42」，符合 🟡 的措辭規則
+- `docs/citation-and-tags.md` §1.2b：`［原始研究］` 只用在轉述研究發現；作者陳述文獻現況時順帶提到的研究不算
+- 原因：topic-slides 第一次 run 的 G2 卡片檢查發現，卡片規則（有 `［原始研究］` 就是「轉述研究發現」）和 AI 審查的判斷衝突，根源是 wiki 的標註；使用者決定修 wiki（之後打 tag wiki-v1.2）
+
 ## 2026-11-30 edit | 為教學簡報補 glossary、改寫爭議頁的「性質」
 
 - [[glossary|術語對照表]]：新增相關、縱貫相關、實驗、效果量、相關係數，改寫統合分析的說明；都用初學者看得懂的話解釋

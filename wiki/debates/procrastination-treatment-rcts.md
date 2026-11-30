@@ -19,7 +19,7 @@ updated: 2026-11-30
 
 ## 說法 A：Rozental & Carlbring (2014)，發表於 2014 年
 
-- 作者寫道，當時只有一個探討拖延治療的隨機對照試驗 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) ［原始研究：Rozental & Carlbring 2013］ "In fact, there currently exists only one randomized controlled trial investigating treatment interventions for procrastination (Rozental & Carlbring, 2013), making it difficult to determine the efficacy of CBT for procrastination."
+- 作者寫道，當時只有一個探討拖延治療的隨機對照試驗，也就是兩位作者自己在 2013 年發表的試驗 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "In fact, there currently exists only one randomized controlled trial investigating treatment interventions for procrastination (Rozental & Carlbring, 2013), making it difficult to determine the efficacy of CBT for procrastination."
 - 作者的結論：當時沒有足夠的證據支持認知行為治療適合治療拖延 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 11) "Hence, there is currently insufficient evidence to support the notion that CBT is suitable for the treatment of procrastination."
 - 作者指出，當時的治療研究多半是準實驗設計，缺少隨機分派 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "The major disadvantages of these trials—and of research exploring treatment interventions for procrastination in general—are the use of quasi-experimental methods and the lack of randomization, which limits the generalizability of the results."
 
