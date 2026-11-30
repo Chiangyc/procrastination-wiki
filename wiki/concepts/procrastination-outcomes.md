@@ -16,7 +16,7 @@ updated: 2026-11-30
 - 拖延和學業表現呈「弱但一致的負相關」（作者原文用語） 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "Results, as summarized in Table 6, indicate a weak but consistently negative relationship between academic performance and procrastination."
 - 平均相關 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "The average correlation was −.19 (K = 41)."
 - 作者的詮釋：拖延通常有害、有時無害，但從來沒有幫助 ⚪[理論推論] (Steel, 2007, PDF p. 16) "As the credibility interval indicates, procrastination is usually harmful, sometimes harmless, but never helpful."
-- 不同的說法：Rozental & Carlbring (2014) 轉述同一個平均相關，形容為「小而且不一致」 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［原始研究：Steel 2007］ "However, although procrastination is highly stressful, the average correlation between procrastination and performance is generally quite small and inconsistent (r = −.19), revealing only weak associations with course grades (r = −.25), assignments (r = −.21), and the outcome on final exams (r = −.17) (Steel, 2007)."
+- 不同的說法：Rozental & Carlbring (2014) 形容同一個平均相關為「小而且不一致」（引用 Steel 在 2007 年發表的統合分析數字） ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) "However, although procrastination is highly stressful, the average correlation between procrastination and performance is generally quite small and inconsistent (r = −.19), revealing only weak associations with course grades (r = −.25), assignments (r = −.21), and the outcome on final exams (r = −.17) (Steel, 2007)."
   - 兩篇的用詞並列於 [[procrastination-performance-link|拖延和表現的關係]]。
 
 ## 健康與財務

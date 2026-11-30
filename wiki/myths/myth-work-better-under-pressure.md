@@ -40,7 +40,8 @@ updated: 2026-11-30
 
 ### 「壓力讓我表現更好」可能是事後的藉口
 
-- Sirois & Pychyl (2013) 認為，「壓力能提升表現」這種喚起觀點沒有根據，而且這種說法常常只是拖延後保住面子的藉口 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 19) ［原始研究：Simpson & Pychyl 2009; Steel 2010］ "Although some may argue that this type of stress may actually fuel their motivation to perform well on such tasks by enhancing their performance, recent research evidence suggests that this arousal-based perspective on procrastination is unfounded (Simpson & Pychyl, 2009; Steel, 2010), and that this type of reasoning is more often than not an ad hoc excuse to save face after procrastinating."
+- 作者轉述近年研究指出，「壓力能提升表現」這種喚起觀點沒有根據 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 19) ［原始研究：Simpson & Pychyl 2009; Steel 2010］ "Although some may argue that this type of stress may actually fuel their motivation to perform well on such tasks by enhancing their performance, recent research evidence suggests that this arousal-based perspective on procrastination is unfounded (Simpson & Pychyl, 2009; Steel, 2010), and that this type of reasoning is more often than not an ad hoc excuse to save face after procrastinating."
+- 作者進一步主張，這種說法往往只是拖延後為了保住面子的事後藉口 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 19) "and that this type of reasoning is more often than not an ad hoc excuse to save face after procrastinating."
 
 ### 理論上的另一種可能
 

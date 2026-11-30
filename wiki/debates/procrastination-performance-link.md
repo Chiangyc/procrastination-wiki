@@ -25,7 +25,7 @@ Rozental & Carlbring (2014) 轉述的是 Steel (2007) 的數字，但沒有討�
 
 ## 說法 B：Rozental & Carlbring (2014)
 
-- 作者轉述同一個平均相關，形容為「小而且不一致」 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［原始研究：Steel 2007］ "However, although procrastination is highly stressful, the average correlation between procrastination and performance is generally quite small and inconsistent (r = −.19), revealing only weak associations with course grades (r = −.25), assignments (r = −.21), and the outcome on final exams (r = −.17) (Steel, 2007)."
+- 作者形容同一個平均相關為「小而且不一致」（引用 Steel 在 2007 年發表的統合分析數字） ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) "However, although procrastination is highly stressful, the average correlation between procrastination and performance is generally quite small and inconsistent (r = −.19), revealing only weak associations with course grades (r = −.25), assignments (r = −.21), and the outcome on final exams (r = −.17) (Steel, 2007)."
 - 作者轉述 Steel (2007) 的論點，寫成「拖延不一定總是有害，雖然似乎有輕微的負面影響，而且幾乎從來不是有幫助的行為」 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［轉述：Steel 2007］ "Steel (2007) therefore suggests that deferring a commitment does not always have to be harmful, even though it seems to have a slight negative impact and is almost never a particularly helpful behavior."
 
 - 本文摘要的寫法：拖延對表現有負面影響 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 1) "Procrastination has a negative impact on performance and is associated with poorer mental health."

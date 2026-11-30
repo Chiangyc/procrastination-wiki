@@ -8,6 +8,13 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 修正 topic-slides Run 2 發現的兩處說話者標記衝突
+
+- [[procrastination-performance-link|拖延和表現的關係]] 說法 B、[[procrastination-outcomes|拖延的影響：表現、健康與情緒]]：Rozental & Carlbring (2014) 對 Steel (2007) 平均相關的形容（「小而且不一致」）屬於作者自己的形容／詮釋，不是新的研究發現；拿掉 `［原始研究：Steel 2007］`，改寫為「作者形容同一個平均相關為『小而且不一致』（引用 Steel 在 2007 年發表的統合分析數字）」
+- [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]：「喚起觀點沒有根據」與「是保住面子的事後藉口」拆成兩行，分別標記轉述研究發現（`［原始研究：Simpson & Pychyl 2009; Steel 2010］`）與作者主張
+- `docs/citation-and-tags.md` §1.2b：補充對已引用文獻數字給出自己的形容／詮釋不用 `［原始研究］`，以及同一句話兼含轉述與作者詮釋時應拆行
+- 原因：topic-slides Run 2 的 G2 AI 審查指出 `deb2B` 說話者衝突（卡片規則強制為「轉述研究發現」，但內容是作者形容），同時預檢發現 `aff-arousal` 有同類問題；使用者同意修 wiki（之後打 tag `wiki-v1.3`）
+
 ## 2026-11-30 edit | 修正 topic-slides run 發現的兩處 wiki 違規
 
 - [[procrastination-treatment-rcts|拖延治療有多少隨機對照試驗]] 說法 A、[[psychological-treatments|心理治療]] 的「2014 年時的證據」：「當時只有一個隨機對照試驗」是作者對當時文獻的陳述，說話者是「作者主張」；拿掉 `［原始研究：Rozental & Carlbring 2013］`，改用文字說明那個試驗是兩位作者自己在 2013 年發表的
