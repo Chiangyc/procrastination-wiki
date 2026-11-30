@@ -9,7 +9,7 @@ updated: 2026-11-30
 
 # 拖延和表現的關係：一致還是不一致
 
-> **白話摘要**：同一個統合分析的數字（拖延和表現的平均相關），Steel (2007) 形容成「弱但一致」，Rozental 和 Carlbring (2014) 轉述時則形容成「小而且不一致」。兩篇對「拖延有沒有幫助」的寫法也不同。本頁把兩邊的原文並列，不判斷誰對。
+> **白話摘要**：同一個統合分析的數字（拖延和表現的平均相關），Steel (2007) 形容成「弱但一致」，Rozental 和 Carlbring (2014) 轉述時則形容成「小而且不一致」；這篇回顧在摘要和正文對拖延和表現的關係，也有兩種不同的寫法。兩篇對「拖延有沒有幫助」的寫法也不同。本頁把兩邊的原文並列，不判斷誰對。
 
 ## 爭議是什麼
 
@@ -26,6 +26,9 @@ updated: 2026-11-30
 - 作者轉述同一個平均相關，形容為「小而且不一致」 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［原始研究：Steel 2007］ "However, although procrastination is highly stressful, the average correlation between procrastination and performance is generally quite small and inconsistent (r = −.19), revealing only weak associations with course grades (r = −.25), assignments (r = −.21), and the outcome on final exams (r = −.17) (Steel, 2007)."
 - 作者轉述 Steel (2007) 的論點，寫成「拖延不一定總是有害，雖然似乎有輕微的負面影響，而且幾乎從來不是有幫助的行為」 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［轉述：Steel 2007］ "Steel (2007) therefore suggests that deferring a commitment does not always have to be harmful, even though it seems to have a slight negative impact and is almost never a particularly helpful behavior."
 
+- 本文摘要的寫法：拖延對表現有負面影響 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 1) "Procrastination has a negative impact on performance and is associated with poorer mental health."
+- 本文正文的寫法：拖延不一定和較差的表現有關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) "but procrastination might not necessarily be related to lower performance."
+
 ## 補充：Rozental et al. (2018)
 
 - 第一作者相同的另一篇文章轉述其他研究：拖延不一定和較差的表現有關，但很少被認為有幫助 ⚪[理論推論] (Rozental et al., 2018, PDF p. 2) ［原始研究：Chun Chu & Choi 2005; Rice et al. 2012］ "In addition, even though procrastination does not always lead to lower performance (Chun Chu and Choi, 2005), it is rarely seen as a particularly helpful behavior in the context of work and education, resulting in more stress and tension than what is necessary (Rice et al., 2012)."
@@ -40,6 +43,7 @@ Steel (2007) 的說法標 🟢，Rozental & Carlbring (2014) 的說法標 ⚪。
 - **差異**：
   - Steel (2007) 用「一致」（consistently）形容這個負相關；Rozental & Carlbring (2014) 用「不一致」（inconsistent）。
   - Steel (2007) 原文寫「從來沒有幫助」（never helpful）；Rozental & Carlbring (2014) 轉述為「幾乎從來不是有幫助的行為」（almost never a particularly helpful behavior）。
+  - Rozental & Carlbring (2014) 本身在摘要寫「對表現有負面影響」，在正文寫「不一定和較差的表現有關」。
 - 本 wiki 在兩篇原文中，未找到對這些用詞差異的說明。本頁不判斷哪一方正確。
 
 ## 相關頁面

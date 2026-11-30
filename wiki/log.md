@@ -8,6 +8,28 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 依 AI 審查修正 Rozental & Carlbring (2014) 相關頁面、主題頁和爭議頁，並新增 lint #17
+
+- 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」Rozental & Carlbring (2014) 段落（14 個內容問題），由使用者決定處理方式
+- 說話者：
+  - [[psychological-treatments|心理治療]]、[[improving-procrastination|可以怎麼改善]]：CBT 技巧逐項對應四個變項，改成「Rozental et al. (2018) 主張…，並引用 Rozental & Carlbring (2014)」，拿掉 `［轉述］`，引用鍵用 Rozental et al., 2018
+  - [[temporal-motivation-theory|時間動機理論]]、[[rozental-carlbring-2014|Rozental & Carlbring (2014)]]：「時間動機理論可以整合地解釋拖延」改成轉述 Steel & König (2006)，附 p. 10 原句；個案概念化那行拆成作者主張和轉述兩行；每個人受各變項影響不同改成轉述 Steel (2012)
+  - [[goal-setting-and-deadlines|設定目標與截止日]]：子目標改成轉述 Steel & König (2006)
+  - [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]：Hettema 等人 (2006) 改成「引用來描述神經質」，不再寫成轉述另一項研究
+- [[procrastination-as-trait|拖延是一種人格特質]]：刪掉和 Johansson PPS 的對比，只保留和 Steel 長期再測的衝突
+- [[rozental-carlbring-2014|Rozental & Carlbring (2014)]]：「說法差異」並列成就需求和財務狀況兩邊的數字（本文轉述的 vs Steel 原文），frontmatter 補上 Steel (2007) 的檔名
+- 爭議頁：[[procrastination-performance-link|拖延和表現的關係]] 補上 2014 本身摘要和正文兩種寫法；[[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]] 在「焦慮扮演什麼角色」補上說法 C（Rozental & Carlbring 對神經質的解釋），frontmatter 補上檔名。不建新爭議頁（使用者決定）
+- 主題頁：4 個主題頁的「相關爭議和迷思」都列出頁內並列的衝突並附連結；[[what-is-procrastination|拖延是什麼]] 摘要改寫再測信度那句；[[why-we-procrastinate|為什麼會拖延]] 摘要改成「轉述的論點」；[[improving-procrastination|可以怎麼改善]] 摘要和表格把「從最小的努力開始」標成通俗說法
+- [[other-strategies|其他改善策略]]：「從最小的努力開始」改標 🔴[通俗說法]；摘要補上 Rozental & Carlbring 的內容
+- [[biases-and-heuristics|決策偏誤與捷思]]：摘要改成「轉述的論點」；和其他頁面的關係標明是「本 wiki 的整理」
+- [[psychological-treatments|心理治療]]：「只有一個隨機對照試驗」拆成兩行，補 p. 10 原句，註明是兩位作者自己的研究
+- 規則更新：
+  - `docs/lint-spec.md` #17 和 `scripts/lint.py`：同一行同時有「作者主張」和 `［轉述：` 時報錯。以埋錯誤的方式測試：兩個該抓的都抓到，三個不該抓的（作者轉述＋［轉述］、作者主張但沒有［轉述］、作者主張＋［原始研究］）和 meta 頁都沒有誤報
+  - `docs/ingest.md` §5：修改正文時，要列出哪些主題頁摘要引用了這段內容，一併檢查
+- 偏離使用者指定文字的地方：what-is-procrastination 摘要用「長期再測研究」代替使用者指定的「十年再測研究」，因為「十年」會被 lint #4 的中文數字規則要求附出處
+- lint #17 在現有頁面找到 1 行新問題（[[temporal-motivation-theory|時間動機理論]] 第 51 行），經使用者確認後照 #1 的決定修正：改成「Rozental et al. (2018) 主張…，並引用 Rozental & Carlbring (2014)」，拿掉 `［轉述］`
+- 「十年」改用「長期」經使用者同意
+
 ## 2026-11-30 edit | 五篇 ingest 完成後更新主題頁摘要；爭議頁使用範圍
 
 - 四個主題頁的白話摘要依五篇來源改寫，草稿經使用者確認：[[what-is-procrastination|拖延是什麼]]、[[why-we-procrastinate|為什麼會拖延]]、[[consequences-of-procrastination|拖延有什麼影響]]、[[improving-procrastination|可以怎麼改善]]

@@ -9,7 +9,7 @@ updated: 2026-11-30
 
 # 其他改善策略
 
-> **白話摘要**：Steel 根據時間動機理論，還提出了幾種可能減少拖延的方向：把事情變成習慣、累積成功經驗來提升信心、讓任務本身變得比較有吸引力。這些都是理論推論，Steel (2007) 沒有提供直接的研究證據或效果量。另外收錄兩個來自 Sirois 和 Pychyl (2013) 的方向：減少對過去拖延的負面情緒（理論推論），以及結構化拖延（通俗說法，沒有研究證據）。
+> **白話摘要**：Steel 根據時間動機理論，還提出了幾種可能減少拖延的方向：把事情變成習慣、累積成功經驗來提升信心、讓任務本身變得比較有吸引力。這些都是理論推論，Steel (2007) 沒有提供直接的研究證據或效果量。另外收錄兩個來自 Sirois 和 Pychyl (2013) 的方向：減少對過去拖延的負面情緒（理論推論），以及結構化拖延（通俗說法，沒有研究證據）。一篇敘述性回顧（Rozental 和 Carlbring, 2014）也轉述了建立例行程序、和同學一起讀書、逐步接觸逃避的事等建議（理論推論，沒有效果量）；其中「從最小的努力開始」轉述自一本書，是沒有研究證據的通俗說法。
 
 本頁合併了資料較少的策略。每個策略各自標出證據強度。
 
@@ -45,10 +45,10 @@ updated: 2026-11-30
 - 作者認為改變對誘惑的注意力是很有潛力的方法，但相關研究主要來自兒童延宕滿足的研究 ⚪[理論推論] (Steel, 2007, PDF p. 20) "Particularly promising as a method of motivational control is altering one’s attention toward a temptation."
 ## 逐步接觸逃避的事、從最小的努力開始
 
-證據強度：⚪ 理論推論（來源是敘述性回顧，沒有效果量）
+證據強度：⚪ 理論推論（來源是敘述性回顧，沒有效果量）；「從最小的努力開始」是 🔴 通俗說法，沒有研究證據
 
 - Rozental & Carlbring (2014) 轉述 Brown (1991) 的論點：拖延和逃避有關，逐步接觸被逃避的活動，應該有助於減少讓人拖延的感受 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Brown 1991］ "Second, because procrastination is associated with avoidance behavior, gradually exposing the individual to the avoided activity should be beneficial in reducing the feelings that lead to deferring tasks and assignments (Brown, 1991)."
-- 作者轉述的做法：先訂下願意付出的最小努力，例如先做十五分鐘再決定要不要繼續 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Burka & Yuen 2008］ "Prescribing the minimal amount of effort the individual is willing to exert could be implemented as a means of overcoming the feelings that cause procrastination (Burka & Yuen, 2008)—for instance, working for fifteen minutes before evaluating whether to continue."
+- 作者轉述一本書的建議：先訂下願意付出的最小努力，例如先做十五分鐘再決定要不要繼續；原文沒有引用支持它的研究 🔴[通俗說法] (Rozental & Carlbring, 2014, PDF p. 8) ［轉述：Burka & Yuen 2008］ "Prescribing the minimal amount of effort the individual is willing to exert could be implemented as a means of overcoming the feelings that cause procrastination (Burka & Yuen, 2008)—for instance, working for fifteen minutes before evaluating whether to continue."
 
 ## 減少對過去拖延的負面情緒
 

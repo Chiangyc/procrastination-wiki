@@ -3,13 +3,13 @@ title: 時間動機說與情緒調節說的比較
 aliases: [時間動機說與情緒調節說的比較, 時間動機說 vs 情緒調節說, TMT vs 情緒調節, TMT vs mood regulation]
 type: debate
 tags: [為什麼拖延, 理論]
-sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf]
+sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
 updated: 2026-11-30
 ---
 
 # 時間動機說與情緒調節說的比較
 
-> **白話摘要**：對於拖延為什麼會發生，時間動機理論強調任務的期望、價值和延遲，情緒調節觀點則強調人想讓自己當下好過一點。兩篇文章關注的焦慮層面不同，對情緒證據有多明確的看法也不同。這是本 wiki 整理出的比較，兩篇作者之間沒有直接爭論。本頁把兩邊的說法並列，不判斷誰對。
+> **白話摘要**：對於拖延為什麼會發生，時間動機理論強調任務的期望、價值和延遲，情緒調節觀點則強調人想讓自己當下好過一點。兩篇文章關注的焦慮層面不同，對情緒證據有多明確的看法也不同；「焦慮扮演什麼角色」一節另外並列一篇回顧對神經質的不同解釋。這是本 wiki 整理出的比較，兩篇作者之間沒有直接爭論。本頁把兩邊的說法並列，不判斷誰對。
 
 ## 爭議是什麼
 
@@ -46,10 +46,16 @@ Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延�
 - 作者提醒，任務帶來的負面情緒可能不是唯一動機 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) "suggesting that just feeling bad about a task may not be the only motivation to avoid it through procrastination."
 - 作者轉述一項當時未發表的研究：拖延者比較容易被有趣的社交誘惑吸引，這可以用失去做事的樂趣來解釋，而不是挫折感增加（未發表，簡報不使用） ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 15) ［原始研究：Sirois Guigere & Eren in revision，引用時未發表］ "loss of task enjoyment rather than increased task frustration explained why procrastinators were more susceptible to positive social temptations."
 
+### 說法 C：Rozental & Carlbring (2014)
+
+- 作者轉述神經質的相關，形容為「小」的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［原始研究：Steel 2007］ "but a small correlation with neuroticism (r = .24)"
+- 作者寫道（引用 Hettema 等人 2006 描述神經質），神經質包含焦慮、憂鬱、擔心的傾向，這可能可以解釋它和拖延的相關；這和 Steel (2007) 說的「主要來自衝動性」不同 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) "Neuroticism involves the tendency to experience feelings of anxiety and depression, as well as to be more self-conscious and worrisome, which could explain the relation with procrastination (Hettema, Neale, Myers, Prescott, & Kendler 2006)."
+- 本 wiki 在 Rozental & Carlbring (2014) 原文中，未找到對 Steel (2007)「主要來自衝動性」這個結論的討論。
+
 ### 兩邊關注的層面
 
 - Steel 統合分析的「神經質」是人格特質，指一個人平常就容易焦慮；Sirois & Pychyl 轉述的論點談的是面對某個任務時產生的焦慮和擔心，而且作者也提醒負面情緒可能不是唯一動機。
-- 兩篇文章關注的焦慮層面不同。本頁只陳述這個差異，不判斷哪一方對。
+- 兩篇文章關注的焦慮層面不同；Rozental & Carlbring (2014) 對神經質相關的解釋，也和 Steel (2007) 不同。本頁只陳述這些差異，不判斷哪一方對。
 
 ## 3. 情緒的證據有多明確
 
@@ -68,7 +74,7 @@ Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延�
 
 ## 證據標記的差異
 
-本頁 Steel (2007) 的部分說法標 🟢，Sirois & Pychyl (2013) 的說法則全部標 ⚪。這個差異來自**來源類型**：Steel (2007) 是統合分析，Sirois & Pychyl (2013) 是理論文章（`empirical: false`），依本 wiki 的規則只能標 ⚪。**標記的差異不代表哪一方的觀點證據比較強。**
+本頁 Steel (2007) 的部分說法標 🟢，Sirois & Pychyl (2013) 和 Rozental & Carlbring (2014) 的說法則全部標 ⚪（兩篇都是 `empirical: false`）。這個差異來自**來源類型**：Steel (2007) 是統合分析，Sirois & Pychyl (2013) 是理論文章（`empirical: false`），依本 wiki 的規則只能標 ⚪。**標記的差異不代表哪一方的觀點證據比較強。**
 
 ## 共同點和差異
 

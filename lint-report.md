@@ -1,4 +1,4 @@
-# Lint 報告：2026-11-30 19:59
+# Lint 報告：2026-11-30 20:09
 
 ## 摘要
 - 🧮 腳本檢查：0 個問題（格式類 0、內容類 0）
@@ -8,7 +8,47 @@
 
 ## 🧑‍⚖️ AI 審查
 
+### Rozental & Carlbring (2014)，加上 4 個主題頁和 3 個爭議頁
+
+審查日期：2026-11-30
+**範圍的判斷**：指令開頭寫「對照 Rozental et al. (2018) 的 PDF」，但後面寫「除了引用 Rozental & Carlbring (2014) 的頁面」，而且最新一次 ingest（commit e3dab39）是 Rozental & Carlbring (2014)，Rozental et al. (2018) 上一輪已經審查並修正過。所以本次以 `raw/2014-rozental-carlbring-understanding-treating.pdf` 為主，審查所有以 `(Rozental & Carlbring, 2014` 引用的頁面（19 頁，共 49 行引用）；這次 ingest 改到、和 Rozental et al. (2018) 有關的行也一併檢查。另外完整審查 4 個主題頁和 3 個爭議頁，對照各自的 raw/ 原文。
+結果：14 個問題，全部屬於「內容」類，**怎麼修由使用者決定**。依嚴重程度排序：A 說話者 → B 過度推論或遺漏衝突 → C 白話摘要 → F 小問題。
+
+| # | 檢查項目 | 類別 | 位置 | 問題 | 原文依據 | 建議修法 |
+|---|---|---|---|---|---|---|
+| 1 | A 說話者（上一輪修正被改回） | 內容 | wiki/strategies/psychological-treatments.md:46；wiki/topics/improving-procrastination.md:32 | 上一輪已改成「Rozental et al. (2018) 引用 Rozental & Carlbring (2014) 的論點」，這次 ingest 又改成「Rozental et al. (2018) 的作者主張，並引用 Rozental & Carlbring (2014)」，同時標 `［轉述：…］`，再次違反 §1.2c（「作者主張」只能用在作者自己的論點） | Rozental et al., 2018, PDF p. 11 "…as well as stimulus control and implementation intentions (sensitivity to delay; Rozental and Carlbring, 2014)." | 改回「Rozental et al. (2018) 引用 Rozental & Carlbring (2014) 的論點：…」 |
+| 2 | A 說話者 | 內容 | wiki/concepts/temporal-motivation-theory.md:53；wiki/sources/rozental-carlbring-2014.md:35 | 「作者主張，時間動機理論可以整合地解釋拖延」：原文正文寫明這是 Steel & König (2006) 提出的，摘要用的是被動語態 | PDF p. 10 "TMT is proposed by Steel and König (2006) as an integrated account of motivation" | 改成「作者轉述 Steel & König (2006) 的論點：…」，加 `［轉述：Steel & König 2006］` |
+| 3 | A 說話者 | 內容 | wiki/concepts/temporal-motivation-theory.md:54、57；wiki/strategies/goal-setting-and-deadlines.md:36 | 三行都寫「作者主張」，卻同時標 `［轉述：…］`。第 57 行（每個人受各變項影響的程度不同）和 goal-setting 第 36 行（長期目標要拆成子目標）的原句，都以引用 Steel (2012)、Steel & König (2006) 作結，是轉述 | PDF p. 5 "individuals are likely to determine the utility or benefit of a commitment differently depending on the influence of each variable (Steel, 2012)." ；PDF p. 8 "Furthermore, goal setting should always be accompanied by dividing long-term goals into subgoals since this helps the individual with issues related to time management (Steel & König, 2006)" | 第 57 行和 goal-setting 第 36 行改成「作者轉述 X 的論點」。第 54 行「應先做個案概念化」是作者自己的結論，但「拖延可能由不同變項造成」引用 Steel (2007) 和 van Eerde (2003)，建議拆成兩行：作者主張一行、轉述一行 |
+| 4 | A 說話者（不確定） | 內容 | wiki/myths/myth-anxious-personality.md:32 | 寫成「這兩位作者轉述另一項研究，用焦慮…來解釋這個相關」，並標 `［轉述：Hettema et al. 2006］`。但 Hettema et al. (2006) 從原文看是用來描述神經質的內容，「could explain」比較像作者自己的推測；原文沒有說 Hettema 研究了拖延 | PDF p. 3 "Neuroticism involves the tendency to experience feelings of anxiety and depression, as well as to be more self-conscious and worrisome, which could explain the relation with procrastination (Hettema, Neale, Myers, Prescott, & Kendler 2006)." | 改成「作者寫道（引用 Hettema 等人 2006 描述神經質），神經質包含焦慮、憂鬱、擔心的傾向，這可能可以解釋它和拖延的相關」，不要寫成「轉述另一項研究」 |
+| 5 | B 過度推論 | 內容 | wiki/concepts/procrastination-as-trait.md:26 | 用 Johansson et al. (2023) 的純粹拖延量表（PPS）再測結果，和 Rozental & Carlbring (2014) 的「這些量表都沒有評估過再測信度」並列，好像兩者矛盾。但原文的「這些量表」**不包括 PPS**：PPS 是在那句之後才另外介紹的新量表。真正互相矛盾的只有 Steel (2007) 轉述的成人拖延量表 10 年再測 | PDF p. 10 "Hence, Steel (2010) reviewed the psychometric properties of all of the available self-report measures of procrastination using factor analysis, suggesting a new outcome measure" | 刪掉 Johansson 那半句，或改成「Johansson et al. (2023) 報告的是另一個量表（PPS）的再測相關，PPS 不在 Rozental & Carlbring 列出的量表裡」 |
+| 6 | B 遺漏差異 | 內容 | wiki/sources/rozental-carlbring-2014.md:41–48 | 「和其他來源的說法差異」只列了用詞差異，漏了兩個**數字的轉述錯誤**：(a) 本文把 r = −.35 說成「特別是成就需求」，但 Steel (2007) 的 −.35 是成就需求加內在動機合併，單看成就需求是 −.44；(b) 本文把財務狀況 r = −.42 寫成 Steel (2007) 的結果，但 Steel (2007) 寫明這是 Elliot 的單一研究 | PDF p. 4 "the need for achievement in particular—is, for instance, moderately correlated with procrastination (r = −.35)" ；PDF p. 7 "In terms of financial well-being, the relation with procrastination is moderate (r = −.42) (Steel, 2007)" ；對照 Steel, 2007, PDF p. 15 "Results dealing specifically with need for achievement suggest an even higher correlation of −.44 (K = 17)." 和 PDF p. 16 "Elliot found an even stronger negative relationship (−.42) between procrastination and financial well being." | 在差異清單補這兩項，並註明 wiki 不使用本文轉述的這兩個數字 |
+| 7 | B 只列一面 | 內容 | wiki/debates/procrastination-performance-link.md:24–27、39–42 | 說法 B 只列了「小而且不一致」，漏了 Rozental & Carlbring (2014) 自己文中兩種不同的寫法：摘要寫拖延對表現有負面影響，正文寫拖延不一定和較差的表現有關。依新規則，列出某類說法時要列全部 | PDF p. 1 "Procrastination has a negative impact on performance and is associated with poorer mental health." ；PDF p. 7 "but procrastination might not necessarily be related to lower performance." | 在說法 B 補這兩行 ⚪，並在「差異」寫明本文摘要和正文的寫法不同 |
+| 8 | B 遺漏衝突 | 內容 | wiki/debates/tmt-vs-mood-regulation.md:35–52 | 第 2 點「焦慮扮演什麼角色」只有 Steel 和 Sirois & Pychyl 兩方；這次 ingest 進來的 Rozental & Carlbring (2014) 對神經質提出不同的解釋（焦慮、擔心的傾向，而不是 Steel 說的衝動性），只並列在迷思頁，沒有加進爭議頁 | PDF p. 3（同 #4 的原句） | 在第 2 點補「說法 C：Rozental & Carlbring (2014)」，並在「兩邊關注的層面」說明；或另建爭議頁（見 #9） |
+| 9 | B 遺漏爭議頁 | 內容 | wiki/myths/myth-anxious-personality.md:31–33；wiki/concepts/procrastination-as-trait.md:22–26；wiki/topics/what-is-procrastination.md:33 | 兩個衝突只在概念頁、迷思頁並列，沒有爭議頁（AGENTS.md §10：衝突要更新爭議頁）：(a) 神經質和拖延的相關怎麼解釋（Steel：衝動性；Rozental & Carlbring：焦慮傾向）；(b) 成人拖延量表有沒有再測資料（Steel 轉述 10 年再測；Rozental & Carlbring：沒有評估過）。主題頁 what-is-procrastination 的「相關爭議」也還寫「目前尚無」 | PDF p. 10 "However, although examined in terms of their internal consistency, none of these self-report measures have been evaluated with regard to their test-retest reliability." ；對照 Steel, 2007, PDF p. 3 "In addition, Elliot (2002) managed to obtain long-term test–retest data for 281 participants who took the Adult Inventory of Procrastination." | 由使用者決定：為 (a)(b) 各建爭議頁（性質都是「本 wiki 的比較」），或併入 #8；what-is 主題頁補上連結 |
+| 10 | C 白話摘要 | 內容 | wiki/topics/what-is-procrastination.md:12 | 「一篇回顧指出常用量表的再測信度還沒有被**充分**評估」比原文弱（原文是「都沒有評估過」），而且沒有提到這和 Steel (2007) 轉述的 10 年再測互相矛盾；讀者會以為 Steel 的穩定性結論被推翻了 | PDF p. 10（同 #9 的原句） | 改成「一篇回顧寫道常用量表都沒有評估過再測信度，但 Steel 轉述了其中一個量表的長期再測資料，兩者並列於…」 |
+| 11 | C 說話者（摘要） | 內容 | wiki/topics/why-we-procrastinate.md:12；wiki/concepts/biases-and-heuristics.md:12 | 主題頁寫「一篇回顧也認為，…決策偏誤可能和拖延有關」，概念頁摘要寫「作者特別點出計畫謬誤和未來折扣」。但正文（biases-and-heuristics.md:22）寫明這是作者轉述 Steel & König (2006) 的論點，摘要沒有寫 | PDF p. 6 "In particular, planning fallacy and future discounting are assumed to be related to procrastination" | 改成「一篇回顧轉述的論點認為…」 |
+| 12 | C 摘要過度推論 | 內容 | wiki/topics/improving-procrastination.md:12 | 「從最小的努力開始…主要是理論推論，有一些研究支持」：「從最小的努力開始」在原文只轉述一本自助書（Burka & Yuen, 2008）的建議，沒有引用任何研究 | PDF p. 8 "Prescribing the minimal amount of effort the individual is willing to exert could be implemented as a means of overcoming the feelings that cause procrastination (Burka & Yuen, 2008)" | 把「從最小的努力開始」移出「有一些研究支持」那句，改成「一篇回顧轉述的建議，沒有研究證據」 |
+| 13 | C 摘要不完整 | 內容 | wiki/strategies/other-strategies.md:12 | 這次 ingest 加了 Rozental & Carlbring (2014) 的內容（例行程序、融合、逐步接觸、從最小的努力開始），但摘要還是只寫 Steel 和 Sirois & Pychyl 的方向 | — | 摘要補一句「一篇敘述性回顧也轉述了逐步接觸逃避的事、從最小的努力開始等建議（理論推論，沒有效果量）」 |
+| 14 | F 小問題 | 內容 | wiki/strategies/psychological-treatments.md:83；wiki/concepts/biases-and-heuristics.md:26 | (a) 「當時只有一個隨機對照試驗，因此沒有足夠證據」附的 p. 11 原句只支持後半句，前半句在 p. 10；而且那一個試驗是兩位作者自己的研究（爭議頁有標，策略頁沒有）。(b) 「看輕未來的獎勵和時間動機理論、現在與未來的自己相近」是 wiki 自己的整理，沒有標明 | PDF p. 10 "In fact, there currently exists only one randomized controlled trial investigating treatment interventions for procrastination (Rozental & Carlbring, 2013)" | (a) 拆成兩行，前半句附 p. 10 原句並標 `［原始研究：Rozental & Carlbring 2013］`；(b) 改成「本 wiki 的整理：…」 |
+
+**主題頁和爭議頁的整體檢查**
+
+- **摘要和正文一致**：大致一致；不一致的地方見 #10–#13。
+- **沒有偏向某一篇**：主題頁對各來源的描述大致平衡，都寫了「大多是相關研究」。爭議頁都寫明性質是「本 wiki 的比較」，標記差異的說明也正確。偏向的風險在 #7（只列 Rozental & Carlbring 的一種寫法）和 #10（只寫回顧的質疑，沒寫對立的資料）。
+- **已並列的衝突是否都有爭議頁**：沒有，見 #8、#9。
+- **未發表研究或單一研究說成定論**：沒有發現。主題頁提到的未發表研究（失去做事的樂趣）有標「未發表」，追蹤研究寫「一項」，心理治療寫明「頂多是暫定的」。
+- **策略頁寫成保證有效**：沒有發現。三個策略頁都寫了「不能保證有效」，Rozental & Carlbring 的建議都標 ⚪ 並寫「應該」「可能」。
+
+**沒有發現問題的項目**
+
+- 證據標記：Rozental & Carlbring (2014) 的 49 行引用全部標 ⚪，沒有研究設計標記，符合 `empirical: false`。
+- 轉述的研究：Steel (2010)、Steel (2012) 都寫明不在 raw/ 裡；Rozental & Carlbring 用因果語氣寫的健康結果（contributing to、leading to），wiki 都改寫成「有關」。
+- 兩篇 Rozental 的文章分開引用，沒有合併；作者重疊也寫在來源頁。
+- 抽查的原句和頁碼都和 PDF 一致。
+
 ### Rozental et al. (2018)
+
+已依本段報告修正，見 `wiki/log.md` 和 commit 731cc77。
 
 審查日期：2026-11-30
 範圍：`wiki/` 中所有以 `(Rozental et al., 2018` 引用的頁面（8 頁，共 49 行引用），加上連到這些頁面的 4 個主題頁。對照 `raw/2018-rozental-et-al-treatment-meta-analysis.pdf`（`pdftotext` 逐頁抽取）。另外特別檢查兩件事：轉述的研究有沒有被當成 raw/ 裡的來源，以及策略頁有沒有誇大效果。

@@ -23,7 +23,7 @@ updated: 2026-11-30
 
 - Rozental & Carlbring (2014) 的作者列出幾種常用的拖延量表，其中包括成人拖延量表（Adult Inventory of Procrastination） ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "Several outcome measures have been proposed and are often implemented when investigating the prevalence of procrastination among students and the adult population, most notably the General Procrastination Scale (Lay, 1986), the Adult Inventory of Procrastination (Steel, 2010), the Decisional Procrastination Questionnaire (Steel, 2010), the Procrastination Assessment Scale-Students (Solomon & Rothblum, 1984), and the Procrastination Scale (Tuckman, 1991)."
 - 作者寫道，這些量表都沒有評估過再測信度 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 10) "However, although examined in terms of their internal consistency, none of these self-report measures have been evaluated with regard to their test-retest reliability."
-- 和上方並列：Steel (2007) 轉述的長期再測研究，用的就是成人拖延量表（見上方 Elliot 2002 那兩行）；Johansson et al. (2023) 也報告了純粹拖延量表的再測相關。
+- 和上方並列：Steel (2007) 轉述的長期再測研究，用的就是成人拖延量表（見上方 Elliot 2002 那兩行）。兩種說法並列，本頁不判斷誰對。
 - 本 wiki 在 Rozental & Carlbring (2014) 原文中，未找到對這些再測資料的討論。本頁只並列，不判斷誰對。
 
 ## 和盡責性的關係

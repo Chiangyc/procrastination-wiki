@@ -33,8 +33,8 @@ updated: 2026-11-30
 ## 相關爭議和迷思
 
 - [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]
-- [[procrastination-performance-link|拖延和表現的關係]]
-- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
+- [[procrastination-performance-link|拖延和表現的關係]]：Steel (2007) 形容拖延和表現的負相關「弱但一致」，Rozental & Carlbring (2014) 形容為「小而且不一致」；這篇回顧的摘要和正文也有兩種寫法。同一組說法也並列在 [[procrastination-outcomes|拖延的影響：表現、健康與情緒]] 和 [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]。
+- [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]：情緒的證據有多明確，Steel (2007) 和 Sirois & Pychyl (2013) 的看法不同。
 
 ## 主要來源
 
