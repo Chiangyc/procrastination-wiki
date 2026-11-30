@@ -4,7 +4,7 @@ aliases: [迷思：完美主義是拖延的元兇, 完美主義, perfectionism]
 type: myth
 tags: [為什麼拖延]
 sources: [2007-steel-nature-of-procrastination.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 迷思：完美主義是拖延的元兇
@@ -22,8 +22,8 @@ updated: 2026-11-30
 - 一項調查中，只有 7% 的人表示完美主義是自己拖延的原因 🟡[單一研究] (描述) (Steel, 2007, PDF p. 12) ［原始研究：Haycock 1993］ "According to Haycock (1993), only 7% of people surveyed reported perfectionism as contributing to their procrastination."
 - 兩項研究發現，完美主義者的拖延分數通常和非完美主義者相同或更低，例外是正在接受臨床諮商的完美主義者 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 12) ［原始研究：Enns & Cox 2002; Slaney et al. 2002］ "As found by Enns and Cox (2002) and Slaney, Rice, and Ashby (2002), perfectionists generally scored the same or lower than nonperfectionists on procrastination, the exception being perfectionists who were also seeking clinical counseling."
 - 作者的詮釋：拖延者反而比較不可能是完美主義者。這是作者的詮釋；統合分析的平均相關是 −.03，見上方 ⚪[理論推論] (Steel, 2007, PDF p. 17) "indicating that procrastinators are actually less likely, not more, to be perfectionists."
-- Steel 在註腳中轉述一位審稿人的看法：完美主義者也許不會延後「開始」，但可能延後「完成」 ⚪[理論推論] (Steel, 2007, PDF p. 17) "Although perfectionists do not appear to unduly delay initiating tasks, they may still delay completing them as they strive to meet their own onerous standards."
-  - 這個看法出自審稿人，不是作者自己的主張 ⚪[理論推論] (Steel, 2007, PDF p. 17) "As one reviewer noted, there is still an additional issue to be resolved."
+- Steel 在註腳中轉述一位審稿人的看法：完美主義者也許不會延後「開始」，但可能延後「完成」 ⚪[理論推論] (Steel, 2007, PDF p. 17) ［轉述：審稿人］ "Although perfectionists do not appear to unduly delay initiating tasks, they may still delay completing them as they strive to meet their own onerous standards."
+  - Steel 註明這個看法出自一位審稿人 ⚪[理論推論] (Steel, 2007, PDF p. 17) ［轉述：審稿人］ "As one reviewer noted, there is still an additional issue to be resolved."
 - 作者提醒，相關低的特質仍可能是比較間接的因素，未來研究不該馬上排除它們 ⚪[理論推論] (Steel, 2007, PDF p. 19) "Future research, then, should not immediately dismiss these traits but rather should determine whether they are more distally related."
 - Rozental & Carlbring (2014) 轉述另一項研究：自我導向的完美主義和拖延無關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) ［原始研究：Haycock McCarthy & Skay 1998］ "Self-prescribed perfectionism, on the other hand, is unrelated to procrastination (Haycock, McCarthy, & Skay, 1998)."
 

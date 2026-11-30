@@ -4,7 +4,7 @@ aliases: [其他改善策略, 自動化, 提升自我效能, 提高任務價值,
 type: strategy
 tags: [怎麼改善, 介入, 理論]
 sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 其他改善策略
@@ -54,8 +54,8 @@ updated: 2026-11-30
 
 證據強度：⚪ 理論推論（來源是理論文章，只轉述了一項研究）
 
-- 作者認為，對過去拖延的負面情緒似乎會助長拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) "and with the act of procrastination in the past (Lay, 1994; Tykocinski & Pittman, 1998), appear to promote procrastination (Stainton et al., 2000)"
-- 作者引用一項研究，認為減少對過去拖延的負面情緒可能減少拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) ［原始研究：Wohl et al. 2010］ "whereas reducing negative affect about past procrastinating can reduce procrastination (Wohl et al., 2010)."
+- 一項研究發現，對過去拖延的負面情緒似乎會助長拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) ［原始研究：Stainton et al. 2000］ "and with the act of procrastination in the past (Lay, 1994; Tykocinski & Pittman, 1998), appear to promote procrastination (Stainton et al., 2000)"
+- 一項研究發現，減少對過去拖延的負面情緒可能減少拖延 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 21) ［原始研究：Wohl et al. 2010］ "whereas reducing negative affect about past procrastinating can reduce procrastination (Wohl et al., 2010)."
 - 相關說明見 [[mood-regulation-perspective|情緒調節觀點]]。
 - 目前只有這一句轉述，沒有做法細節、研究設計或效果量。之後若有更多證據，再考慮獨立成一頁。
 

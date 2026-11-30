@@ -4,7 +4,7 @@ aliases: [時間動機說與情緒調節說的比較, 時間動機說 vs 情緒�
 type: debate
 tags: [為什麼拖延, 理論]
 sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 時間動機說與情緒調節說的比較
@@ -50,8 +50,8 @@ Steel (2007) 用 [[temporal-motivation-theory|時間動機理論]] 整合拖延�
 
 ### 說法 C：Rozental & Carlbring (2014)
 
-- 作者轉述神經質的相關，形容為「小」的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［原始研究：Steel 2007］ "but a small correlation with neuroticism (r = .24)"
-- 作者寫道（引用 Hettema 等人 2006 描述神經質），神經質包含焦慮、憂鬱、擔心的傾向，這可能可以解釋它和拖延的相關；這和 Steel (2007) 說的「主要來自衝動性」不同 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) "Neuroticism involves the tendency to experience feelings of anxiety and depression, as well as to be more self-conscious and worrisome, which could explain the relation with procrastination (Hettema, Neale, Myers, Prescott, & Kendler 2006)."
+- 作者寫到神經質的相關時（標註引自 Steel 2007），形容為「小」的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) "but a small correlation with neuroticism (r = .24)"
+- 作者轉述 Hettema 等人 (2006) 的說法：神經質包含焦慮、憂鬱、擔心的傾向，這可能可以解釋它和拖延的相關 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［轉述：Hettema et al. 2006］ "Neuroticism involves the tendency to experience feelings of anxiety and depression, as well as to be more self-conscious and worrisome, which could explain the relation with procrastination (Hettema, Neale, Myers, Prescott, & Kendler 2006)."
 - 本 wiki 在 Rozental & Carlbring (2014) 原文中，未找到對 Steel (2007)「主要來自衝動性」這個結論的討論。
 
 ### 兩邊關注的層面

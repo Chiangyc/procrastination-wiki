@@ -4,7 +4,7 @@ aliases: [拖延—健康模型, 拖延健康模型, procrastination-health mode
 type: concept
 tags: [影響, 健康, 理論]
 sources: [2013-sirois-pychyl-mood-regulation.pdf, 2023-johansson-et-al-procrastination-health.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 拖延—健康模型
@@ -13,7 +13,7 @@ updated: 2026-11-30
 
 ## 定義與主張
 
-- 拖延—健康模型（procrastination-health model）主張，拖延透過直接路徑（壓力）和間接路徑（行為）帶來健康風險 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 17) ［原始研究：Sirois et al. 2003］ "Based on theory linking personality to health in general (Contrada, Leventhal, & O'Leary, 1990; Friedman, 2000; Sergerstrom, 2000), and to behaviors that put one at risk for poor health (Suls & Rittenhouse, 1990), the procrastination-health model (Sirois et al., 2003) proposed that procrastination confers risk for poor health-related outcomes through both direct (stress) and indirect (behavioral) routes."
+- 作者轉述 Sirois 等人 (2003) 提出的拖延—健康模型（procrastination-health model）：拖延透過直接路徑（壓力）和間接路徑（行為）帶來健康風險 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 17) ［轉述：Sirois et al. 2003］ "Based on theory linking personality to health in general (Contrada, Leventhal, & O'Leary, 1990; Friedman, 2000; Sergerstrom, 2000), and to behaviors that put one at risk for poor health (Suls & Rittenhouse, 1990), the procrastination-health model (Sirois et al., 2003) proposed that procrastination confers risk for poor health-related outcomes through both direct (stress) and indirect (behavioral) routes."
 
 - Johansson et al. (2023) 轉述 Sirois (2007) 和 Sirois 等人 (2003) 的模型：一般的拖延傾向透過增加壓力、減少健康行為和延後治療，和較差的健康有關 ⚪[理論推論] (Johansson et al., 2023, PDF p. 2) ［轉述：Sirois 2007; Sirois Melia-Gordon & Pychyl 2003］ "suggests that a general tendency to procrastinate is associated with negative health outcomes by increasing levels of stress, reducing healthy behaviors, and delaying treatment."
 - Johansson et al. (2023) 的作者主張，拖延和健康之間的因果方向還不清楚，可能是雙向的 ⚪[理論推論] (Johansson et al., 2023, PDF p. 2) "However, the causal direction between procrastination and health outcomes is not well understood and could be bidirectional, with poor physical or mental health reducing energy levels and motivation, potentially leading to more procrastination."

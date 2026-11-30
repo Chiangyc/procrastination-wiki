@@ -4,7 +4,7 @@ aliases: [心理治療, 認知行為治療, CBT, psychological treatments, cogni
 type: strategy
 tags: [怎麼改善, 介入]
 sources: [2018-rozental-et-al-treatment-meta-analysis.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 心理治療（含認知行為治療）
@@ -17,7 +17,8 @@ updated: 2026-11-30
 - 認知行為治療（cognitive behavior therapy, CBT）可以個別進行、團體進行或透過網路進行。
 - Rozental & Carlbring (2014) 的作者主張，拖延是因人而異的行為問題，治療前需要個案概念化或功能分析 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 1) "A general implication is that procrastination should be regarded as an idiosyncratic behavioral problem that requires a cognitive case conceptualization or a functional analysis in order to guide therapists in their work."
 - Rozental & Carlbring (2014) 介紹的認知技巧包括認知重建和行為實驗，例如針對過度樂觀：比平常早開始、為最壞情況擬定行動計畫 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) ［轉述：Vancouver & Day 2005; Vancouver More & Yoder 2008］ "However, procrastination can also be caused by exaggerated optimism (Vancouver & Day, 2005), warranting cognitive restructuring and behavioral experiments that target cognitions resulting in ineffective time management and difficulties related to self-control (Vancouver, More, & Yoder, 2008) (e.g., commencing tasks and assignments earlier than usual, creating action plans for worst-case scenarios)."
-- 非理性信念和拖延的整體相關不規則而且弱，但作者轉述臨床經驗：處理這些想法可能很重要 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) ［轉述：Flett et al. 2012］ "Although the general relationship between irrational beliefs and procrastination is irregular and weak (Steel, 2007), clinical experience suggests that attending to assumptions, core beliefs, and negative automatic thoughts may be essential in order to prevent the individual from postponing commitments (Flett, Stainton, Hewitt, Sherry, & Lay, 2012)."
+- 作者寫道，非理性信念和拖延的整體相關不規則而且弱（標註引自 Steel 2007） ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) "Although the general relationship between irrational beliefs and procrastination is irregular and weak"
+- 作者轉述 Flett 等人 (2012) 的臨床經驗：處理這些想法可能很重要 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 9) ［轉述：Flett et al. 2012］ "clinical experience suggests that attending to assumptions, core beliefs, and negative automatic thoughts may be essential in order to prevent the individual from postponing commitments (Flett, Stainton, Hewitt, Sherry, & Lay, 2012)."
 
 ## 證據
 
@@ -56,7 +57,7 @@ updated: 2026-11-30
 ### 對其他問題的效果
 
 - 次要結果**沒有合併計算**，因為各研究用的量表差異太大 ⚪[理論推論] (Rozental et al., 2018, PDF p. 5) "a synthesis of the results was not feasible."
-- 有研究發現，治療對情緒調節、考試焦慮、憂鬱、焦慮和生活品質有小到中等的效果，偏向治療組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 9) "Still, there were small to moderate effects for emotion regulation, test anxiety, depression, anxiety, and quality of life, favoring treatment."
+- 本文整理納入研究的次要結果：治療對情緒調節、考試焦慮、憂鬱、焦慮和生活品質有小到中等的效果，偏向治療組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 9) "Still, there were small to moderate effects for emotion regulation, test anxiety, depression, anxiety, and quality of life, favoring treatment."
   - 作者也說需要更多研究確認，因為報告這些結果的研究很少，也不一定顯著 ⚪[理論推論] (Rozental et al., 2018, PDF p. 9) "However, more research is needed to confirm these findings, especially since the number of studies reporting these estimates were quite small and not always significant."
 - 各項次要結果的細節（原文報告的全部項目）：
   - 情緒調節：一項研究中，只有覺察、感受和清晰三個分量表顯著偏向治療組 🟡[單一研究] (實驗) (Rozental et al., 2018, PDF p. 5) ［原始研究：Eckert et al. 2016］ "however, only the subscales awareness, sensation, and clarity were significant and favoring treatment."

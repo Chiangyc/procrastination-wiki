@@ -6,7 +6,7 @@ tags: [理論, 為什麼拖延, 影響, 健康]
 sources: [2013-sirois-pychyl-mood-regulation.pdf]
 cite: "Sirois & Pychyl, 2013"
 empirical: false
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Sirois & Pychyl (2013)：拖延與短期情緒調節的優先性
@@ -37,7 +37,7 @@ Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term 
 - 核心主張：拖延是一種自我調節失敗，短期情緒修復被放在長期目標之前 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 20) "In this paper, we have argued that procrastination may be best understood as a form of self-regulation failure that involves the primacy of short-term mood repair and emotion regulation over the longer-term pursuit of intended actions." → [[mood-regulation-perspective|情緒調節觀點]]
 - 從時間的角度看，這也是「現在的自己」優先於「未來的自己」 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 9) "From a temporal perspective, the focus on short-term mood repair that characterizes procrastination reflects not just the primacy of immediate mood over longer-term goals and rewards, but a primacy of present self over the needs of the future self." → [[present-and-future-self|現在的自己與未來的自己]]
 - 對人格特質研究的批評：那些研究是相關性質，缺少對歷程的解釋 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 7) "What is lacking is an explanation of the processes underlying these relations." → [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]
-- 拖延—健康模型主張，拖延透過壓力和健康行為兩條路徑帶來健康風險 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 17) ［原始研究：Sirois et al. 2003］ "the procrastination-health model (Sirois et al., 2003) proposed that procrastination confers risk for poor health-related outcomes through both direct (stress) and indirect (behavioral) routes." → [[procrastination-health-model|拖延—健康模型]]
+- 作者轉述 Sirois 等人 (2003) 提出的拖延—健康模型：拖延透過壓力和健康行為兩條路徑帶來健康風險 ⚪[理論推論] (Sirois & Pychyl, 2013, PDF p. 17) ［轉述：Sirois et al. 2003］ "the procrastination-health model (Sirois et al., 2003) proposed that procrastination confers risk for poor health-related outcomes through both direct (stress) and indirect (behavioral) routes." → [[procrastination-health-model|拖延—健康模型]]
 
 ## 限制
 

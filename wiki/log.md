@@ -1,12 +1,25 @@
 ---
 title: 修改紀錄
 type: meta
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 修改紀錄
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
+
+## 2026-12-01 edit | 全 wiki 說話者標記掃描後的修正（lint #18）
+
+- 修改：`procrastination-prevalence`、`task-aversiveness`、`mood-regulation-perspective`、`procrastination-health-model`、`impulsiveness-and-distractibility`、`tmt-vs-mood-regulation`、`myth-anxious-personality`、`myth-perfectionism`、`rozental-carlbring-2014`、`sirois-pychyl-2013`、`other-strategies`、`psychological-treatments`、`why-we-procrastinate`
+- 內容：
+  - 作者引用統合分析數字時順帶標註 Steel (2007) 的 5 行：拿掉 ［原始研究：Steel 2007］，改寫成「（標註引自 Steel 2007）」
+  - 轉述別人論點的行改成「作者轉述 X 的論點／說法」並加 ［轉述：…］：Hettema et al. 2006（3 處）、Sirois et al. 2003（2 處）、Tykocinski & Pittman 1998、Blatt & Quinn 1967、R. T. Brown 1991 等、審稿人（2 處）
+  - 轉述研究發現的行改用「一項研究發現」並補 ［原始研究：…］（Stainton et al. 2000、Wohl et al. 2010、Sirois 2004a）
+  - 拆行：盛行率數字（轉述研究發現）和「全部來自自評」（作者陳述）分開；非理性信念的相關（作者陳述）和臨床經驗（轉述 Flett et al. 2012）分開
+  - 拿掉兩處「而不是上面 Steel 寫的衝動性」「這和 Steel 說的不同」的反駁寫法，改為單純並列
+  - 原句沒有附研究引用的，維持作者主張（task-aversiveness 的自我調節瓦解句改寫成作者主張；myth-work 的「事後藉口」維持）
+  - Rozental et al. (2018) 次要結果那行改成「本文整理納入研究的次要結果」，不再寫「有研究發現」
+- 原因：topic-slides Run 3 的 G2 又發現說話者不一致；使用者決定全面掃描後一次修完，並加上 lint #18 警告規則
 
 ## 2026-11-30 edit | 修正 topic-slides Run 2 發現的兩處說話者標記衝突
 

@@ -4,7 +4,7 @@ aliases: [為什麼會拖延, 拖延的原因, why we procrastinate]
 type: topic
 tags: [為什麼拖延]
 sources: [2007-steel-nature-of-procrastination.pdf, 2013-sirois-pychyl-mood-regulation.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 為什麼會拖延
@@ -44,7 +44,7 @@ updated: 2026-11-30
 
 以下衝突並列在頁內：
 
-- 神經質和拖延的相關怎麼解釋：Steel (2007) 認為主要來自衝動性；Rozental & Carlbring (2014) 認為可能來自焦慮、擔心的傾向。並列於 [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]] 和 [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]。
+- 神經質和拖延的相關怎麼解釋：Steel (2007) 認為主要來自衝動性；Rozental & Carlbring (2014) 轉述 Hettema 等人 (2006) 的說法，認為可能來自焦慮、擔心的傾向。並列於 [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]] 和 [[tmt-vs-mood-regulation|時間動機說與情緒調節說的比較]]。
 - 神經質和拖延有沒有相關：Steel (2007) 文中兩處的說法不同（結果段落寫弱的正相關，討論段落寫沒有顯著相關）。並列於 [[steel-2007|Steel (2007)]] 的限制。
 - 任務厭惡和拖延的相關怎麼形容：Steel (2007) 用「一致而且強」，Rozental & Carlbring (2014) 轉述同一個數字時用「中等」。並列於 [[task-aversiveness|任務厭惡]]。
 

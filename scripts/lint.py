@@ -58,14 +58,14 @@ CATEGORY = {
     "#1": "格式", "#2": "格式", "#3a": "格式", "#3b": "格式", "#3c": "內容",
     "#4": "內容", "#5": "格式", "#6": "格式", "#7": "內容", "#8": "內容",
     "#9": "格式", "#10": "內容", "#11": "內容", "#11b": "內容", "#12": "格式",
-    "#13": "內容", "#14": "格式", "#15": "格式", "#16": "內容", "#17": "內容",
+    "#13": "內容", "#14": "格式", "#15": "格式", "#16": "內容", "#17": "內容", "#18": "內容",
 }
 CHECK_NAME = {
     "#1": "frontmatter", "#2": "證據標記", "#3a": "缺研究設計", "#3b": "多餘研究設計",
     "#3c": "非實證來源標 🟢🟡", "#4": "數字缺出處或原句", "#5": "連結", "#6": "檔名重複",
     "#7": "💡 區塊", "#8": "因果用詞", "#9": "index 同步", "#10": "raw 缺來源頁",
     "#11": "原句比對", "#11b": "表格出處", "#12": "sources 檔名", "#13": "raw 被修改",
-    "#14": "log 紀錄", "#15": "引用鍵", "#16": "引用 query 頁", "#17": "說話者",
+    "#14": "log 紀錄", "#15": "引用鍵", "#16": "引用 query 頁", "#17": "說話者", "#18": "說話者（警告）",
 }
 
 # 出處：(作者, 年份, PDF p. N) / (作者, 年份, PDF pp. N–M) / (作者, 年份, §"小節")，可接 , Table X
@@ -121,6 +121,7 @@ class Issue:
     location: str
     problem: str
     fix: str
+    level: str = "錯誤"      # "錯誤" 影響結束碼；"警告" 只列在報告裡
 
     @property
     def category(self) -> str:
@@ -235,6 +236,41 @@ def has_bare_number(line: str) -> bool:
     return re.search(r"\d", t) is not None or CN_NUM_RE.search(t) is not None
 
 
+# #18 說話者警告的詞表（只看出處前面的 wiki 文字，不看英文原句）
+AUTHOR_STATEMENT_WORDS = ["形容", "寫道", "認為", "主張", "結論", "詮釋", "推測", "提醒", "建議"]
+OTHER_VIEW_WORDS = ["審稿人", "不是作者自己"]
+REBUTTAL_PATTERNS = [r"而不是上面", r"而不是.{0,20}寫的", r"反駁"]
+
+
+def speaker_warnings(line: str, head: str) -> list[tuple[str, str, str]]:
+    """#18：用詞表判斷說話者標記和內容可能不一致。只產生警告。"""
+    out = []
+    has_src = "［原始研究：" in line
+    has_relay = "［轉述：" in line
+    if has_src:
+        # 「被認為」「認為自己」「94% 認為」是受訪者或一般人的看法，不是作者陳述
+        h = re.sub(r"被認為|(?:[人%％]|人們)\s*認為|認為自己", "", head)
+        hit = [w for w in AUTHOR_STATEMENT_WORDS if w in h]
+        if hit:
+            out.append(("18a", f"［原始研究］的行出現作者陳述用詞：{'、'.join(hit)}",
+                        "作者自己的形容、詮釋或文獻現況陳述不用［原始研究］（§1.2b）；兼含兩者時拆成兩行"))
+    if not has_relay:
+        hit = [w for w in OTHER_VIEW_WORDS if w in head]
+        if hit:
+            out.append(("18b", f"出現轉述別人看法的用詞（{'、'.join(hit)}），但沒有［轉述：…］",
+                        "轉述別人的論點或看法要寫「作者轉述 X 的論點」並加［轉述：…］（§1.2c）"))
+    for pat in REBUTTAL_PATTERNS:
+        m = re.search(pat, head)
+        if m:
+            out.append(("18c", f"措辭暗示兩篇互相反駁：「{m.group(0)}」",
+                        "原文沒有提到另一篇時，不要寫成反駁；比較交給並列說明或爭議頁"))
+            break
+    if not has_src and re.search(r"(一項|兩項|有|另一項)研究(發現|指出|顯示)", head) and "作者" not in head[:4]:
+        out.append(("18d", "措辭是「研究發現」，但沒有［原始研究：…］",
+                    "轉述研究發現要加［原始研究：…］；如果是來源自己的研究結果，改用不暗示轉述的寫法"))
+    return out
+
+
 def find_citations(line: str):
     masked = mask_line(line)
     return masked, list(CITE_RE.finditer(masked))
@@ -262,6 +298,7 @@ def run_checks(root: Path) -> list[Issue]:
     wiki, raw_dir = root / "wiki", root / "raw"
     issues: list[Issue] = []
     add = lambda c, loc, p, f: issues.append(Issue(c, loc, p, f))
+    warn = lambda c, loc, p, f: issues.append(Issue(c, loc, p, f, "警告"))
 
     pages = load_pages(wiki, root)
     by_slug: dict[str, list[Page]] = {}
@@ -401,6 +438,12 @@ def run_checks(root: Path) -> list[Issue]:
                     "轉述別人的論點寫成「作者轉述 X 的論點」；作者自己的論點拿掉［轉述］，或拆成兩行")
 
             masked, cites = find_citations(line)
+
+            # #18 說話者標記和內容可能不一致（警告，不影響結果；docs/lint-spec.md #18）
+            if cites:
+                for code, prob, fix in speaker_warnings(line, masked[: cites[0].start()]):
+                    warn("#18", loc, prob, fix)
+
             if not cites:
                 # #4(a) 含數字的行都要有出處
                 if not (p.type == "source" and section == "書目") and has_bare_number(line):
@@ -551,12 +594,14 @@ def cell(text: str) -> str:
 
 def write_report(root: Path, issues: list[Issue]) -> str:
     now = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
+    warnings = [x for x in issues if x.level == "警告"]
+    issues = [x for x in issues if x.level != "警告"]
     fmt = sum(1 for x in issues if x.category == "格式")
     lines = [
         f"# Lint 報告：{now}",
         "",
         "## 摘要",
-        f"- 🧮 腳本檢查：{len(issues)} 個問題（格式類 {fmt}、內容類 {len(issues) - fmt}）",
+        f"- 🧮 腳本檢查：{len(issues)} 個問題（格式類 {fmt}、內容類 {len(issues) - fmt}）；另有 {len(warnings)} 個警告（不影響結果）",
         "",
         "## 問題列表",
     ]
@@ -566,6 +611,11 @@ def write_report(root: Path, issues: list[Issue]) -> str:
             lines.append(f"| {n} | {x.check} {CHECK_NAME.get(x.check, '')} | {x.category} | {cell(x.location)} | {cell(x.problem)} | {cell(x.fix)} |")
     else:
         lines.append("（沒有問題）")
+    if warnings:
+        lines += ["", "## 警告（不影響結果，需要人工判斷）", "",
+                  "| # | 檢查項目 | 位置 | 可能的問題 | 建議 |", "|---|---|---|---|---|"]
+        for n, x in enumerate(warnings, 1):
+            lines.append(f"| {n} | {x.check} {CHECK_NAME.get(x.check, '')} | {cell(x.location)} | {cell(x.problem)} | {cell(x.fix)} |")
 
     report = root / "lint-report.md"
     ai = "## 🧑‍⚖️ AI 審查\n\n（尚未執行）\n"
@@ -594,13 +644,17 @@ def main() -> int:
         print(f"錯誤：{root} 底下沒有 wiki/", file=sys.stderr)
         return 2
 
-    issues = run_checks(root)
+    allx = run_checks(root)
+    issues = [x for x in allx if x.level != "警告"]
+    warnings = [x for x in allx if x.level == "警告"]
     fmt = sum(1 for x in issues if x.category == "格式")
     for x in issues:
         print(f"[{x.check} {x.category}] {x.location}  {x.problem}")
-    print(f"共 {len(issues)} 個問題（格式類 {fmt}、內容類 {len(issues) - fmt}）")
+    for x in warnings:
+        print(f"[{x.check} 警告] {x.location}  {x.problem}")
+    print(f"共 {len(issues)} 個問題（格式類 {fmt}、內容類 {len(issues) - fmt}）；警告 {len(warnings)} 個")
     if not args.no_report:
-        write_report(root, issues)
+        write_report(root, allx)
         print("已寫入 lint-report.md")
     return 1 if issues else 0
 

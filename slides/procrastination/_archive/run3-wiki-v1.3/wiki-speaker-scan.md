@@ -1,0 +1,45 @@
+# wiki 說話者標記掃描
+
+- 結果：共 17 行（A 6、B 4、C 1、D 6）；另有「待確認」9 組
+- 模型：claude-opus-5-5
+- 範圍：32 頁。sources 5 頁（johansson-et-al-2023、rozental-carlbring-2014、rozental-et-al-2018、sirois-pychyl-2013、steel-2007）；concepts 13 頁（biases-and-heuristics、conscientiousness-and-self-control、impulsiveness-and-distractibility、intention-action-gap、mood-regulation-perspective、present-and-future-self、procrastination-as-trait、procrastination-definition、procrastination-health-model、procrastination-outcomes、procrastination-prevalence、task-aversiveness、temporal-motivation-theory）；topics 4 頁；strategies 4 頁；debates 3 頁；myths 3 頁。未掃 index、log、glossary。判斷只根據每行最後的英文原句，沒有讀 raw/。
+
+| # | 檔案:行號 | 類型 | 目前的標記 | 問題 | 建議的修法（說話者、標記、措辭） |
+|---|---|---|---|---|---|
+| 1 | wiki/myths/myth-anxious-personality.md:31 | A | ［原始研究：Steel 2007］ | 這一行的重點是 R&C 用「小」（small）形容 Steel 的神經質相關，屬於作者對已引用數字的形容（§1.2b），不是轉述新的研究發現。 | 說話者改為「作者主張」，拿掉［原始研究］。措辭：「Rozental & Carlbring (2014) 形容 Steel 在 2007 年發表的神經質相關（r = .24）為『小』的相關」。 |
+| 2 | wiki/debates/tmt-vs-mood-regulation.md:53 | A | ［原始研究：Steel 2007］ | 和 #1 同一句的另一份複本：「作者轉述神經質的相關，形容為『小』的相關」，原句 "but a small correlation with neuroticism (r = .24)" 是作者的形容。 | 同 #1：拿掉［原始研究］，改寫成「作者形容 Steel 在 2007 年發表的神經質相關為『小』的相關」。 |
+| 3 | wiki/concepts/task-aversiveness.md:28 | A | ［原始研究：Steel 2007］ | 「Rozental & Carlbring (2014) 轉述同一個數字時，形容為『中等』的相關」，和 #1 同一型：作者用 moderate 形容 Steel 的 r = .40，而且原句前半 "is often portrayed as an explanation…, and this is supported by research" 也是作者自己的寫法。 | 說話者改為「作者主張」，拿掉［原始研究］。措辭：「Rozental & Carlbring (2014) 形容 Steel 在 2007 年發表的這個數字（r = .40）為『中等』的相關」。 |
+| 4 | wiki/sources/rozental-carlbring-2014.md:50 | A | ［原始研究：Steel 2007］ | 「本文的寫法：特別是成就需求，r = −.35」這一行是為了並列 R&C 自己怎麼寫（"moderately correlated"），屬於作者對 Steel 數字的形容和歸屬；這一段（第 49–55 行）的用途就是呈現 R&C 的寫法。 | 拿掉［原始研究］，改寫成「作者寫道，特別是成就需求和拖延『中等』相關（r = −.35），引用的是 Steel 在 2007 年發表的數字」。 |
+| 5 | wiki/sources/rozental-carlbring-2014.md:54 | A | ［原始研究：Steel 2007］ | 同 #4：原句 "the relation with procrastination is moderate (r = −.42) (Steel, 2007)" 是作者用 moderate 形容 Steel 的數字，這一行的用途是並列 R&C 的寫法。 | 拿掉［原始研究］，改寫成「作者寫道，財務狀況和拖延的關係是『中等』（r = −.42），引用的是 Steel 在 2007 年發表的數字」。 |
+| 6 | wiki/concepts/procrastination-prevalence.md:22 | A（應拆行） | ［原始研究：Harriott & Ferrari 1996; Day et al. 2000］ | 同一行混了兩件事：「這些盛行率全部來自自評」是作者對文獻現況的陳述（"Measures of the prevalence … are exclusively based on self-report measures"），卻和轉述的盛行率放在同一個［原始研究］底下。 | 拆成兩行：(1) 作者主張，無標記：「作者指出，拖延盛行率的測量全部來自自評」；(2) 轉述研究發現，保留［原始研究：Harriott & Ferrari 1996; Day et al. 2000］：「約 15%–20% 的成人、50% 的學生認為自己拖延到造成困擾」。 |
+| 7 | wiki/myths/myth-perfectionism.md:25 | B | 無 | 「Steel 在註腳中轉述一位審稿人的看法」，但這一行沒有［轉述］。第 26 行「這個看法出自審稿人，不是作者自己的主張」的原句只有 "As one reviewer noted, there is still an additional issue to be resolved."，沒有寫明後一句不是作者自己的主張。第 34 行（小結）是同一說法的複本。 | 第 25 行加上 `［轉述：匿名審稿人］`（依 §1.2c，作者與年份之間不加逗號）。第 26 行改成只陳述原句寫的事：「作者在這句之前寫道，一位審稿人指出還有一個問題待解決」，不要再寫「不是作者自己的主張」。第 34 行的措辭跟著改。 |
+| 8 | wiki/concepts/procrastination-health-model.md:16 | B（標記錯） | ［原始研究：Sirois et al. 2003］ | 原句 "the procrastination-health model (Sirois et al., 2003) proposed that…" 轉述的是一個模型的主張（論點），不是研究發現。同一個模型在第 18 行 Johansson 的複本用的是［轉述］。 | 改成 `［轉述：Sirois Melia-Gordon & Pychyl 2003］`。措辭：「作者轉述 Sirois 等人 (2003) 提出的拖延—健康模型：拖延透過直接路徑（壓力）和間接路徑（行為）帶來健康風險」。 |
+| 9 | wiki/sources/sirois-pychyl-2013.md:40 | B（標記錯） | ［原始研究：Sirois et al. 2003］ | 和 #8 同一句的另一份複本。 | 同 #8：改成［轉述：Sirois Melia-Gordon & Pychyl 2003］，措辭改成「作者轉述 Sirois 等人 (2003) 提出的拖延—健康模型……」。 |
+| 10 | wiki/concepts/task-aversiveness.md:18 | B | 無 | 「情緒調節觀點的解釋：…逃避任務是為了躲開這種負面情緒」。後半句是 Tice & Bratslavsky (2000) 的論點（mood-regulation-perspective.md:20、:56 都明寫是轉述），卻寫成情緒調節觀點（作者）自己的解釋；而且引用的 p. 5 原句只寫到厭惡任務帶來不愉快的感受，沒有寫「逃避是為了躲開」。第 12 行白話摘要「情緒調節觀點則認為…逃避任務就是為了躲開這種情緒」是同一說法的複本。 | 這一行只留原句支持的部分（作者主張，無標記）：「作者主張，面對厭惡的任務時自我調節最容易失敗，因為這種任務帶來不愉快的感受」。另寫一行：「Sirois & Pychyl (2013) 作者轉述 Tice & Bratslavsky (2000) 的論點：…」加上［轉述：Tice & Bratslavsky 2000］和 p. 8 原句，或改成連到情緒調節觀點頁。第 12 行跟著改。 |
+| 11 | wiki/myths/myth-anxious-personality.md:32 | C | 無 | 「…這可能可以解釋它和拖延的相關，而不是上面 Steel (2007) 寫的衝動性」讓人以為 R&C 在回應 Steel 的衝動性結論，但原句沒有提到 Steel 或衝動性（第 33 行本身也寫「未找到…的討論」）。 | 刪掉「而不是上面 Steel (2007) 寫的衝動性」。措辭：「作者寫道（引用 Hettema 等人 2006 描述神經質），神經質包含焦慮、憂鬱、擔心的傾向，這可能可以解釋它和拖延的相關」。比較由第 33 行的 wiki 並列說明負責。 |
+| 12 | wiki/concepts/mood-regulation-perspective.md:33 | D | ［原始研究：Tice & Baumeister 1997］ | 這一行的中文（「作者在這裡引用的依據只有一項研究」）是 wiki 對引用情況的描述，沒有陳述被轉述的發現，卻掛上［原始研究］和原句。說話者和內容不一致。 | 改成轉述研究發現：「作者引用一項研究（Tice & Baumeister 1997）：拖延時整體的負面情緒，可能比一直在做這件事時更多」，保留［原始研究］。「依據只有一項研究」另寫成 wiki 的說明，不附原句。 |
+| 13 | wiki/concepts/mood-regulation-perspective.md:41 | D | ［原始研究：Sirois 2004a］ | 中文寫「作者…推論」（作者主張），卻掛上［原始研究］；原句寫的是 "the research … which indicates that negative mood states … may actually promote … future procrastination (Sirois, 2004a)"，也就是研究指出的結論，作者自己的部分只有 "This notion is consistent with"。第 12 行白話摘要「作者還推論」是同一說法的複本。 | 拆成兩行：(1) 作者主張，無標記：「作者寫道，這個看法和拖延與反事實思考的研究一致」；(2) 轉述研究發現，保留［原始研究：Sirois 2004a］：「作者轉述一項研究指出，察覺自己拖延而產生的負面情緒，可能反而助長之後的拖延」。第 12 行改成「作者轉述的一項研究指出…」。 |
+| 14 | wiki/strategies/other-strategies.md:57 | D | 無 | 中文寫「作者認為」，但原句 "…appear to promote procrastination (Stainton et al., 2000)" 是轉述研究發現（procrastination-health-model.md:42 把 Stainton et al. 2000 當成研究發現並標［原始研究］）。 | 加上 `［原始研究：Stainton et al. 2000］`。措辭：「作者轉述一項研究：對過去拖延的負面念頭似乎會助長拖延」。 |
+| 15 | wiki/strategies/other-strategies.md:58 | D | ［原始研究：Wohl et al. 2010］ | 標記是轉述研究發現，中文卻寫「作者引用一項研究，認為…」，主詞「作者認為」是作者主張的寫法。 | 標記不變，措辭改成「一項研究發現（Wohl et al. 2010），減少對過去拖延的負面情緒可以減少拖延」。 |
+| 16 | wiki/strategies/psychological-treatments.md:20 | D（應拆行） | ［轉述：Flett et al. 2012］ | 前半句「非理性信念和拖延的整體相關不規則而且弱」是 R&C 對 Steel 數字的形容（原句 "(Steel, 2007)"），沒有寫出說話者，卻和後半句的轉述論點（臨床經驗，Flett et al. 2012）共用一個［轉述］。 | 拆成兩行：(1) 作者主張，無標記：「作者寫道，非理性信念和拖延的整體相關不規則而且弱（引用 Steel 在 2007 年發表的結果）」；(2) 保留［轉述：Flett et al. 2012］：「作者轉述 Flett 等人 (2012) 的臨床經驗：處理這些想法可能很重要」。 |
+| 17 | wiki/strategies/psychological-treatments.md:59 | D | 無 | 中文用「有研究發現」（轉述研究發現的寫法），但這一行沒有標記。原句 "Still, there were small to moderate effects for …, favoring treatment." 是統合分析作者自己整理的次要結果。 | 措辭改成作者自己的整理：「作者整理納入研究的次要結果：治療對情緒調節、考試焦慮、憂鬱、焦慮和生活品質有小到中等的效果，偏向治療組」，維持無標記；或者也可以照下面細項，加上［原始研究：Eckert et al. 2016; Larson 1992; Rozental et al. 2015a］。兩種擇一，但不要用「有研究發現」又不加標記。 |
+
+## 待確認
+
+| # | 檔案:行號 | 可能的類型 | 理由 |
+|---|---|---|---|
+| a | wiki/myths/myth-anxious-personality.md:15 | B | 原句 "Typically, researchers have argued that … (e.g., R. T. Brown, 1991; Burka & Yuen, 1983; Ellis & Knaus, 1977)" 是轉述別人的論點（researchers have argued），沒有［轉述］。但它也可以視為作者對文獻現況的整體描述（§1.2b 認為這種描述屬於作者主張）；intention-action-gap.md:17 的 "Most procrastination researchers suppose…" 也照這種方式處理，沒有加標記。需要決定是否統一加 `［轉述：Brown 1991; Burka & Yuen 1983; Ellis & Knaus 1977］`。 |
+| b | wiki/myths/myth-work-better-under-pressure.md:15 | B／D | 原句 "some people report using procrastination as performance-enhancing strategy … (Chissom & IranNejad, 1992; Tice & Baumeister, 1997)" 可能是轉述研究發現（人們的自述），中文寫「Steel 提到」，沒有標記。 |
+| c | wiki/myths/myth-work-better-under-pressure.md:44（以及 :53 小結） | D | 原句 "recent research evidence suggests that … is unfounded (…), and that this type of reasoning is more often than not an ad hoc excuse…" 在文法上，"and that…" 也接在 "research evidence suggests" 底下，所以「事後藉口」可能也是轉述的研究結論，不是第 44 行寫的「作者進一步主張」。不過引用括號放在前半句後面，兩種讀法都說得通。第 53 行「Sirois 和 Pychyl (2013) 也認為…沒有根據」把轉述的研究結論寫成作者自己的看法，也要一起確認。 |
+| d | wiki/concepts/impulsiveness-and-distractibility.md:16–17 | B | 第 16 行原句引用 Blatt & Quinn (1967)，可能是轉述他們的論點（應加［轉述］）；第 17 行寫「作者接著推論」，但它也可能是同一論點的延續。只看原句無法分辨。 |
+| e | wiki/concepts/mood-regulation-perspective.md:39 | A／B | ［原始研究：Tykocinski & Pittman 1998］的原句是 "Not completing a task on time can, therefore, lead to a perpetuation of procrastination…"。"therefore" 和 "can" 比較像作者的推論或轉述的論點，不像研究發現。如果是論點，應該改成［轉述］；如果是作者自己的推論，應該拿掉標記。 |
+| f | wiki/debates/tmt-vs-mood-regulation.md:54 | C | 「…這可能可以解釋它和拖延的相關；這和 Steel (2007) 說的『主要來自衝動性』不同」。用詞是「不同」，沒有寫成反駁，第 55 行也寫明未找到討論，所以沒有列入正式清單。但比較句和作者的引文放在同一行，讀者可能以為是 R&C 自己做的對比，建議把比較句移到另一行，作為 wiki 的說明。 |
+| g | wiki/myths/myth-anxious-personality.md:32、wiki/debates/tmt-vs-mood-regulation.md:54、wiki/topics/why-we-procrastinate.md:47 | B | 原句的引用 "(Hettema, Neale, Myers, Prescott, & Kendler 2006)" 放在句尾，「神經質可能可以解釋和拖延的相關」可能是轉述 Hettema 等人的說法，不是 R&C 自己的解釋。wiki 目前寫成作者主張，第 47 行寫成「Rozental & Carlbring (2014) 認為」。 |
+| h | wiki/strategies/stimulus-control.md:29、wiki/strategies/other-strategies.md:39 | B（標記範圍） | 兩行都用［轉述］掛在被引用的作者（Mulry et al. 1994；Murray 1938）身上，但原句的例子（"such as disabling notifications on the computer or smartphone…"；"for instance, studying with classmates rather than alone"）放在引用括號之後，看起來是 R&C 自己舉的例子。中文寫「R&C 轉述的例子」，可能把作者自己的例子歸給被引用者。 |
+| i | wiki/concepts/temporal-motivation-theory.md:51、wiki/strategies/psychological-treatments.md:46、wiki/sources/rozental-et-al-2018.md:44 | B | 原句句尾引用 "Rozental and Carlbring, 2014"，照 §1.2c 可能應標［轉述：Rozental & Carlbring 2014］；但 rozental-et-al-2018.md:63 已經明確決定「保留為本篇作者的主張」，而且 wiki 在 2014 原文中沒有找到逐項對應的寫法。這是有意的決定，請確認是否維持。 |
+
+## 已確認沒有問題的重點複本
+
+- procrastination-performance-link.md:28、procrastination-outcomes.md:19：R&C「小而且不一致」已改成作者主張，沒有［原始研究］。
+- procrastination-treatment-rcts.md:22、psychological-treatments.md:83：「只有一個隨機對照試驗」已改成作者主張，沒有［原始研究］。
+- myth-anxious-personality.md:42、tmt-vs-mood-regulation.md:47、mood-regulation-perspective.md:20：Tice & Bratslavsky 的論點都有［轉述］。

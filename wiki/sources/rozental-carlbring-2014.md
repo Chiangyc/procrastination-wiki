@@ -6,7 +6,7 @@ tags: [理論, 為什麼拖延, 影響, 怎麼改善, 介入]
 sources: [2014-rozental-carlbring-understanding-treating.pdf, 2007-steel-nature-of-procrastination.pdf]
 cite: "Rozental & Carlbring, 2014"
 empirical: false
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Rozental & Carlbring (2014)：理解與治療拖延的回顧
@@ -47,11 +47,11 @@ Rozental, A., & Carlbring, P. (2014). Understanding and treating procrastination
 - 神經質和拖延的相關怎麼解釋 → [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]
 - 拖延量表有沒有再測信度的資料 → [[procrastination-as-trait|拖延是一種人格特質]]
 - 成就需求和拖延的相關，兩邊的數字並列：
-  - 本文的寫法：特別是成就需求，r = −.35 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) ［原始研究：Steel 2007］ "the need for achievement in particular—is, for instance, moderately correlated with procrastination (r = −.35)"
+  - 本文的寫法：特別是成就需求，r = −.35（標註引自 Steel 2007） ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 4) "the need for achievement in particular—is, for instance, moderately correlated with procrastination (r = −.35)"
   - Steel (2007) 原文：成就需求加內在動機合併的平均相關 🟢[統合分析] (相關) (Steel, 2007, PDF p. 15) "As meta-analytically summarized, need for achievement combined with intrinsic motivation has an average correlation of −.35 (K = 34)."
   - Steel (2007) 原文：只看成就需求的平均相關 🟢[統合分析] (相關) (Steel, 2007, PDF p. 15) "Results dealing specifically with need for achievement suggest an even higher correlation of −.44 (K = 17)."
 - 財務狀況和拖延的相關，兩邊的寫法並列：
-  - 本文的寫法：引用 Steel (2007) ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) ［原始研究：Steel 2007］ "In terms of financial well-being, the relation with procrastination is moderate (r = −.42) (Steel, 2007)"
+  - 本文的寫法：引用 Steel (2007) ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 7) "In terms of financial well-being, the relation with procrastination is moderate (r = −.42) (Steel, 2007)"
   - Steel (2007) 原文：一項研究（Elliot 2002）的結果 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 16) ［原始研究：Elliot 2002］ "Elliot found an even stronger negative relationship (−.42) between procrastination and financial well being."
 - 本 wiki 引用這兩個相關時，使用 Steel (2007) 原文的寫法。
 

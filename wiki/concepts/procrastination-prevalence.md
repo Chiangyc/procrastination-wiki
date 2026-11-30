@@ -4,7 +4,7 @@ aliases: [拖延有多普遍, 拖延的盛行率, 人口統計, prevalence of pr
 type: concept
 tags: [是什麼, 學業]
 sources: [2007-steel-nature-of-procrastination.pdf, 2018-rozental-et-al-treatment-meta-analysis.pdf, 2014-rozental-carlbring-understanding-treating.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 拖延有多普遍
@@ -19,7 +19,8 @@ updated: 2026-11-30
 - Rozental et al. (2018) 引用 Ferrari 等人 (2007) 的研究：最多約 20% 的成人認為自己在日常生活中受拖延所苦 🟡[單一研究] (描述) (Rozental et al., 2018, PDF p. 2) ［原始研究：Ferrari et al. 2007］ "According to research, up to 20% of the adult population regard themselves as struggling with procrastination in their everyday lives (Ferrari et al., 2007)."
   - 上面 Steel (2007) 的成人比例引用的是 Harriott & Ferrari (1996)，這裡 Rozental et al. (2018) 的成人比例引用的是 Ferrari 等人 (2007)。兩個數字的原始研究都有 Ferrari 參與，不是兩組彼此獨立的研究者得到的結果。
 - 一項研究發現，超過 95% 的拖延者希望減少拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：O’Brien 2002］ "People most strongly characterize it as being bad, harmful, and foolish (Briody, 1980), and over 95% of procrastinators wish to reduce it (O’Brien, 2002)."
-- Rozental & Carlbring (2014) 轉述：約 15%–20% 的成人、50% 的學生認為自己拖延到造成困擾，而且這些盛行率全部來自自評 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［原始研究：Harriott & Ferrari 1996; Day et al. 2000］ "Measures of the prevalence of procrastination are exclusively based on self-report measures, which indicate that approximately 15% - 20% of the adult population (Harriott & Ferrari, 1996) and 50% of the student population (Day, Mensink, & O’Sullivan, 2000) perceive themselves as engaging in procrastination to the extent that it causes personal distress or difficulties."
+- Rozental & Carlbring (2014) 轉述：約 15%–20% 的成人、50% 的學生認為自己拖延到造成困擾 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) ［原始研究：Harriott & Ferrari 1996; Day et al. 2000］ "which indicate that approximately 15% - 20% of the adult population (Harriott & Ferrari, 1996) and 50% of the student population (Day, Mensink, & O’Sullivan, 2000) perceive themselves as engaging in procrastination to the extent that it causes personal distress or difficulties."
+- 作者指出，拖延盛行率的測量全部來自自評 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) "Measures of the prevalence of procrastination are exclusively based on self-report measures"
   - 成人的比例引用的是 Harriott & Ferrari (1996)，和上面 Steel (2007) 引用的是同一篇研究。
 - 作者主張，真正受拖延所苦的人可能比自評的數字少 ⚪[理論推論] (Rozental & Carlbring, 2014, PDF p. 3) "The number of individuals actually suffering from procrastination may therefore be lower, warranting further research on the phenomenon’s prevalence using additional information in order to increase the validity of the results (e.g., behavioral assessments and validated outcome measures)."
 

@@ -4,7 +4,7 @@ aliases: [衝動性與分心, 衝動性, 分心傾向, impulsiveness, distractib
 type: concept
 tags: [為什麼拖延, 理論]
 sources: [2007-steel-nature-of-procrastination.pdf]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 衝動性與分心
@@ -13,7 +13,7 @@ updated: 2026-11-30
 
 ## 定義與主張
 
-- 理論上認為，衝動的人可能比較會拖延，因為他們可能容易被當下的慾望吸引 ⚪[理論推論] (Steel, 2007, PDF p. 6) "Impulsive people may be more likely to procrastinate, as they are likely beset with desires of the moment and focus their attention upon them (Blatt & Quinn, 1967)."
+- 作者轉述 Blatt 和 Quinn (1967) 的論點：衝動的人可能比較會拖延，因為他們可能容易被當下的慾望吸引 ⚪[理論推論] (Steel, 2007, PDF p. 6) ［轉述：Blatt & Quinn 1967］ "Impulsive people may be more likely to procrastinate, as they are likely beset with desires of the moment and focus their attention upon them (Blatt & Quinn, 1967)."
 - 作者接著推論，未來的事在他們的決定裡分量不重，因此常追求立即滿足 ⚪[理論推論] (Steel, 2007, PDF p. 6) "Given that thoughts of the future do not weigh heavily in their decisions, they often pursue immediate gratification, neglecting or ignoring longer term responsibilities."
 - 在 [[temporal-motivation-theory|時間動機理論]] 裡，分心、衝動和自我控制都和「對延遲的敏感度」有關。
 
