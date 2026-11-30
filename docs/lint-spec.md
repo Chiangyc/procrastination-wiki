@@ -92,6 +92,14 @@ python3 scripts/lint.py
 
 ### 1.3 報告格式
 
+**git 追蹤**：`lint-report.md` 納入 git 追蹤，它是 ingest 過程的紀錄，之後反思時要用。lint 可以隨時執行，但 `lint-report.md` **只在以下三個時間點 commit**：
+
+1. 每次 ingest 完成時
+2. AI 審查完成時
+3. 依報告修正完成時
+
+其他時候執行 lint 產生的改動不要 commit；需要時用 `git restore lint-report.md` 還原，或改用 `--no-report`。
+
 寫進 `lint-report.md`，每次執行都覆蓋腳本檢查的部分；檔案裡既有的「🧑‍⚖️ AI 審查」段落會被保留：
 
 ```markdown
@@ -109,6 +117,7 @@ python3 scripts/lint.py
 ## 2. 🧑‍⚖️ AI 審查
 
 - 要**開新對話**進行，只給 wiki 頁面和 raw/ 原文，不給這次 ingest 的對話紀錄，避免沿用 ingest 時的判斷。
+- 審查範圍：引用被審來源的所有頁面，**加上連到這些頁面的主題頁**（主題頁通常不直接引用來源，但它的摘要和串連文字可能把說法講過頭）。
 - 審查項目：
   1. 白話摘要有沒有忠於該頁內容，有沒有偷加新說法或數字。
   2. 說法有沒有講反、過度推論，或把相關寫成因果。

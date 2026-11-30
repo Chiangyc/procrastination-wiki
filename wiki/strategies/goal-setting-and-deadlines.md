@@ -22,10 +22,10 @@ updated: 2026-11-30
 
 - 理論依據：意圖—行動落差會隨時間距離變大，而有組織規劃的人比較少拖延，作者據此推論近程目標應該能提高動機 ⚪[理論推論] (Steel, 2007, PDF p. 19) "Two particularly relevant findings are that the intention–action gap increases the further the two are temporally separated, and that those who are organized tend not to procrastinate."
 - 作者對相關研究的整體判斷 ⚪[理論推論] (Steel, 2007, PDF p. 19) "A considerable amount of research has shown that goal setting does reduce procrastination."
-- 研究報告設定每天寫作目標的學術寫作者，維持了穩定的發表進度 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Boice 1989］ "Boice (1989) found that daily writing goals helped to keep academic writers on a healthy schedule of publications."
-- 在自定進度的課程中使用每日小考 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Wesp 1986］ "Similarly, Wesp (1986) used daily quizzes to diminish procrastination in a self-paced course."
-- 定期小考對事先被判定為拖延者的學生特別有反應 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Tuckman 1998］ "Finally, Tuckman (1998) administered periodic quizzes in his class, finding that preidentified procrastinators tended to respond especially well to this intervention."
-- 截止日有效，但由別人設定的截止日更有效 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Ariely & Wertenbroch 2002］ "Ariely and Wertenbroch (2002) investigated goal setting (specifically, creating deadlines to prevent procrastination), finding that they were effective, but more effective when set by other people."
+- 一項研究發現，設定每天寫作目標的學術寫作者維持了穩定的發表進度 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Boice 1989］ "Boice (1989) found that daily writing goals helped to keep academic writers on a healthy schedule of publications."
+- 一項研究在自定進度的課程中使用每日小考來減少拖延 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Wesp 1986］ "Similarly, Wesp (1986) used daily quizzes to diminish procrastination in a self-paced course."
+- 一項研究發現，事先被判定為拖延者的學生對定期小考特別有反應 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Tuckman 1998］ "Finally, Tuckman (1998) administered periodic quizzes in his class, finding that preidentified procrastinators tended to respond especially well to this intervention."
+- Ariely 和 Wertenbroch 的研究發現，截止日有效，由別人設定時效果更好 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 19) ［原始研究：Ariely & Wertenbroch 2002］ "Ariely and Wertenbroch (2002) investigated goal setting (specifically, creating deadlines to prevent procrastination), finding that they were effective, but more effective when set by other people."
 
 ## 限制
 

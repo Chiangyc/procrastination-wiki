@@ -44,7 +44,7 @@ updated: 2026-11-30
 ## 迷思
 
 - [[myth-perfectionism|迷思：完美主義是拖延的元兇]]
-- [[myth-anxiety-causes-procrastination|迷思：拖延是焦慮造成的]]
+- [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]
 - [[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]
 
 ## 問答存檔

@@ -9,7 +9,7 @@ updated: 2026-11-30
 
 # 任務厭惡
 
-> **白話摘要**：越討厭、越覺得無聊或費力的事，人越容易拖。容易覺得無聊的人也比較會拖延。不過單純「討厭」只會讓人想逃避，要再加上「好處在很遠的未來」，才會變成拖延。
+> **白話摘要**：越討厭、越覺得無聊或費力的事，人越容易拖。容易覺得無聊的人也比較會拖延。不過理論上認為，單純「討厭」只會讓人想逃避，要再加上「好處在很遠的未來」，才會變成拖延。
 
 ## 定義與主張
 
@@ -20,9 +20,9 @@ updated: 2026-11-30
 
 - 越討厭一件事、越覺得它費力或令人焦慮，就越會拖延 🟢[統合分析] (相關) (Steel, 2007, PDF p. 11) "Consistently and strongly, the more people dislike a task, the more they consider it effortful or anxiety producing, the more they procrastinate (r̄ = .40, K = 8)."
 - 覺得生活中的事普遍很討厭的人，特質拖延也比較高；作者形容這個相關「強而穩定」 🟢[統合分析] (相關) (Steel, 2007, PDF p. 11) "The correlation between trait procrastination and finding tasks aversive in general is also strong and stable (r̄ = .40, K = 10)."
-- 問卷中最常被選的拖延理由之一是「真的很討厭寫學期報告」，有 45% 的人認同 🟡[單一研究] (描述) (Steel, 2007, PDF p. 11) ［原始研究：Solomon & Rothblum 1984 等］ "Factor analysis of responses consistently generates a dimension best described as “aversiveness of task,” with its most popular item, “Really dislike writing term papers,” endorsed by 45% of the respondents (Kachgal et al., 2001; K. E. Peterson, 1987; Rawlins, 1995; Solomon & Rothblum, 1984)."
-- 和拖延行為關係最強的任務特性是挫折、憤恨，尤其是無聊 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 11) ［原始研究：Ackerman & Gross 2005 等］ "Instead, behavioral procrastination was most strongly associated with the aversive task components of frustration, resentment, and, in particular, boredom (Ackerman & Gross, 2005; Blunt & Pychyl, 2000; Briody, 1980; Haycock, 1993; Puffer, 1989; Strongman & Burt, 2000)."
-- 實驗研究：把任務弄得越無聊、越困難，人越可能延後去做 🟡[單一研究] (實驗) (Steel, 2007, PDF p. 11) ［原始研究：Senécal et al. 1997; Sigall et al. 2000］ "The more boring and difficult a task was made, the more likely people were to delay doing it."
+- 有研究發現，問卷中最常被選的拖延理由之一是「真的很討厭寫學期報告」，有 45% 的人認同 🟡[單一研究] (描述) (Steel, 2007, PDF p. 11) ［原始研究：Solomon & Rothblum 1984 等］ "Factor analysis of responses consistently generates a dimension best described as “aversiveness of task,” with its most popular item, “Really dislike writing term papers,” endorsed by 45% of the respondents (Kachgal et al., 2001; K. E. Peterson, 1987; Rawlins, 1995; Solomon & Rothblum, 1984)."
+- 有研究發現，和拖延行為關係最強的任務特性是挫折、憤恨，尤其是無聊 🟡[單一研究] (設計未載明) (Steel, 2007, PDF p. 11) ［原始研究：Ackerman & Gross 2005 等］ "Instead, behavioral procrastination was most strongly associated with the aversive task components of frustration, resentment, and, in particular, boredom (Ackerman & Gross, 2005; Blunt & Pychyl, 2000; Briody, 1980; Haycock, 1993; Puffer, 1989; Strongman & Burt, 2000)."
+- 有實驗研究發現，把任務弄得越無聊、越困難，人越可能延後去做 🟡[單一研究] (實驗) (Steel, 2007, PDF p. 11) ［原始研究：Senécal et al. 1997; Sigall et al. 2000］ "The more boring and difficult a task was made, the more likely people were to delay doing it."
 
 ## 無聊傾向
 

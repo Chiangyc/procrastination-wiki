@@ -24,6 +24,7 @@ updated: 2026-11-30
 | 對延遲的敏感度 | sensitivity to delay | TMT 變項，以 Γ 表示 | temporal-motivation-theory |
 | 延遲 | delay | TMT 變項：獎勵要等多久 | temporal-motivation-theory |
 | 任務厭惡 | task aversiveness | 覺得任務不愉快的程度 | task-aversiveness |
+| 任務延遲 | task delay | 任務的獎懲要等多久才出現；對應 TMT 的「延遲」 | steel-2007 |
 | 無聊傾向 | boredom proneness | 容易感到無聊的人格傾向 | task-aversiveness |
 | 衝動性 | impulsiveness | 依當下慾望行動的傾向 | impulsiveness-and-distractibility |
 | 分心傾向 | distractibility | 容易被分散注意力的程度 | impulsiveness-and-distractibility |
@@ -36,9 +37,10 @@ updated: 2026-11-30
 | 自尊 | self-esteem | | conscientiousness-and-self-control |
 | 意圖—行動落差 | intention–action gap | 打算做的和實際做的之間的差距 | intention-action-gap |
 | 延宕行為 | dilatory behavior | 測量意圖和行動不一致的量表名稱 | intention-action-gap |
-| 神經質 | neuroticism | 五大人格特質之一，接近焦慮、負面情緒 | myth-anxiety-causes-procrastination |
-| 非理性信念 | irrational beliefs | | myth-anxiety-causes-procrastination |
-| 害怕失敗 | fear of failure | | myth-anxiety-causes-procrastination |
+| 神經質 | neuroticism | 五大人格特質之一，接近焦慮、負面情緒 | myth-anxious-personality |
+| 非理性信念 | irrational beliefs | | myth-anxious-personality |
+| 害怕失敗 | fear of failure | | myth-anxious-personality |
+| 評價焦慮 | evaluation anxiety | 擔心被評價的焦慮；Steel 把它和害怕失敗放在同一類分析 | myth-anxious-personality |
 | 完美主義 | perfectionism | | myth-perfectionism |
 | 社會期許的完美主義 | socially prescribed perfectionism | 認為重要他人對自己設下標準 | myth-perfectionism |
 | 尋求刺激 | sensation seeking | | myth-work-better-under-pressure |

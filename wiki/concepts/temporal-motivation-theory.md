@@ -9,7 +9,7 @@ updated: 2026-11-30
 
 # 時間動機理論
 
-> **白話摘要**：時間動機理論認為，一件事有多吸引人，取決於「覺得自己做得到嗎」「做完有多好」，以及「好處要等多久」「這個人有多受不了等待」。好處離現在越遠，吸引力就越低，所以遙遠的報告常常輸給眼前的娛樂，直到截止日逼近才反轉。這是一個理論，作者認為統合分析的結果支持它，但它的各個部分還沒有在同一個研究裡一起被檢驗過。
+> **白話摘要**：時間動機理論認為，一件事有多吸引人，取決於「覺得自己做得到嗎」「做完有多好」，以及「好處要等多久」「這個人有多受不了等待」。依這個理論，好處離現在越遠，吸引力就越低，所以遙遠的報告會輸給眼前的娛樂，直到截止日逼近才可能反轉。這是一個理論，作者認為統合分析的結果支持它，但它的各個部分還沒有在同一個研究裡一起被檢驗過。
 
 ## 定義與主張
 
@@ -39,7 +39,7 @@ updated: 2026-11-30
 - 對延遲的敏感度：[[impulsiveness-and-distractibility|衝動性與分心]]
 - 延遲：[[intention-action-gap|意圖—行動落差]]、[[goal-setting-and-deadlines|設定目標與截止日]]
 
-- TMT 預測神經質（焦慮）不會影響拖延 ⚪[理論推論] (Steel, 2007, PDF p. 8) "Of note, neuroticism is not expected to affect procrastination." 見 [[myth-anxiety-causes-procrastination|迷思：拖延是焦慮造成的]]。
+- TMT 預測神經質（焦慮）不會影響拖延 ⚪[理論推論] (Steel, 2007, PDF p. 8) "Of note, neuroticism is not expected to affect procrastination." 見 [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]。
 
 ## 證據
 

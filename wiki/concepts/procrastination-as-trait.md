@@ -9,14 +9,14 @@ updated: 2026-11-30
 
 # 拖延是一種人格特質
 
-> **白話摘要**：同一個人的拖延程度，隔了幾週甚至十年再測，結果都相當接近，所以研究者把拖延視為一種相對穩定的人格特質。它和「盡責性」這個人格特質關係特別密切。
+> **白話摘要**：同一群人的拖延程度隔了幾週再測，結果相當接近；一項研究隔了十年再測，結果也相當接近。所以研究者把拖延視為一種相對穩定的人格特質。它和「盡責性」這個人格特質關係特別密切。
 
 ## 證據
 
-- 雙胞胎研究：在某一個拖延相關題目上，約 22% 的變異和基因有關 🟡[單一研究] (相關) (Steel, 2007, PDF p. 3) ［原始研究：Arvey et al. 2003］ "The intraclass correlations for this item were .24 for identical twins and .13 for the fraternal twins, suggesting that approximately 22% of the variance on this item was associated with genetic factors."
+- 一項雙胞胎研究發現，在某一個拖延相關題目上，約 22% 的變異和基因有關 🟡[單一研究] (相關) (Steel, 2007, PDF p. 3) ［原始研究：Arvey et al. 2003］ "The intraclass correlations for this item were .24 for identical twins and .13 for the fraternal twins, suggesting that approximately 22% of the variance on this item was associated with genetic factors."
 - 短期穩定性：平均間隔 42 天的再測相關是 .73 🟢[統合分析] (縱貫相關) (Steel, 2007, PDF p. 3) "After an average span of 42 days between assessments, the average correlation was .73."（非正式統合分析：作者平均 9 個研究的再測相關，N = 928）
-  - 這 9 個研究的來源 🟢[統合分析] (描述) (Steel, 2007, PDF p. 3) "Nine short-term studies (N = 928) were located that had test–retest reliability data."
-- 長期穩定性：間隔 10 年的再測相關是 .77 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "With a hiatus of 10 years, the correlation was .77, a further indication that procrastination is sufficiently stable to be a trait."
+  - 這 9 個研究的來源；作者找到 9 個研究後取平均，沒有列在統合分析的表格裡。維持 🟢 是判斷後的決定，見 [[log|修改紀錄]] 🟢[統合分析] (描述) (Steel, 2007, PDF p. 3) "Nine short-term studies (N = 928) were located that had test–retest reliability data."
+- 長期穩定性：一項研究發現，間隔 10 年的再測相關是 .77 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "With a hiatus of 10 years, the correlation was .77, a further indication that procrastination is sufficiently stable to be a trait."
   - 這個研究的樣本 🟡[單一研究] (描述) (Steel, 2007, PDF p. 3) ［原始研究：Elliot 2002］ "In addition, Elliot (2002) managed to obtain long-term test–retest data for 281 participants who took the Adult Inventory of Procrastination."
 
 ## 和盡責性的關係
@@ -33,12 +33,13 @@ updated: 2026-11-30
 - 外向性（extraversion）：作者形容「極弱」 🟢[統合分析] (相關) (Steel, 2007, PDF p. 13) "For extraversion specifically, they are extremely weak, with a correlation of −.12 (K = 27)."
 - 開放性（openness to experience）：作者形容「微乎其微」 🟢[統合分析] (相關) (Steel, 2007, PDF p. 13) "Openness to experience shows a scant correlation of .03 (K = 16)."
 - 智力和性向：作者形容「低」 🟢[統合分析] (相關) (Steel, 2007, PDF p. 13) "Similarly, the relationship for intelligence/aptitude is low at .03 (K = 14)."
-- 神經質見 [[myth-anxiety-causes-procrastination|迷思：拖延是焦慮造成的]]。
+- 神經質見 [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]。
 
 ## 限制
 
 - 雙胞胎研究的估計只來自**單一題目**（請受試者評估自己是不是拖延者），不能推論成拖延整體的遺傳程度。
-- 「特質」代表相對穩定，不代表不能改變；年齡越大越少拖延，見 [[procrastination-prevalence|拖延有多普遍]]。
+- 雙胞胎研究的樣本只有男性 🟡[單一研究] (描述) (Steel, 2007, PDF p. 3) ［原始研究：Arvey et al. 2003］ "asked 118 identical and 93 fraternal male twins reared in the same family to indicate the degree to which they were procrastinators."
+- 年齡和拖延的負相關（見 [[procrastination-prevalence|拖延有多普遍]]）是比較不同年齡的人得到的，而且在群體層級不顯著，不能用來說明同一個人會隨年齡改變。
 
 ## 相關頁面
 

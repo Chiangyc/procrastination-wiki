@@ -8,6 +8,27 @@ updated: 2026-11-30
 
 > 新的紀錄加在最上面。格式見 `docs/ingest.md` §6。
 
+## 2026-11-30 edit | 依 AI 審查修正 Steel (2007) 相關頁面，並更新規則
+
+- 依據：`lint-report.md` 的「🧑‍⚖️ AI 審查」（25 個內容問題），由使用者決定處理方式
+- 改名：`myth-anxiety-causes-procrastination` → [[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]。重寫迷思，把焦慮性格（神經質，弱相關）和任務讓人焦慮（任務厭惡，r̄ = .40）分開說明，並補上害怕失敗（Table 3，r̄ = .18）。所有連結已更新，包括本檔較早紀錄裡的連結
+- 修改：
+  - 迷思：[[myth-perfectionism|迷思：完美主義是拖延的元兇]]（「延後完成而非開始」改成 Steel 轉述審稿人的看法；拿掉粗體並註明 −.03）、[[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]；兩個焦慮與完美主義迷思頁都補上 p. 19「弱相關的特質不該馬上被排除」
+  - 白話摘要：[[temporal-motivation-theory|時間動機理論]]、[[intention-action-gap|意圖—行動落差]]、[[procrastination-outcomes|拖延的影響：表現、健康與情緒]]、[[procrastination-as-trait|拖延是一種人格特質]]、[[impulsiveness-and-distractibility|衝動性與分心]]、[[task-aversiveness|任務厭惡]]、[[conscientiousness-and-self-control|盡責性與自我控制]]、[[procrastination-definition|拖延的定義]]、[[procrastination-prevalence|拖延有多普遍]]
+  - 策略：[[stimulus-control|刺激控制]]（刪除「與其靠意志力，不如改變環境」）、[[goal-setting-and-deadlines|設定目標與截止日]]
+  - 其他：雙胞胎研究補上「只有男性」、年齡改寫成跨人比較、補上兩處缺少的出處、來源頁補上任務延遲（task delay）
+  - 所有 🟡 行改成「一項研究發現……」的寫法（新規則）
+  - 主題頁 [[why-we-procrastinate|為什麼會拖延]]：摘要區分焦慮性格和任務焦慮；TMT 的「常常」改成理論說法
+  - `glossary.md`：新增評價焦慮、任務延遲；更新首次出現頁面
+- 判斷後維持現狀的決定：
+  - [[procrastination-as-trait|拖延是一種人格特質]] 的 9 個短期再測研究（平均 .73）**維持 🟢[統合分析]**，加註「作者找到 9 個研究後取平均，沒有列在統合分析表格裡」。理由：作者確實彙整了多個研究的結果，只是沒有走正式的統合分析程序
+  - 神經質在 PDF p. 11 和 p. 17 的不一致**維持在來源頁並列，不建爭議頁**。理由：兩種說法出自同一篇，等之後有其他來源再考慮
+- 規則更新：
+  - `docs/ingest.md`：互動式 ingest 的報告要附上概念頁和主題頁的白話摘要草稿，使用者確認後才寫入
+  - `docs/citation-and-tags.md`：🟡 要寫成「一項研究發現……」，不能寫成通則；跨人比較不能寫成個人變化
+  - `docs/lint-spec.md`：AI 審查範圍包括連到被審頁面的主題頁
+- 原因：AI 審查發現白話摘要和小結常把單一研究或理論寫成通則，所以把檢查往前移到 ingest 階段
+
 ## 2026-11-30 setup | 新增 scripts/lint.py
 
 - 新增：`scripts/lint.py`（依 `docs/lint-spec.md` §1 實作所有腳本檢查）
@@ -23,7 +44,7 @@ updated: 2026-11-30
   - 來源：[[steel-2007|Steel (2007)]]
   - 概念：[[procrastination-definition|拖延的定義]]、[[procrastination-prevalence|拖延有多普遍]]、[[procrastination-as-trait|拖延是一種人格特質]]、[[temporal-motivation-theory|時間動機理論]]、[[task-aversiveness|任務厭惡]]、[[impulsiveness-and-distractibility|衝動性與分心]]、[[conscientiousness-and-self-control|盡責性與自我控制]]、[[intention-action-gap|意圖—行動落差]]、[[procrastination-outcomes|拖延的影響：表現、健康與情緒]]
   - 策略：[[goal-setting-and-deadlines|設定目標與截止日]]、[[stimulus-control|刺激控制]]、[[other-strategies|其他改善策略]]
-  - 迷思：[[myth-perfectionism|迷思：完美主義是拖延的元兇]]、[[myth-anxiety-causes-procrastination|迷思：拖延是焦慮造成的]]、[[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]
+  - 迷思：[[myth-perfectionism|迷思：完美主義是拖延的元兇]]、[[myth-anxious-personality|迷思：容易焦慮的人才會拖延]]、[[myth-work-better-under-pressure|迷思：我在壓力下表現比較好]]
   - 主題：[[what-is-procrastination|拖延是什麼]]、[[why-we-procrastinate|為什麼會拖延]]、[[consequences-of-procrastination|拖延有什麼影響]]、[[improving-procrastination|可以怎麼改善]]
 - 修改：`index.md`（加入 19 頁）、`glossary.md`（加入 45 個術語）
 - 衝突：無（第一篇資料）

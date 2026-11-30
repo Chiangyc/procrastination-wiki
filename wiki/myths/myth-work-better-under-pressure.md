@@ -26,12 +26,12 @@ updated: 2026-11-30
 
 - 尋求刺激和拖延的相關很低 🟢[統合分析] (相關) (Steel, 2007, PDF p. 14) "As summarized, the average correlation with procrastination is .17 (K = 11)."
 - 作者形容：也許有一些拖延是為了刺激，但不多 ⚪[理論推論] (Steel, 2007, PDF p. 14) "Evidence has suggested that perhaps some procrastination is motivated by sensation seeking, but not very much."
-- 「期待在最後一刻做這件事的刺激感」這個理由，只有 6.4% 的學生認同 🟡[單一研究] (描述) (Steel, 2007, PDF p. 14) ［原始研究：Kachgal et al. 2001; Solomon & Rothblum 1984］ "It was not well endorsed, with only 6.4% of students responding positively to its most popular item, “Looked forward to the excitement of doing this task at the last minute.”"
+- 有研究發現，「期待在最後一刻做這件事的刺激感」這個理由，只有 6.4% 的學生認同 🟡[單一研究] (描述) (Steel, 2007, PDF p. 14) ［原始研究：Kachgal et al. 2001; Solomon & Rothblum 1984］ "It was not well endorsed, with only 6.4% of students responding positively to its most popular item, “Looked forward to the excitement of doing this task at the last minute.”"
 - 另一項研究中，「我喜歡在最後一刻做事的刺激和挑戰」是評分最低的拖延理由之一 🟡[單一研究] (描述) (Steel, 2007, PDF p. 14) ［原始研究：Froehlich 1987］ "Likewise, Froehlich (1987) found that one of the lowest rated reasons for procrastinating was “I like the excitement and challenge of doing things at the last minute.”"
 
 ### 壓力只是延後了
 
-- 拖延的學生學期初壓力較小，後期壓力較大，整體壓力也較大 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 15) ［原始研究：Tice & Baumeister 1997］ "tend to experience less stress early on, but more stress later on and more stress overall (Tice & Baumeister, 1997)."
+- 一項研究發現，拖延的學生學期初壓力較小，後期壓力較大，整體壓力也較大 🟡[單一研究] (縱貫相關) (Steel, 2007, PDF p. 15) ［原始研究：Tice & Baumeister 1997］ "tend to experience less stress early on, but more stress later on and more stress overall (Tice & Baumeister, 1997)."
 
 ### 理論上的另一種可能
 
@@ -40,7 +40,7 @@ updated: 2026-11-30
 
 ## 小結
 
-依 Steel (2007)，拖延和學業表現呈弱但一致的負相關，作者認為拖延從來沒有幫助；真正為了刺激而拖延的人也很少。拖延的學生整體壓力反而比較大。
+依 Steel (2007)，拖延和學業表現呈弱但一致的負相關，作者認為拖延從來沒有幫助；真正為了刺激而拖延的人也很少。一項追蹤整個學期的研究發現，拖延的學生整體壓力反而比較大。
 
 ## 相關頁面
 

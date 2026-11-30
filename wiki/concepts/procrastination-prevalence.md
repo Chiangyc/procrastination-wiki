@@ -9,18 +9,18 @@ updated: 2026-11-30
 
 # 拖延有多普遍
 
-> **白話摘要**：拖延在大學生之間非常普遍，成人也有不少人長期拖延。大多數拖延的人都希望自己少拖一點。年紀越大的人越少拖延，男女差異很小。
+> **白話摘要**：拖延在大學生之間非常普遍，成人也有不少人長期拖延。大多數拖延的人都希望自己少拖一點。年紀較大的人拖延較少（這是比較不同年齡的人，不是同一個人隨年齡改變），男女差異很小。
 
 ## 盛行率
 
-- 80%–95% 的大學生會拖延，約 75% 自認是拖延者，將近 50% 長期而且有問題地拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Ellis & Knaus 1977; O’Brien 2002; Potts 1987 等］ "Estimates indicate that 80%–95% of college students engage in procrastination (Ellis & Knaus, 1977; O’Brien, 2002), approximately 75% consider themselves procrastinators (Potts, 1987), and almost 50% procrastinate consistently and problematically (Day, Mensink, & O’Sullivan, 2000; Haycock, 1993; Micek, 1982; Onwuegbuzie, 2000a; Solomon & Rothblum, 1984)."
-- 學生自述拖延通常佔每天活動的三分之一以上，常見的形式是睡覺、玩樂或看電視 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Pychyl et al. 2000］ "The absolute amount of procrastination is considerable, with students reporting that it typically occupies over one third of their daily activities, often enacted through sleeping, playing, or TV watching (Pychyl, Lee, Thibodeau, & Blunt, 2000)."
-- 約 15%–20% 的成人長期拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Harriott & Ferrari 1996］ "In addition to being endemic during college, procrastination is also widespread in the general population, chronically affecting some 15%–20% of adults (J. Harriott & Ferrari, 1996; “Haven’t Filed Yet,” 2003)."
-- 超過 95% 的拖延者希望減少拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：O’Brien 2002］ "People most strongly characterize it as being bad, harmful, and foolish (Briody, 1980), and over 95% of procrastinators wish to reduce it (O’Brien, 2002)."
+- 有研究估計，80%–95% 的大學生會拖延，約 75% 自認是拖延者，將近 50% 長期而且有問題地拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Ellis & Knaus 1977; O’Brien 2002; Potts 1987 等］ "Estimates indicate that 80%–95% of college students engage in procrastination (Ellis & Knaus, 1977; O’Brien, 2002), approximately 75% consider themselves procrastinators (Potts, 1987), and almost 50% procrastinate consistently and problematically (Day, Mensink, & O’Sullivan, 2000; Haycock, 1993; Micek, 1982; Onwuegbuzie, 2000a; Solomon & Rothblum, 1984)."
+- 一項研究中，學生自述拖延通常佔每天活動的三分之一以上，常見的形式是睡覺、玩樂或看電視 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Pychyl et al. 2000］ "The absolute amount of procrastination is considerable, with students reporting that it typically occupies over one third of their daily activities, often enacted through sleeping, playing, or TV watching (Pychyl, Lee, Thibodeau, & Blunt, 2000)."
+- 有研究估計，約 15%–20% 的成人長期拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：Harriott & Ferrari 1996］ "In addition to being endemic during college, procrastination is also widespread in the general population, chronically affecting some 15%–20% of adults (J. Harriott & Ferrari, 1996; “Haven’t Filed Yet,” 2003)."
+- 一項研究發現，超過 95% 的拖延者希望減少拖延 🟡[單一研究] (描述) (Steel, 2007, PDF p. 1) ［原始研究：O’Brien 2002］ "People most strongly characterize it as being bad, harmful, and foolish (Briody, 1980), and over 95% of procrastinators wish to reduce it (O’Brien, 2002)."
 
 ## 年齡
 
-- 年齡越大越少拖延（未校正） 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "Initial uncorrected results are reported in Table 6, showing that indeed procrastination appears to decrease with age (r̄ = −.15, K = 16)."
+- 年紀較大的人拖延較少（未校正；比較不同年齡的人） 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "Initial uncorrected results are reported in Table 6, showing that indeed procrastination appears to decrease with age (r̄ = −.15, K = 16)."
 - 作者以 12 歲以上人口的年齡標準差校正全距限制（range restriction）後，相關變成「極強」（作者原文用語） 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "Correcting with a standard deviation based on those of age 12 and up (i.e., σ = 19.5 years; U.S. Census Bureau, 2000), the findings become extremely strong (r̄ = −.48)."
 - 但在群體層級（比較各樣本的平均）分析時，年齡的效果不顯著；作者認為可能是因為樣本年齡範圍仍然很窄 🟢[統合分析] (相關) (Steel, 2007, PDF p. 16) "The results, however, were not significant, ΔR2 = .01, F(1, 88) = .54, p = .47."
 
