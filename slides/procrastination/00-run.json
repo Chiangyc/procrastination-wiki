@@ -1,0 +1,24 @@
+{
+  "tag": "wiki-v1.4",
+  "commit": "a0e6bf60017260df2455b0af040a3277e7d891f4",
+  "created": "2026-12-01T00:48:51",
+  "questions": {
+    "是什麼": "what-is-procrastination",
+    "為什麼": "why-we-procrastinate",
+    "影響": "consequences-of-procrastination",
+    "怎麼改善": "improving-procrastination"
+  },
+  "core_debates": [
+    "tmt-vs-mood-regulation",
+    "procrastination-performance-link",
+    "procrastination-treatment-rcts"
+  ],
+  "thresholds": {
+    "g1_lines_per_question": 8,
+    "g2_cards_per_question": 6,
+    "pages_min": 12,
+    "pages_max": 16,
+    "pages_per_question_min": 2,
+    "content_ratio_warn": 0.5
+  }
+}

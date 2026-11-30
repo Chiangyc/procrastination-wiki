@@ -59,6 +59,8 @@ def expected_keys(script: dict, cards: dict, cites_order: list[str], bib: dict) 
                 e[f"s{n}.{f}"] = plain(s[f])
         for i, b in enumerate(s.get("blocks", [])):
             e[f"s{n}.b{i}"] = plain(b["text"])
+            if cards[b["card"]]["kind"] == "claim" and cards[b["card"]].get("cite"):
+                e[f"s{n}.b{i}.cite"] = sc.cite_display(cards[b["card"]]["cite"])
             if b.get("stat"):
                 e[f"s{n}.b{i}.stat"] = "；".join(b["stat"])
             if b.get("strength"):

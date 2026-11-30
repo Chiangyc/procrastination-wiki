@@ -21,6 +21,7 @@ EVIDENCE_LABEL = {
     "🔴[通俗說法]": ("red", "🔴 通俗說法"),
 }
 WEAKNESS = ["🔴[通俗說法]", "⚪[理論推論]", "🟡[單一研究]", "🟢[統合分析]"]   # 由弱到強
+QUESTIONS_FIXED = ["拖延是什麼？", "為什麼會拖延？", "拖延有什麼影響？", "可以怎麼改善？"]
 LEGEND = [
     ("green", "🟢 統合分析", "合併很多研究算出來的結果"),
     ("yellow", "🟡 單一研究", "來自一項或少數幾項研究"),
@@ -98,10 +99,15 @@ def render(script: dict, cards: dict, outline: dict) -> str:
                      f'<h2 data-key="s{n}.title">{inline(s["title"])}</h2>')
         if s.get("prompt"):
             parts.append(f'<p class="prompt" data-key="s{n}.prompt">{inline(s["prompt"])}</p>')
-        parts.append("</div>")
-
         blocks = s.get("blocks", [])
         claims = [cards[b["card"]] for b in blocks if cards[b["card"]]["kind"] == "claim"]
+        if style == "B" and claims:
+            weakest = min((c.get("evidence") for c in claims if c.get("evidence") in WEAKNESS), key=WEAKNESS.index, default=None)
+            if weakest:
+                parts.append(f'<div class="slide-tag"><span data-fixed>本頁最弱的證據</span>{tag_chip(weakest, None)}</div>')
+        if k == "cover" and s.get("transition"):
+            parts.append(f'<p class="subtitle" data-key="s{n}.transition">{inline(s["transition"])}</p>')
+        parts.append("</div>")
 
         def block_html(i: int, b: dict) -> str:
             c = cards[b["card"]]
@@ -112,14 +118,22 @@ def render(script: dict, cards: dict, outline: dict) -> str:
             if c["kind"] == "debate-frame":
                 return f'<div class="block frame region"><p data-key="{key}">{inline(b["text"])}</p></div>'
             chip = tag_chip(c.get("evidence"), c.get("design")) if (style == "A" and b.get("show_tag", True)) else ""
+            cls = "block claim hero region" if b.get("highlight") else "block claim region"
             extra = ""
             if b.get("stat"):
                 extra += f'<p class="stat"><span data-fixed>數據：</span><span data-key="{key}.stat">{esc("；".join(b["stat"]))}</span></p>'
             if b.get("strength"):
                 extra += f'<p class="stat"><span data-fixed>作者的形容：</span><span data-key="{key}.strength">{esc(b["strength"])}</span></p>'
-            return f'<div class="block claim region"><p data-key="{key}">{inline(b["text"])}</p>{extra}{chip and f"<div class=chips>{chip}</div>"}</div>'
+            who = f'<p class="who" data-key="{key}.cite">{esc(sc.cite_display(c["cite"]))}</p>' if c.get("cite") else ""
+            return f'<div class="{cls}"><p data-key="{key}">{inline(b["text"])}</p>{who}{extra}{chip and f"<div class=chips>{chip}</div>"}</div>'
 
-        if k == "guide":
+        if k == "guide" and style == "B":
+            qs = "".join(f'<li data-fixed>{esc(q)}</li>' for q in QUESTIONS_FIXED)
+            rows = "".join(f'<div class="lg"><span class="tag t-{c}" data-fixed>{esc(l)}</span><span data-fixed>{esc(t)}</span></div>' for c, l, t in LEGEND)
+            parts.append(f'<div class="body cols2 region"><ol class="qs">{qs}</ol>'
+                         f'<div class="legend"><h3 data-fixed>證據的標籤（每頁標出最弱的一種）</h3>{rows}'
+                         '<p class="note" data-fixed>💡 教學用例子是為了好懂而編的情境，不是研究內容。</p></div></div>')
+        elif k == "guide":
             rows = "".join(f'<div class="lg"><span class="tag t-{c}" data-fixed>{esc(l)}</span><span data-fixed>{esc(t)}</span></div>' for c, l, t in LEGEND)
             drows = "".join(f'<div class="lg"><span class="tag t-design" data-fixed>{esc(l)}</span><span data-fixed>{esc(t)}</span></div>' for l, t in DESIGN_LEGEND)
             parts.append(f'<div class="body cols region"><div class="card"><h3 data-fixed>證據的標籤</h3>{rows}</div>'
@@ -132,6 +146,10 @@ def render(script: dict, cards: dict, outline: dict) -> str:
             left = [(i, b) for i, b in enumerate(blocks) if (cards[b["card"]].get("debate") or "").endswith(":A")]
             right = [(i, b) for i, b in enumerate(blocks) if (cards[b["card"]].get("debate") or "").endswith(":B")]
             rest = [(i, b) for i, b in enumerate(blocks) if (i, b) not in left and (i, b) not in right]
+            lead = [x for x in rest if cards[x[1]["card"]]["kind"] == "claim"]
+            rest = [x for x in rest if x not in lead]
+            if lead:
+                parts.append(f'<div class="body lead region">{"".join(block_html(i, b) for i, b in lead)}</div>')
             parts.append('<div class="body vs region">'
                          f'<div class="side">{"".join(block_html(i, b) for i, b in left)}</div>'
                          '<div class="mid" data-fixed>並列</div>'
@@ -139,17 +157,13 @@ def render(script: dict, cards: dict, outline: dict) -> str:
             parts.append(f'<div class="body region">{"".join(block_html(i, b) for i, b in rest)}</div>')
         else:
             main = [(i, b) for i, b in enumerate(blocks) if cards[b["card"]]["kind"] != "idea"]
+            main = [x for x in main if x[1].get("highlight")] + [x for x in main if not x[1].get("highlight")]
             ideas = [(i, b) for i, b in enumerate(blocks) if cards[b["card"]]["kind"] == "idea"]
             if ideas and main:
                 parts.append(f'<div class="body cols region"><div>{"".join(block_html(i, b) for i, b in main)}</div>'
                              f'<div>{"".join(block_html(i, b) for i, b in ideas)}</div></div>')
             else:
                 parts.append(f'<div class="body region">{"".join(block_html(i, b) for i, b in main + ideas)}</div>')
-
-        if style == "B" and claims:
-            weakest = min((c.get("evidence") for c in claims if c.get("evidence") in WEAKNESS), key=WEAKNESS.index, default=None)
-            if weakest:
-                parts.append(f'<div class="slide-tag region"><span data-fixed>本頁最弱的證據：</span>{tag_chip(weakest, None)}</div>')
 
         terms = s.get("terms", [])
         if terms:
@@ -158,7 +172,7 @@ def render(script: dict, cards: dict, outline: dict) -> str:
                 f'<span data-key="s{n}.t{j}.def">{esc(cards[t]["definition"])}</span></div>'
                 for j, t in enumerate(terms))
             parts.append(f'<div class="terms region"><span class="label" data-fixed>名詞解釋</span>{items}</div>')
-        if s.get("transition"):
+        if s.get("transition") and k != "cover":
             parts.append(f'<p class="transition region" data-key="s{n}.transition">{inline(s["transition"])}</p>')
 
         cites = "；".join(sc.cite_display(c) for c in s.get("footer_cites", []))
@@ -180,52 +194,78 @@ TEMPLATE = """<!DOCTYPE html>
 <meta name="generator" content="scripts/slides_render.py" data-meta="{{META}}">
 <title>{{TITLE}}</title>
 <style>
-  :root { --bg:#f6f3ee; --paper:#fffdf9; --ink:#22252b; --muted:#5d6470; --line:#e2ddd3; --accent:#c8553d; --accent-soft:#f6e3dc;
-          --green:#2f7d4f; --green-bg:#e3f1e8; --yellow:#8a6100; --yellow-bg:#fbf0d4; --white:#4b5563; --white-bg:#eceef1;
-          --red:#b3261e; --red-bg:#fbe3e1; --idea:#3d5a9e; --idea-bg:#e6ecf8; --bar:44px; }
+  :root { --bg:#fbf6ee; --paper:#fffaf3; --ink:#2b2622; --muted:#7a6f66; --line:#ecdfcf; --accent:#d9653b; --accent-soft:#fbe6da;
+          --green:#2f7d4f; --green-bg:#e3f1e8; --yellow:#8a6100; --yellow-bg:#fbf0d4; --white:#5b5550; --white-bg:#efe9e2;
+          --red:#b3261e; --red-bg:#fbe3e1; --idea:#3d6a8e; --idea-bg:#e8f0f5; --bar:44px; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html, body { height:100%; background:#2b2d31; }
   body { font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",sans-serif; color:var(--ink);
          display:flex; flex-direction:column; align-items:center; justify-content:flex-start; overflow:hidden; }
   .deck { position:relative; width:min(100vw, calc((100vh - var(--bar)) * 16 / 9)); aspect-ratio:16/9; container-type:inline-size; flex:none; }
-  .slide { position:absolute; inset:0; background:var(--bg); padding:4.5% 6% 7.5%; display:none; flex-direction:column; gap:.7em;
-           font-size:1.45cqw; line-height:1.6; overflow:hidden; }
+  .slide { position:absolute; inset:0; background:var(--bg); padding:4.2% 7% 7.5%; display:none; flex-direction:column; gap:1em;
+           font-size:1.42cqw; line-height:1.65; overflow:hidden; }
   .slide.active { display:flex; }
-  .kicker { color:var(--accent); font-weight:700; letter-spacing:.08em; font-size:.75em; }
-  h2 { font-size:1.65em; line-height:1.3; }
-  h3 { font-size:1em; margin-bottom:.4em; }
-  .prompt { color:var(--idea); font-weight:600; margin-top:.3em; }
-  .transition { color:var(--muted); font-style:italic; }
-  .body { display:flex; flex-direction:column; gap:.6em; min-height:0; }
-  .cols { display:grid; grid-template-columns:1.4fr 1fr; gap:1.2em; align-items:start; }
-  .cols > div { display:flex; flex-direction:column; gap:.6em; }
-  .vs { display:grid; grid-template-columns:1fr auto 1fr; gap:1em; align-items:stretch; }
-  .vs .side { display:flex; flex-direction:column; gap:.6em; }
-  .vs .mid { align-self:center; color:var(--muted); font-weight:700; font-size:.85em; }
-  .block { background:var(--paper); border:1px solid var(--line); border-radius:.6em; padding:.65em .9em; }
-  .claim p { margin-bottom:.25em; }
-  .stat { font-size:.82em; color:var(--muted); }
+  .head { position:relative; padding-right:14em; }
+  .k-cover .head, .k-guide .head, .k-references .head { padding-right:0; }
+  .kicker { color:var(--accent); font-weight:700; letter-spacing:.12em; font-size:.72em; }
+  h2 { font-size:2.15em; line-height:1.4; letter-spacing:.01em; padding-bottom:.05em; }
+  .slide > .head { flex:none; }
+  .k-content > .head + .body, .k-debate > .head + .body { margin-top:auto; }
+  .k-debate > .body + .vs { margin-top:.4em; }
+  .k-content > :nth-last-child(2), .k-debate > :nth-last-child(2) { margin-bottom:auto; }
+  h3 { font-size:.95em; margin-bottom:.5em; color:var(--muted); }
+  .prompt { color:var(--accent); font-size:1.02em; margin-top:.35em; }
+  .transition { color:var(--accent); font-size:1em; font-weight:600; }
+  .transition::before { content:"→  "; }
+  .slide-tag { position:absolute; top:0; right:0; display:flex; gap:.6em; align-items:center; font-size:1em; color:var(--ink); }
+  .slide-tag .tag { font-size:.95em; padding:.15em .8em; }
+  .t-white { border:1px solid #b9b0a6; }
+  .body { display:flex; flex-direction:column; gap:.75em; min-height:0; }
+  .cols { display:grid; grid-template-columns:1.5fr 1fr; gap:2.2em; align-items:start; }
+  .cols > div { display:flex; flex-direction:column; gap:.75em; }
+  .cols2 { display:grid; grid-template-columns:1fr 1.1fr; gap:3em; align-items:start; margin-top:.6em; }
+  .vs { display:grid; grid-template-columns:1fr auto 1fr; gap:1.4em; align-items:stretch; }
+  .vs .side { display:flex; flex-direction:column; gap:.6em; background:var(--paper); border-radius:1em; padding:1em 1.2em; }
+  .vs .mid { align-self:center; color:var(--accent); font-weight:700; font-size:.85em; }
+  .claim { padding-left:1em; position:relative; }
+  .claim::before { content:""; position:absolute; left:0; top:.68em; width:.38em; height:.38em; border-radius:50%; background:var(--accent); opacity:.55; }
+  .vs .claim { padding-left:0; } .vs .claim::before { display:none; }
+  .claim p { margin-bottom:.15em; }
+  .hero { padding-left:0; padding-bottom:.3em; }
+  .hero::before, .lead .claim::before { display:none; }
+  .lead .claim { padding-left:0; }
+  .lead .claim > p:first-child { font-size:1.3em; font-weight:700; }
+  .hero > p:first-child { font-size:1.45em; font-weight:700; line-height:1.45; }
+  .stat { font-size:.8em; color:var(--muted); }
+  .who { font-size:.72em; color:var(--muted); letter-spacing:.02em; }
+  .hero .who { font-size:.7em; }
   .stat span[data-fixed] { font-weight:700; }
   .chips { display:flex; gap:.4em; flex-wrap:wrap; }
-  .tag { display:inline-block; font-size:.72em; font-weight:700; padding:.05em .55em; border-radius:999px; white-space:nowrap; }
+  .tag { display:inline-block; font-size:.78em; font-weight:700; padding:.08em .7em; border-radius:999px; white-space:nowrap; }
   .t-green{color:var(--green);background:var(--green-bg)} .t-yellow{color:var(--yellow);background:var(--yellow-bg)}
   .t-white{color:var(--white);background:var(--white-bg)} .t-red{color:var(--red);background:var(--red-bg)}
   .t-design{color:var(--muted);border:1px solid var(--line);background:transparent}
-  .idea { background:var(--idea-bg); border:1px dashed var(--idea); }
-  .idea .label, .terms .label { display:block; color:var(--idea); font-weight:700; font-size:.78em; margin-bottom:.2em; }
-  .frame { background:transparent; border:0; border-left:.3em solid var(--yellow); border-radius:0; font-size:.9em; color:var(--muted); }
-  .terms { background:var(--paper); border:1px solid var(--line); border-radius:.6em; padding:.5em .9em; font-size:.85em; }
+  .idea { background:var(--idea-bg); border-radius:1em; padding:.9em 1.1em; }
+  .idea .label, .terms .label { display:block; color:var(--idea); font-weight:700; font-size:.85em; margin-bottom:.25em; }
+  .idea p { font-size:.95em; }
+  .frame { font-size:.88em; color:var(--muted); }
+  .terms { font-size:.92em; color:#4f4741; max-width:52em; }
   .terms .term { display:flex; gap:.6em; }
-  .slide-tag { font-size:.8em; color:var(--muted); display:flex; gap:.5em; align-items:center; }
-  .lg { display:flex; gap:.8em; align-items:center; margin:.35em 0; font-size:.92em; }
-  .card { background:var(--paper); border:1px solid var(--line); border-radius:.6em; padding:.8em 1em; }
-  .note { color:var(--muted); font-size:.9em; }
-  .refs { list-style:none; display:grid; gap:.7em; font-size:.8em; }
+  .terms .term b { color:var(--ink); white-space:nowrap; }
+  .qs { list-style:none; counter-reset:q; display:flex; flex-direction:column; gap:.7em; }
+  .qs li { counter-increment:q; font-size:1.35em; font-weight:700; }
+  .qs li::before { content:counter(q); display:inline-block; width:1.6em; height:1.6em; line-height:1.6em; text-align:center; margin-right:.6em;
+                   border-radius:50%; background:var(--accent-soft); color:var(--accent); font-size:.8em; }
+  .lg { display:flex; gap:.8em; align-items:center; margin:.45em 0; font-size:.92em; }
+  .card { background:var(--paper); border-radius:1em; padding:.9em 1.1em; }
+  .note { color:var(--muted); font-size:.85em; margin-top:.8em; }
+  .refs { list-style:none; display:grid; gap:.8em; font-size:.8em; }
   .refs li { padding-left:2em; text-indent:-2em; }
-  .k-cover { justify-content:center; background:linear-gradient(135deg,#f6f3ee 0%,#f0e2d8 100%); }
-  .k-cover h2 { font-size:2.5em; }
-  .foot { position:absolute; left:6%; right:6%; bottom:2.8%; display:flex; justify-content:space-between; gap:2em;
-          font-size:.62em; color:var(--muted); border-top:1px solid var(--line); padding-top:.45em; }
+  .k-cover { justify-content:center; background:radial-gradient(circle at 80% 20%, #fbe1cf 0%, #fbf6ee 55%); }
+  .k-cover h2 { font-size:3.1em; }
+  .subtitle { color:var(--muted); font-size:1.3em; margin-top:.5em; }
+  .foot { position:absolute; left:7%; right:7%; bottom:2.8%; display:flex; justify-content:space-between; gap:2em;
+          font-size:.6em; color:var(--muted); }
   .foot .src span[data-fixed] { font-weight:700; }
   .nav { flex:none; height:var(--bar); display:flex; gap:8px; align-items:center; justify-content:center; color:#cfd2d8;
          font:13px/1 -apple-system,"PingFang TC",sans-serif; }

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="scripts/slides_render.py" data-meta="{&quot;tag_style&quot;: &quot;B&quot;}">
+<title>「等一下再做」：拖延的心理學</title>
+<style>
+  :root { --bg:#fbf6ee; --paper:#fffaf3; --ink:#2b2622; --muted:#7a6f66; --line:#ecdfcf; --accent:#d9653b; --accent-soft:#fbe6da;
+          --green:#2f7d4f; --green-bg:#e3f1e8; --yellow:#8a6100; --yellow-bg:#fbf0d4; --white:#5b5550; --white-bg:#efe9e2;
+          --red:#b3261e; --red-bg:#fbe3e1; --idea:#3d6a8e; --idea-bg:#e8f0f5; --bar:44px; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; background:#2b2d31; }
+  body { font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",sans-serif; color:var(--ink);
+         display:flex; flex-direction:column; align-items:center; justify-content:flex-start; overflow:hidden; }
+  .deck { position:relative; width:min(100vw, calc((100vh - var(--bar)) * 16 / 9)); aspect-ratio:16/9; container-type:inline-size; flex:none; }
+  .slide { position:absolute; inset:0; background:var(--bg); padding:4.2% 7% 7.5%; display:none; flex-direction:column; gap:1em;
+           font-size:1.42cqw; line-height:1.65; overflow:hidden; }
+  .slide.active { display:flex; }
+  .head { position:relative; padding-right:14em; }
+  .k-cover .head, .k-guide .head, .k-references .head { padding-right:0; }
+  .kicker { color:var(--accent); font-weight:700; letter-spacing:.12em; font-size:.72em; }
+  h2 { font-size:2.15em; line-height:1.4; letter-spacing:.01em; padding-bottom:.05em; }
+  .slide > .head { flex:none; }
+  .k-content > .head + .body, .k-debate > .head + .body { margin-top:auto; }
+  .k-debate > .body + .vs { margin-top:.4em; }
+  .k-content > :nth-last-child(2), .k-debate > :nth-last-child(2) { margin-bottom:auto; }
+  h3 { font-size:.95em; margin-bottom:.5em; color:var(--muted); }
+  .prompt { color:var(--accent); font-size:1.02em; margin-top:.35em; }
+  .transition { color:var(--accent); font-size:1em; font-weight:600; }
+  .transition::before { content:"→  "; }
+  .slide-tag { position:absolute; top:0; right:0; display:flex; gap:.6em; align-items:center; font-size:1em; color:var(--ink); }
+  .slide-tag .tag { font-size:.95em; padding:.15em .8em; }
+  .t-white { border:1px solid #b9b0a6; }
+  .body { display:flex; flex-direction:column; gap:.75em; min-height:0; }
+  .cols { display:grid; grid-template-columns:1.5fr 1fr; gap:2.2em; align-items:start; }
+  .cols > div { display:flex; flex-direction:column; gap:.75em; }
+  .cols2 { display:grid; grid-template-columns:1fr 1.1fr; gap:3em; align-items:start; margin-top:.6em; }
+  .vs { display:grid; grid-template-columns:1fr auto 1fr; gap:1.4em; align-items:stretch; }
+  .vs .side { display:flex; flex-direction:column; gap:.6em; background:var(--paper); border-radius:1em; padding:1em 1.2em; }
+  .vs .mid { align-self:center; color:var(--accent); font-weight:700; font-size:.85em; }
+  .claim { padding-left:1em; position:relative; }
+  .claim::before { content:""; position:absolute; left:0; top:.68em; width:.38em; height:.38em; border-radius:50%; background:var(--accent); opacity:.55; }
+  .vs .claim { padding-left:0; } .vs .claim::before { display:none; }
+  .claim p { margin-bottom:.15em; }
+  .hero { padding-left:0; padding-bottom:.3em; }
+  .hero::before, .lead .claim::before { display:none; }
+  .lead .claim { padding-left:0; }
+  .lead .claim > p:first-child { font-size:1.3em; font-weight:700; }
+  .hero > p:first-child { font-size:1.45em; font-weight:700; line-height:1.45; }
+  .stat { font-size:.8em; color:var(--muted); }
+  .who { font-size:.72em; color:var(--muted); letter-spacing:.02em; }
+  .hero .who { font-size:.7em; }
+  .stat span[data-fixed] { font-weight:700; }
+  .chips { display:flex; gap:.4em; flex-wrap:wrap; }
+  .tag { display:inline-block; font-size:.78em; font-weight:700; padding:.08em .7em; border-radius:999px; white-space:nowrap; }
+  .t-green{color:var(--green);background:var(--green-bg)} .t-yellow{color:var(--yellow);background:var(--yellow-bg)}
+  .t-white{color:var(--white);background:var(--white-bg)} .t-red{color:var(--red);background:var(--red-bg)}
+  .t-design{color:var(--muted);border:1px solid var(--line);background:transparent}
+  .idea { background:var(--idea-bg); border-radius:1em; padding:.9em 1.1em; }
+  .idea .label, .terms .label { display:block; color:var(--idea); font-weight:700; font-size:.85em; margin-bottom:.25em; }
+  .idea p { font-size:.95em; }
+  .frame { font-size:.88em; color:var(--muted); }
+  .terms { font-size:.92em; color:#4f4741; max-width:52em; }
+  .terms .term { display:flex; gap:.6em; }
+  .terms .term b { color:var(--ink); white-space:nowrap; }
+  .qs { list-style:none; counter-reset:q; display:flex; flex-direction:column; gap:.7em; }
+  .qs li { counter-increment:q; font-size:1.35em; font-weight:700; }
+  .qs li::before { content:counter(q); display:inline-block; width:1.6em; height:1.6em; line-height:1.6em; text-align:center; margin-right:.6em;
+                   border-radius:50%; background:var(--accent-soft); color:var(--accent); font-size:.8em; }
+  .lg { display:flex; gap:.8em; align-items:center; margin:.45em 0; font-size:.92em; }
+  .card { background:var(--paper); border-radius:1em; padding:.9em 1.1em; }
+  .note { color:var(--muted); font-size:.85em; margin-top:.8em; }
+  .refs { list-style:none; display:grid; gap:.8em; font-size:.8em; }
+  .refs li { padding-left:2em; text-indent:-2em; }
+  .k-cover { justify-content:center; background:radial-gradient(circle at 80% 20%, #fbe1cf 0%, #fbf6ee 55%); }
+  .k-cover h2 { font-size:3.1em; }
+  .subtitle { color:var(--muted); font-size:1.3em; margin-top:.5em; }
+  .foot { position:absolute; left:7%; right:7%; bottom:2.8%; display:flex; justify-content:space-between; gap:2em;
+          font-size:.6em; color:var(--muted); }
+  .foot .src span[data-fixed] { font-weight:700; }
+  .nav { flex:none; height:var(--bar); display:flex; gap:8px; align-items:center; justify-content:center; color:#cfd2d8;
+         font:13px/1 -apple-system,"PingFang TC",sans-serif; }
+  .nav button { background:#44474e; color:#fff; border:0; border-radius:6px; padding:7px 11px; cursor:pointer; font-size:13px; }
+  .progress { position:absolute; left:0; bottom:0; height:.35%; background:var(--accent); }
+  @media print {
+    @page { size:1280px 720px; margin:0; }
+    html, body { background:#fff; height:auto; overflow:visible; display:block; }
+    .deck { width:1280px; aspect-ratio:auto; }
+    .slide { position:relative; display:flex !important; width:1280px; height:720px; page-break-after:always; break-after:page; }
+    .nav, .progress { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+<section class="slide k-cover" data-n="1"><div class="head region"><div class="kicker" data-key="s1.section">開場</div><h2 data-key="s1.title">「等一下再做」：拖延的心理學</h2><p class="subtitle" data-key="s1.transition">是什麼、為什麼、有什麼影響、可以怎麼辦</p></div><div class="body region"></div><div class="foot region"><span></span><span class="pg" data-fixed>1 / 15</span></div></section>
+<section class="slide k-guide" data-n="2"><div class="head region"><div class="kicker" data-key="s2.section">開場</div><h2 data-key="s2.title">今天想回答四個問題</h2></div><div class="body cols2 region"><ol class="qs"><li data-fixed>拖延是什麼？</li><li data-fixed>為什麼會拖延？</li><li data-fixed>拖延有什麼影響？</li><li data-fixed>可以怎麼改善？</li></ol><div class="legend"><h3 data-fixed>證據的標籤（每頁標出最弱的一種）</h3><div class="lg"><span class="tag t-green" data-fixed>🟢 統合分析</span><span data-fixed>合併很多研究算出來的結果</span></div><div class="lg"><span class="tag t-yellow" data-fixed>🟡 單一研究</span><span data-fixed>來自一項或少數幾項研究</span></div><div class="lg"><span class="tag t-white" data-fixed>⚪ 理論推論</span><span data-fixed>作者的主張、定義或推測</span></div><div class="lg"><span class="tag t-red" data-fixed>🔴 通俗說法</span><span data-fixed>一般說法，沒有研究支持</span></div><p class="note" data-fixed>💡 教學用例子是為了好懂而編的情境，不是研究內容。</p></div></div><p class="transition region" data-key="s2.transition">每一頁會標出證據有多強，先看看顏色代表什麼。</p><div class="foot region"><span></span><span class="pg" data-fixed>2 / 15</span></div></section>
+<section class="slide k-content" data-n="3"><div class="head region"><div class="kicker" data-key="s3.section">是什麼</div><h2 data-key="s3.title">拖延到底是什麼？</h2><p class="prompt" data-key="s3.prompt">上一次你把事情拖到最後，是因為不想做嗎？</p><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body cols region"><div><div class="block claim hero region"><p data-key="s3.b0">Steel 綜合以上要素提出的定義：自願延後原本打算做的事，即使預期延後會讓自己更糟</p><p class="who" data-key="s3.b0.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s3.b1">拖延和打算付出的努力幾乎無關：拖延者打算做的和別人一樣多，甚至更多</p><p class="who" data-key="s3.b1.cite">Steel (2007)</p></div></div><div><div class="block idea region"><span class="label" data-fixed>💡 教學用例子，非研究內容</span><p data-key="s3.b2">小美打算這週末寫完報告，也知道拖到週日晚上會很趕。週六她還是先追了劇，報告留到最後一晚。她不是不想寫，而是「明明打算做、也知道延後不好，卻還是延後了」。</p></div></div></div><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s3.foot">Steel (2007)</span></span><span class="pg" data-fixed>3 / 15</span></div></section>
+<section class="slide k-content" data-n="4"><div class="head region"><div class="kicker" data-key="s4.section">是什麼</div><h2 data-key="s4.title">只有我這樣嗎？</h2><p class="prompt" data-key="s4.prompt">先猜猜看：身邊有多少人會拖延？</p><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body region"><div class="block claim hero region"><p data-key="s4.b0">有研究估計，80%–95% 的大學生會拖延，約 75% 自認是拖延者，將近 50% 長期而且有問題地拖延</p><p class="who" data-key="s4.b0.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s4.b1">有研究估計，約 15%–20% 的成人長期拖延</p><p class="who" data-key="s4.b1.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s4.b2">作者指出，拖延盛行率的測量全部來自自評</p><p class="who" data-key="s4.b2.cite">Rozental &amp; Carlbring (2014)</p></div></div><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s4.foot">Steel (2007)；Rozental &amp; Carlbring (2014)</span></span><span class="pg" data-fixed>4 / 15</span></div></section>
+<section class="slide k-content" data-n="5"><div class="head region"><div class="kicker" data-key="s5.section">為什麼</div><h2 data-key="s5.title">什麼樣的事最容易被拖？</h2><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-yellow" data-fixed>🟡 單一研究</span></div></div><div class="body region"><div class="block claim hero region"><p data-key="s5.b0">越討厭一件事、越覺得它費力或令人焦慮，就越會拖延</p><p class="who" data-key="s5.b0.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s5.b1">有實驗研究發現，把任務弄得越無聊、越困難，人越可能延後去做</p><p class="who" data-key="s5.b1.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s5.b2">容易分心的程度和拖延的平均相關，作者形容「大」而且「極為一致」</p><p class="who" data-key="s5.b2.cite">Steel (2007)</p></div></div><div class="terms region"><span class="label" data-fixed>名詞解釋</span><div class="term"><b data-key="s5.t0.name">相關（correlation）</b><span data-key="s5.t0.def">兩件事常常一起出現或一起變化，例如一個比較高時，另一個也比較高（或比較低）；相關不代表其中一件造成另一件</span></div></div><p class="transition region" data-key="s5.transition">想想你最常拖的是哪一種事。</p><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s5.foot">Steel (2007)</span></span><span class="pg" data-fixed>5 / 15</span></div></section>
+<section class="slide k-content" data-n="6"><div class="head region"><div class="kicker" data-key="s6.section">為什麼</div><h2 data-key="s6.title">解釋一：時間動機理論</h2><p class="prompt" data-key="s6.prompt">為什麼明天的事，總是比今天的事好做？</p><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body cols region"><div><div class="block claim hero region"><p data-key="s6.b1">隨著時間推進、延遲變短，原本的意圖可能突然改變，轉而追求較小但較快到手的獎勵</p><p class="who" data-key="s6.b1.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s6.b0">時間動機理論（Temporal Motivation Theory, TMT）由 Steel 和 König (2006) 提出，主要結合了期望理論（expectancy theory）和雙曲折扣（hyperbolic discounting）</p><p class="who" data-key="s6.b0.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s6.b2">TMT 的各個變項已分別被檢驗，但還沒有在同一個研究裡一起檢驗過</p><p class="who" data-key="s6.b2.cite">Steel (2007)</p></div></div><div><div class="block idea region"><span class="label" data-fixed>💡 教學用例子，非研究內容</span><p data-key="s6.b3">阿哲的期末報告一個月後才要交。今晚朋友約他打球，打球的快樂就在眼前，報告的好處卻遠在一個月後。他想「下週再開始也來得及」。結果每一週都是同樣的比較，直到截止日前幾天，報告的壓力終於大過打球的吸引力。</p></div></div></div><div class="terms region"><span class="label" data-fixed>名詞解釋</span><div class="term"><b data-key="s6.t0.name">期望理論（expectancy theory）</b><span data-key="s6.t0.def">TMT 的理論來源之一</span></div><div class="term"><b data-key="s6.t1.name">雙曲折扣（hyperbolic discounting）</b><span data-key="s6.t1.def">獎勵的主觀價值隨延遲快速下降</span></div></div><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s6.foot">Steel (2007)</span></span><span class="pg" data-fixed>6 / 15</span></div></section>
+<section class="slide k-content" data-n="7"><div class="head region"><div class="kicker" data-key="s7.section">為什麼</div><h2 data-key="s7.title">解釋二：情緒調節觀點</h2><p class="prompt" data-key="s7.prompt">有沒有過：一打開報告就覺得煩，然後就去滑手機？</p><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body cols region"><div><div class="block claim hero region"><p data-key="s7.b0">核心主張：拖延是一種自我調節失敗，短期情緒修復和情緒調節被放在長期目標之前</p><p class="who" data-key="s7.b0.cite">Sirois &amp; Pychyl (2013)</p></div><div class="block claim region"><p data-key="s7.b1">一項實驗中，被誘發負面情緒的受試者花比較多時間拖延</p><p class="who" data-key="s7.b1.cite">Sirois &amp; Pychyl (2013)</p></div></div><div><div class="block idea region"><span class="label" data-fixed>💡 教學用例子，非研究內容</span><p data-key="s7.b2">小庭打開報告檔案，想到還有好多沒寫，心裡一陣煩躁。她關掉檔案去看影片，心情馬上輕鬆了一點。可是到了晚上，她想到報告還是沒動，心情反而比下午更差，也更不想打開檔案了。</p></div></div></div><div class="terms region"><span class="label" data-fixed>名詞解釋</span><div class="term"><b data-key="s7.t0.name">自我調節失敗（self-regulatory failure）</b><span data-key="s7.t0.def">無法讓行為符合自己的目標</span></div><div class="term"><b data-key="s7.t1.name">情緒修復（mood repair）</b><span data-key="s7.t1.def">先做讓心情變好的事</span></div><div class="term"><b data-key="s7.t2.name">情緒調節（emotion regulation）</b><span data-key="s7.t2.def">調整自己情緒的歷程</span></div><div class="term"><b data-key="s7.t3.name">實驗（experiment）</b><span data-key="s7.t3.def">研究者主動安排條件（例如把參與者隨機分組），再比較不同條件的結果；設計得好時，比較能用來推論因果</span></div></div><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s7.foot">Sirois &amp; Pychyl (2013)</span></span><span class="pg" data-fixed>7 / 15</span></div></section>
+<section class="slide k-debate" data-n="8"><div class="head region"><div class="kicker" data-key="s8.section">為什麼</div><h2 data-key="s8.title">兩種解釋，各看到了什麼？</h2><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body vs region"><div class="side"><div class="block claim region"><p data-key="s8.b1">拖延的相關因素可以用期望、價值、對延遲的敏感度和延遲四個變項整合</p><p class="who" data-key="s8.b1.cite">Steel (2007)</p></div></div><div class="mid" data-fixed>並列</div><div class="side"><div class="block claim region"><p data-key="s8.b2">拖延是短期情緒修復被放在長期目標之前</p><p class="who" data-key="s8.b2.cite">Sirois &amp; Pychyl (2013)</p></div></div></div><div class="body region"><div class="block frame region"><p data-key="s8.b0"><b>性質</b>：這是比較兩篇文章整理出的差異，兩篇作者之間沒有直接爭論。</p></div></div><p class="transition region" data-key="s8.transition">下一頁換個問題：常聽到的那個理由，是真的嗎？</p><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s8.foot">Steel (2007)；Sirois &amp; Pychyl (2013)</span></span><span class="pg" data-fixed>8 / 15</span></div></section>
+<section class="slide k-content" data-n="9"><div class="head region"><div class="kicker" data-key="s9.section">為什麼</div><h2 data-key="s9.title">完美主義是拖延的元兇嗎？</h2><p class="prompt" data-key="s9.prompt">很多人說「我拖延是因為太追求完美」，研究怎麼看？</p><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body region"><div class="block claim hero region"><p data-key="s9.b0">自我與他人導向的完美主義和拖延幾乎無關（依慣例判斷）</p><p class="who" data-key="s9.b0.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s9.b1">只有「社會期許的完美主義」（認為重要他人對自己設下標準）和拖延有弱相關，這項是和其他害怕失敗的指標一起分析的</p><p class="who" data-key="s9.b1.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s9.b2">Steel 在註腳中轉述一位審稿人的看法：完美主義者也許不會延後「開始」，但可能延後「完成」</p><p class="who" data-key="s9.b2.cite">Steel (2007)</p></div></div><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s9.foot">Steel (2007)</span></span><span class="pg" data-fixed>9 / 15</span></div></section>
+<section class="slide k-debate" data-n="10"><div class="head region"><div class="kicker" data-key="s10.section">影響</div><h2 data-key="s10.title">拖延會讓成績變差嗎？</h2><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body vs region"><div class="side"><div class="block claim region"><p data-key="s10.b1">拖延和學業表現呈「弱但一致的負相關」</p><p class="who" data-key="s10.b1.cite">Steel (2007)</p></div></div><div class="mid" data-fixed>並列</div><div class="side"><div class="block claim region"><p data-key="s10.b2">作者形容同一個平均相關為「小而且不一致」（引用 Steel 在 2007 年發表的統合分析數字）</p><p class="who" data-key="s10.b2.cite">Rozental &amp; Carlbring (2014)</p></div></div></div><div class="body region"><div class="block frame region"><p data-key="s10.b0"><b>性質</b>：這是比較兩篇文章整理出的差異，兩篇作者之間沒有直接爭論。</p></div></div><div class="terms region"><span class="label" data-fixed>名詞解釋</span><div class="term"><b data-key="s10.t0.name">相關（correlation）</b><span data-key="s10.t0.def">兩件事常常一起出現或一起變化，例如一個比較高時，另一個也比較高（或比較低）；相關不代表其中一件造成另一件</span></div></div><p class="transition region" data-key="s10.transition">這題的答案，沒有想像中簡單。</p><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s10.foot">Steel (2007)；Rozental &amp; Carlbring (2014)</span></span><span class="pg" data-fixed>10 / 15</span></div></section>
+<section class="slide k-content" data-n="11"><div class="head region"><div class="kicker" data-key="s11.section">影響</div><h2 data-key="s11.title">「我壓力越大越能衝」是真的嗎？</h2><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body region"><div class="block claim hero region"><p data-key="s11.b0">作者轉述近年研究指出，「壓力能提升表現」這種喚起觀點沒有根據</p><p class="who" data-key="s11.b0.cite">Sirois &amp; Pychyl (2013)</p></div><div class="block claim region"><p data-key="s11.b1">作者進一步主張，這種說法往往只是拖延後為了保住面子的事後藉口</p><p class="who" data-key="s11.b1.cite">Sirois &amp; Pychyl (2013)</p></div><div class="block claim region"><p data-key="s11.b2">一項研究在整個學期重複測量，發現拖延的學生學期初壓力較小，後期壓力較大，整體壓力也較大</p><p class="who" data-key="s11.b2.cite">Steel (2007)</p></div></div><p class="transition region" data-key="s11.transition">很多人這樣安慰過自己。</p><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s11.foot">Sirois &amp; Pychyl (2013)；Steel (2007)</span></span><span class="pg" data-fixed>11 / 15</span></div></section>
+<section class="slide k-content" data-n="12"><div class="head region"><div class="kicker" data-key="s12.section">影響</div><h2 data-key="s12.title">拖延跟健康有關嗎？</h2><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body region"><div class="block claim hero region"><p data-key="s12.b0">拖延程度較高的學生，9 個月後的心理健康較差，上肢失能性疼痛、睡眠品質差、缺乏運動、孤獨、經濟困難也較多</p><p class="who" data-key="s12.b0.cite">Johansson et al. (2023)</p></div><div class="block claim region"><p data-key="s12.b1">作者形容這些關聯「很弱」（作者原文用語）</p><p class="who" data-key="s12.b1.cite">Johansson et al. (2023)</p></div><div class="block claim region"><p data-key="s12.b2">Johansson et al. (2023) 的作者主張，拖延和健康之間的因果方向還不清楚，可能是雙向的</p><p class="who" data-key="s12.b2.cite">Johansson et al. (2023)</p></div></div><div class="terms region"><span class="label" data-fixed>名詞解釋</span><div class="term"><b data-key="s12.t0.name">縱貫相關（longitudinal correlation）</b><span data-key="s12.t0.def">先測一件事，過一段時間再測另一件事，看兩者有沒有關聯；雖然有時間先後，仍然不能證明其中一件造成另一件</span></div></div><p class="transition region" data-key="s12.transition">記得：兩件事一起出現，不代表其中一件是原因。</p><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s12.foot">Johansson et al. (2023)</span></span><span class="pg" data-fixed>12 / 15</span></div></section>
+<section class="slide k-debate" data-n="13"><div class="head region"><div class="kicker" data-key="s13.section">怎麼改善</div><h2 data-key="s13.title">去做心理治療有用嗎？</h2><p class="prompt" data-key="s13.prompt">如果拖延真的困擾你，專業協助有幫助嗎？</p><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body lead region"><div class="block claim region"><p data-key="s13.b0">白話：小的效果（作者原文用語），而且各研究的結果差異很大</p><p class="who" data-key="s13.b0.cite">Rozental et al. (2018)</p></div></div><div class="body vs region"><div class="side"><div class="block claim region"><p data-key="s13.b2">作者寫道，當時只有一個探討拖延治療的隨機對照試驗，也就是兩位作者自己在 2013 年發表的試驗</p><p class="who" data-key="s13.b2.cite">Rozental &amp; Carlbring (2014)</p></div></div><div class="mid" data-fixed>並列</div><div class="side"><div class="block claim region"><p data-key="s13.b3">統合分析納入了 12 個隨機對照試驗、21 組比較、718 人</p><p class="who" data-key="s13.b3.cite">Rozental et al. (2018)</p></div></div></div><div class="body region"><div class="block frame region"><p data-key="s13.b1"><b>性質</b>：這是比較兩篇文章整理出的差異，兩篇作者之間沒有直接爭論。</p></div></div><div class="terms region"><span class="label" data-fixed>名詞解釋</span><div class="term"><b data-key="s13.t0.name">隨機對照試驗（randomized controlled trial (RCT)）</b><span data-key="s13.t0.def">把參與者隨機分到治療組或對照組的實驗</span></div></div><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s13.foot">Rozental et al. (2018)；Rozental &amp; Carlbring (2014)</span></span><span class="pg" data-fixed>13 / 15</span></div></section>
+<section class="slide k-content" data-n="14"><div class="head region"><div class="kicker" data-key="s14.section">怎麼改善</div><h2 data-key="s14.title">今天可以先試試的小事</h2><div class="slide-tag"><span data-fixed>本頁最弱的證據</span><span class="tag t-white" data-fixed>⚪ 理論推論</span></div></div><div class="body cols region"><div><div class="block claim hero region"><p data-key="s14.b1">一項研究發現，在固定地點讀書的學生拖延減少</p><p class="who" data-key="s14.b1.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s14.b0">Ariely 和 Wertenbroch 的研究發現，截止日有效，由別人設定時效果更好</p><p class="who" data-key="s14.b0.cite">Steel (2007)</p></div><div class="block claim region"><p data-key="s14.b2">Rozental &amp; Carlbring (2014) 轉述的例子：關掉電腦或手機的通知、使用沒有干擾的固定工作區</p><p class="who" data-key="s14.b2.cite">Rozental &amp; Carlbring (2014)</p></div></div><div><div class="block idea region"><span class="label" data-fixed>💡 教學用例子，非研究內容</span><p data-key="s14.b3">小晴讀書前把手機放到另一個房間，關掉電腦上的通知，只開需要的檔案。她還固定在圖書館同一個位子讀書，一坐下來就知道「這裡是讀書的地方」。</p></div></div></div><p class="transition region" data-key="s14.transition">不用全部做到，先挑一個試試看。下次想說「等一下再做」的時候，想想今天的四個問題。</p><div class="foot region"><span class="src"><span data-fixed>出處：</span><span data-key="s14.foot">Steel (2007)；Rozental &amp; Carlbring (2014)</span></span><span class="pg" data-fixed>14 / 15</span></div></section>
+<section class="slide k-references" data-n="15"><div class="head region"><div class="kicker" data-key="s15.section">結尾</div><h2 data-key="s15.title">參考文獻</h2></div><ul class="refs region"><li data-key="ref.0">Johansson, F., Rozental, A., Edlund, K., Côté, P., Sundberg, T., Onell, C., Rudman, A., &amp; Skillgate, E. (2023). Associations between procrastination and subsequent health outcomes among university students in Sweden. <i>JAMA Network Open, 6</i>(1), e2249346. https://doi.org/10.1001/jamanetworkopen.2022.49346</li><li data-key="ref.1">Rozental, A., &amp; Carlbring, P. (2014). Understanding and treating procrastination: A review of a common self-regulatory failure. <i>Psychology, 5</i>, 1488–1502. https://doi.org/10.4236/psych.2014.513160</li><li data-key="ref.2">Rozental, A., Bennett, S., Forsström, D., Ebert, D. D., Shafran, R., Andersson, G., &amp; Carlbring, P. (2018). Targeting procrastination using psychological treatments: A systematic review and meta-analysis. <i>Frontiers in Psychology, 9</i>, 1588. https://doi.org/10.3389/fpsyg.2018.01588</li><li data-key="ref.3">Sirois, F., &amp; Pychyl, T. (2013). Procrastination and the priority of short-term mood regulation: Consequences for future self. <i>Social and Personality Psychology Compass, 7</i>(2), 115–127. https://doi.org/10.1111/spc3.12011</li><li data-key="ref.4">Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. <i>Psychological Bulletin, 133</i>(1), 65–94. https://doi.org/10.1037/0033-2909.133.1.65</li></ul><div class="foot region"><span></span><span class="pg" data-fixed>15 / 15</span></div></section>
+<div class="progress" id="progress"></div>
+</div>
+<nav class="nav" id="nav"><button id="prev" aria-label="上一頁">←</button><span id="count"></span><button id="next" aria-label="下一頁">→</button></nav>
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let i = Math.max(0, Math.min(slides.length - 1, (parseInt(location.hash.slice(1), 10) || 1) - 1));
+  function show(n) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, k) => s.classList.toggle('active', k === i));
+    document.getElementById('count').textContent = (i + 1) + ' / ' + slides.length;
+    document.getElementById('progress').style.width = ((i + 1) / slides.length * 100) + '%';
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+  document.getElementById('prev').onclick = () => show(i - 1);
+  document.getElementById('next').onclick = () => show(i + 1);
+  document.addEventListener('keydown', e => {
+    if (['ArrowRight','PageDown',' ','Enter'].includes(e.key)) { e.preventDefault(); show(i + 1); }
+    if (['ArrowLeft','PageUp','Backspace'].includes(e.key)) { e.preventDefault(); show(i - 1); }
+    if (e.key === 'Home') show(0);
+    if (e.key === 'End') show(slides.length - 1);
+  });
+  show(i);
+</script>
+</body>
+</html>

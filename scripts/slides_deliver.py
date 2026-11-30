@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""N6 交件：確認所有關卡都通過後，複製到 final/ 並寫 MANIFEST.md。不做 git commit。"""
+"""N6 交件：確認所有關卡都通過後，複製到 final/ 並寫 MANIFEST.md。不做 git commit。
+
+--accept-known-issues：只在 run 的停止條件允許時使用（例如 Run 4）。AI 審查第 2 輪沒通過的關卡改列為「已知問題」，腳本關卡仍然必須通過。
+"""
 
 from __future__ import annotations
 
@@ -30,9 +33,12 @@ def verdict(path) -> str:
 
 
 def main() -> int:
+    accept_known = "--accept-known-issues" in sys.argv
+    if accept_known:
+        sys.argv.remove("--accept-known-issues")
     d = sc.slides_dir_arg()
     run = sc.check_run(d)
-    missing, failed, warnings = [], [], []
+    missing, failed, warnings, known = [], [], [], []
     for name, label in REQUIRED:
         p = d / name
         if not p.is_file():
@@ -41,7 +47,9 @@ def main() -> int:
         if label == "H1":
             continue
         v = verdict(p)
-        if not v.startswith("通過"):
+        if not v.startswith("通過") and accept_known and label.endswith("AI"):
+            known.append(f"{label}（{name}）：第 2 輪結果「{v}」，內容見該檔和 report.md")
+        elif not v.startswith("通過"):
             failed.append(f"{label}（{name}）：{v or '找不到結果'}")
         elif "警告" in v:
             warnings.append(f"{label}（{name}）")
@@ -65,9 +73,10 @@ def main() -> int:
         md.append(f"| {s['slide']} | {s.get('section', '')} | {s['title']} | {'、'.join(b['card'] for b in s.get('blocks', []))} |")
     md += ["", "## 檢查報告", ""] + [f"- {label}：`{name}`" for name, label in REQUIRED]
     md += ["", "## 未解決的警告", ""] + ([f"- {w}" for w in warnings] or ["- 無"])
+    md += ["", "## 已知問題（AI 審查第 2 輪沒有通過，依本 run 的停止條件繼續）", ""] + ([f"- {k}" for k in known] or ["- 無"])
     md += ["", "完整的輪次和結果見 `report.md`。", ""]
     (final / "MANIFEST.md").write_text("\n".join(md), encoding="utf-8")
-    sc.append_report(d, "N6 交件", "腳本", "完成", [f"警告 {len(warnings)} 項"], ["final/deck.html", "final/MANIFEST.md"])
+    sc.append_report(d, "N6 交件", "腳本", "完成", [f"警告 {len(warnings)} 項；已知問題 {len(known)} 項"], ["final/deck.html", "final/MANIFEST.md"])
     print("N6 完成：final/deck.html、final/MANIFEST.md")
     return 0
 
